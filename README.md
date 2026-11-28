@@ -562,6 +562,9 @@ Books, libraries, and creative tools.
 
 ---
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - MCP tools for local video analysis and editable VFML project export.
+
 ## Category: E-Commerce (🛒)
 
 Commerce and marketplace integrations.
