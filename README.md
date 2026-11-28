@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- booksy-mcp - https://github.com/PiotrZapolski/booksy-mcp (Booksy Biz salon software (calendar, clients, staff, payments) through your own logged-in Chrome tab. No session tokens leave the browser. Unofficial, not affiliated with Booksy)
 
 ---
 
