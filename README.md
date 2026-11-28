@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Dealport (⭐) - https://github.com/Dealport-HQ/dealport - Official 47-tool Streamable HTTP MCP server (`https://app.dealport.com/api/mcp`), CLI (`npx -y dealport`), and Python SDK (`pip install dealport`) for cited Records across 28M+ US private companies, 50-state property parcels, commercial buildings, and human principals
 
 ---
 
