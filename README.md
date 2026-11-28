@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- Sol Next (Android System-0 Agent) — https://github.com/chongyangzhang92-hub/Sol-Next — Zero-dependency Rust 2024 `stdio` MCP server (`sol_mcp`) & open-source Android 10–16 autonomous mobile agent built for speed (`3.82 s` cold / `0.145 s` replay) and minimal token cost (`-90.7%` / `0` tokens on replay, Apache-2.0)
 
 ---
 
