@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- ZeroBounce (email validation, AI scoring, email finder, bulk list cleaning, inbox placement tests and warmup; hosted OAuth server at https://mcp.zerobounce.net/mcp) — https://github.com/zerobounce/zerobounce-mcp [npm: @zerobounce/mcp]
 
 ---
 
