@@ -258,6 +258,7 @@ Database access with schema inspection and query capabilities.
 - NocoDB — https://github.com/edwinbernadus/nocodb-mcp-server
 - Couchbase (⭐) — https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
 - Redis (⭐) — https://github.com/redis/mcp-redis
+- ZeroLock MCP (Offline PostgreSQL 14–17 & MySQL 8.0 DDL migration auditor catching ACCESS EXCLUSIVE lock queues, full table rewrites, and generating zero-downtime Expand/Contract scripts) — https://github.com/z121245017-ai/zerolock-mcp
 - Many other DB-specific servers are listed in Community Servers.
 
 ---
