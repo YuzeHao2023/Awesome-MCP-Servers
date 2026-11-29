@@ -522,6 +522,7 @@ Single MCP endpoints that expose many integrations.
 - Magg — https://github.com/sitbon/magg
 
 ---
+- Sage Frontier AI & x402 Gateway — https://github.com/mazhic87/sage-x402-mcp-tools — Streamable HTTP MCP server (`https://sagex402.xyz/mcp`) & 38 pay-per-call x402 APIs for Claude 5.5, GPT-6.2, Gemini 4, Solana Jupiter quotes, token rug-guard, and Polymarket spreads settled in Base & Solana USDC (no credit card).
 
 ## Category: Language & Translation (💬)
 
