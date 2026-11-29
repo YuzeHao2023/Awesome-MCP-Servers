@@ -262,6 +262,7 @@ Database access with schema inspection and query capabilities.
 
 ---
 
+- [Evolving Profile](https://github.com/ccygod/evolving-profile) - 100% local-first AI Memory OS & live-reloading MCP server (MIT, 0 bytes to cloud) with Master Router + layered maps, 5D conditional preferences (guardrails & exceptions), 3-layer scenario summaries, bi-temporal entity graph, tiered Recall (164ms)/Research, independent Agent process memory & 0.5s Prompt Journey trace UI (94.6% PersonaMem-32K).
 ## Category: Communication (💬)
 
 Integration with chat and messaging platforms.
