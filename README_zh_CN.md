@@ -241,6 +241,7 @@
 - NocoDB — https://github.com/edwinbernadus/nocodb-mcp-server
 - Couchbase（⭐） — https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
 - Redis（⭐） — https://github.com/redis/mcp-redis
+- ZeroLock MCP（离线 PostgreSQL 14–17 与 MySQL 8.0 DDL 迁移锁队列与全表重写静态审计，自动生成零停机 Expand/Contract 改写脚本） — https://github.com/z121245017-ai/zerolock-mcp
 
 ---
 
