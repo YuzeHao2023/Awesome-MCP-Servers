@@ -271,6 +271,7 @@ Integration with chat and messaging platforms.
 - Linear — https://github.com/jerhadf/linear-mcp-server
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
+- ClawCall (⭐) — Hosted OAuth 2.1 remote MCP server (`https://api.clawcall.dev/mcp`) for AI agents to make real US +1 phone calls, navigate phone menus, wait on hold, and return transcripts — https://github.com/ClawCall-Dev/ClawCall
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
 
 ---
