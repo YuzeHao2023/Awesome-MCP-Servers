@@ -417,6 +417,7 @@ Game engines and tooling.
 ## Category: Finance (💹)
 
 Payments, market data, and finance tools.
+- **SolCard** (Official remote OAuth 2.1 MCP server for crypto-funded payment cards: inspect balances, search transactions, summarize spending, explain declines, track deposits, and open top-ups with zero PAN/CVV exposure) - https://github.com/SolCardDev/solcard-mcp
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
