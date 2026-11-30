@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- TheWizard Studio MCP Server — https://github.com/TheWizardaaps/thewizard-mcp-server
 
 ---
 
