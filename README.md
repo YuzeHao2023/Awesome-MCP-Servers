@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Edgrapi (hosted remote MCP for read-only US government and SEC data: SAM.gov contracts, USAspending, Grants.gov, House STOCK Act trades, lobbying and SEC EDGAR filings; OAuth or API key, free tier) — https://github.com/paperandbeyond23-gif/edgrapi-skills
 
 ---
 
