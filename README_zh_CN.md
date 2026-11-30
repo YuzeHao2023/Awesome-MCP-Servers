@@ -133,6 +133,7 @@
 - Aiven — https://github.com/Aiven-Open/mcp-aiven
 - AlibabaCloud DevOps MCP — https://github.com/aliyun/alibabacloud-devops-mcp-server
 - Apify Actors — https://github.com/apify/actors-mcp-server
+- Arteon Tools — https://arteontools.com/ai-assistants
 - Box — https://github.com/box-community/mcp-server-box (⭐)
 - Cloudflare — https://github.com/cloudflare/mcp-server-cloudflare (⭐)
 - GitHub — https://github.com/github/github-mcp-server（官方）
