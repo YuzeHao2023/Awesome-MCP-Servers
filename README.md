@@ -568,6 +568,7 @@ Commerce and marketplace integrations.
 
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
+- Perklo — https://www.perklo.lol/developers
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
 
 ---
