@@ -364,6 +364,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
+- PreviewShip (⭐) — https://github.com/blockdancez/PreviewShip/tree/main/mcp — Deploy browser-ready HTML, Markdown, PDF, and static frontend build output (`dist`/`build`/`out`) to fixed shareable HTTPS preview URLs with versioned updates and rollback (https://previewship.com/docs/mcp)
 
 ---
 
