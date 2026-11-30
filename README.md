@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- YouTubeTranscriptAPI (hosted remote MCP server: YouTube video transcripts with or without timestamps, YouTube and in-channel search, channel and playlist videos; read-only, OAuth or API key; endpoint `https://youtubetranscriptapi.com/mcp`) — https://youtubetranscriptapi.com/youtube-mcp-server
 
 ---
 
