@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- Lydie — https://developers.lydie.co/mcp (remote: `https://api.lydie.co/mcp`, Streamable HTTP, OAuth. Search, read and edit pages and databases in a Lydie workspace, an open-source Markdown writing app)
 
 ---
 
