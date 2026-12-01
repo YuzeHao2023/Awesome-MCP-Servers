@@ -303,6 +303,7 @@ Web fetching, scraping, and search.
 - Google News — https://github.com/ChanMeng666/server-google-news
 - Scrapeless — https://github.com/scrapeless-ai/scrapeless-mcp-server
 - Search1API — https://github.com/fatwang2/search1api-mcp
+- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) (`https://api.sovereignsalesswarm.de/mcp`) — Read German public tenders and available evidence for your SovSales Radar profile.
 - RivalSearchMCP — https://github.com/damionrashford/RivalSearchMCP
 - Tavily — https://github.com/Tomatio13/mcp-server-tavily
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
