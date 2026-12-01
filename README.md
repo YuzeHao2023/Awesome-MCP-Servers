@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- SPclips (remote, OAuth: Twitch and Kick clips to captioned 9:16 videos for TikTok, Reels and Shorts, VOD moments from chat, covers, hooks and captions) — https://spclips.com/connector [endpoint: https://spclips.com/api/mcp]
 
 ---
 
