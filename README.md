@@ -437,6 +437,7 @@ Payments, market data, and finance tools.
 
 Papers, datasets, and domain data.
 
+- AIVideoWatch Pricing MCP (read-only AI video pricing & usable cost-per-clip benchmark across 53 platforms and 31 models; Streamable HTTP: https://aivideowatch.com/api/mcp, Official MCP Registry: com.aivideowatch/pricing-mcp) — https://github.com/watchingyourback1/ai-video-pricing-index
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
