@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- SuperBot — https://superbotapp.ai/docs/mcp — Official remote MCP server (Streamable HTTP, OAuth 2.1 PKCE) for website and e-commerce customer support (`https://superbotapp.ai/api/mcp`).
 
 ---
 
