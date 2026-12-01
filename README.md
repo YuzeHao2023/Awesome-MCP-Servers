@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Seal GxP (FDA Form 483s, warning letters, recalls, QMSR & GxP templates) — https://github.com/opvia/seal-gxp-mcp
 
 ---
 
