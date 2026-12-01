@@ -441,6 +441,7 @@ Papers, datasets, and domain data.
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
+- Telo Health by BlynkAI (hosted, read-only connector for Apple Health sleep, HRV, workouts and readiness synced through the Telo iPhone app; OAuth required) — https://telo.blynkai.app/apple-health-mcp/
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
 
 ---
