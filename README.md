@@ -465,6 +465,7 @@ AI model & ML service integrations.
 
 ## Category: Development Tools (💻)
 
+- **[mcpspy](https://github.com/ShahFahadHashmi/mcpspy)** - Local MCP firewall, secret shield, and stdio inspector: auto-redacts leaked API keys/.env secrets, blocks sensitive path traversal, detects rug-pull schema changes, and caps token bloat.
 Developer-focused MCP servers and tools.
 
 - CentralMind/Gateway — https://github.com/centralmind/gateway
