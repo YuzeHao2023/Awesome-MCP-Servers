@@ -557,6 +557,7 @@ MCP servers for device and IoT integration.
 
 Books, libraries, and creative tools.
 
+- Animate4Me — https://animate4me.com/api.html#mcp — Official remote MCP server (Streamable HTTP, OAuth 2.1) that turns your picture into a Spine 2D animation and saves the Spine files into your project (`https://animate4me.com/mcp`).
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
 
