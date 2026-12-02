@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- MultiPush (hosted MCP server: schedule posts to Facebook, Instagram, X, Threads, LinkedIn and Bluesky, approve drafts and answer drafted replies on Threads and Bluesky; OAuth or API key) - https://multi-push.com/docs/mcp [glama](https://glama.ai/mcp/connectors/com.multi-push/mcp)
 
 ---
 
