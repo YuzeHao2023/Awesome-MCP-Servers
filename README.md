@@ -540,6 +540,7 @@ Security-focused servers and scanning tools.
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
 - OSV — https://github.com/StacklokLabs/osv-mcp
 - Vulert — https://vulert.com
+- Soloknuckle — https://github.com/z99wE/soloknuckle — Open-source local CLI and MCP server for AI-assisted development hygiene: secret scanning, destructive-command interception, quality/test gates, and flaky-test detection. Runs locally on Node.js 20+ with no API key.
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
 
