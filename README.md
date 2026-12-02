@@ -258,6 +258,7 @@ Database access with schema inspection and query capabilities.
 - NocoDB — https://github.com/edwinbernadus/nocodb-mcp-server
 - Couchbase (⭐) — https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
 - Redis (⭐) — https://github.com/redis/mcp-redis
+- RESTHeart (⭐) — https://github.com/SoftInstigate/restheart
 - Many other DB-specific servers are listed in Community Servers.
 
 ---
