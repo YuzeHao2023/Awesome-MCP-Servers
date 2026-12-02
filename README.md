@@ -156,6 +156,7 @@ Official integrations are maintained by companies building production-ready MCP 
 - AgentRPC — https://github.com/agentrpc/agentrpc
 - Aiven — https://github.com/Aiven-Open/mcp-aiven
 - AlibabaCloud DevOps MCP — https://github.com/aliyun/alibabacloud-devops-mcp-server
+- All AI Data API — https://github.com/aifusionone/allai-mcp (hosted remote MCP, 47 tools: invoices, template fill, fillable PDF/Word documents, calculators, and a forms catalog)
 - Apify Actors — https://github.com/apify/actors-mcp-server
 - Box — https://github.com/box-community/mcp-server-box (⭐)
 - Cloudflare — https://github.com/cloudflare/mcp-server-cloudflare (⭐)
