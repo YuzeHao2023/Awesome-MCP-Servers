@@ -572,6 +572,8 @@ Commerce and marketplace integrations.
 
 ---
 
+- [IncoDesk MCP Server](https://github.com/yinghang815-create/incodesk-mcp) - Free cross-border trade and supplier verification MCP server ([incodesk.com](https://incodesk.com/), Streamable HTTP `https://incodesk.com/api/mcp`) by Jinhua Wozan Technology Co., Ltd. for WCO 6-digit HS tariff lookup, EXW/FOB/CIF/DDP landed-cost math, and 18-digit China USCC checks.
+
 ## Category: Data Platforms (📦)
 
 Orchestration and data pipeline platforms.
