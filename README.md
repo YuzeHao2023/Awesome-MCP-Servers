@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- Sayglyph — https://github.com/DamienDrash/sayglyph — local dictation tools: Whisper file transcription, local-LLM text clean-up, dictionary and snippets; offline, no microphone access
 
 ---
 
