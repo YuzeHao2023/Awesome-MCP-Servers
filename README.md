@@ -419,6 +419,7 @@ Game engines and tooling.
 Payments, market data, and finance tools.
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
+- World Bank Macro Indicators MCP — https://github.com/theluckystrike/world-bank-macro-indicators-mcp (live World Bank v2 macroeconomic, finance, and ESG indicators across 200+ economies; free keyless hosted endpoint)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
@@ -484,6 +485,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- McpStamp Check — https://github.com/theluckystrike/mcpstamp-check — Open-source readiness auditor for remote MCP servers checking streamable-HTTP negotiation, tool annotations, CORS, and client compatibility across Claude, ChatGPT, Gemini, and the Official MCP Registry.
 - many others in Community Servers and Official Servers
 
 ---
@@ -542,6 +544,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- CISA KEV and NVD CVE MCP — https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp — Live CISA Known Exploited Vulnerabilities catalog and NIST NVD CVE 2.0 API across 5 read-only tools with a free keyless hosted endpoint.
 
 ---
 
