@@ -520,6 +520,7 @@ Single MCP endpoints that expose many integrations.
 - Plugged.in — https://github.com/VeriTeknik/pluggedin-mcp-proxy
 - MCP Aggregator / Combine — https://github.com/nazar256/combine-mcp
 - Magg — https://github.com/sitbon/magg
+- IndieAPIs — https://indieapis.com/docs — Discover and call REST APIs for VIN decoding, OEM parts, exchange rates, and other data using one API key. Hosted Streamable HTTP endpoint: https://indieapis.com/mcp.
 
 ---
 
