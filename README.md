@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Freedom Engine M2M Gateway (92 pay-per-call AI, DeFi & non-custodial safe swap/bridge tools via HTTP 402 x402 USDC & L402 Lightning) — https://github.com/m2mfreedom/freedom-m2m-mcp-server [glama](https://glama.ai/mcp/servers/m2mfreedom/freedom-m2m-mcp-server)
 
 ---
 
@@ -697,3 +698,4 @@ If this project is helpful for you, please cite:
       howpublished = {\url{https://github.com/YuzeHao2023/Awesome-MCP-Servers}},
 }
 ```
+
