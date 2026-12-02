@@ -332,6 +332,7 @@ Mapping and geolocation.
 
 Marketing and analytics tools.
 
+- Rivalead — competitor pricing changes, positioning comparisons and sales battlecards with a workspace token — https://rivalead.com/integrations/mcp-server
 - Agent Mindshare — https://agentmindshare.com
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
