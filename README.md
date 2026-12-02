@@ -429,6 +429,7 @@ Payments, market data, and finance tools.
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
+- [Sirenic](https://github.com/sirenic-eu/sirenic-mcp) (⭐) - Official company registers of France and 19 other European countries for AI agents: company search, profiles, filed accounts, KYB files, sanctions screening, VAT and IBAN checks. Local stdio server (`npx -y sirenic-mcp`) or remote endpoint `https://api.sirenic.eu/mcp`, paid per call with an API key (150 free calls a month) or x402.
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
