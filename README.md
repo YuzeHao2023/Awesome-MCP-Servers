@@ -419,6 +419,7 @@ Game engines and tooling.
 Payments, market data, and finance tools.
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
+- TILLA — https://github.com/TillaCrypto/tilla (market data on one UTC clock for AI agents: US stocks and ETFs, coins, coin futures, FX, rates, macro, BTC and ETH spot ETF flows fund by fund and data from its own Bitcoin node; hosted remote server https://mcp.tillacrypto.com/mcp, 22 tools, free key)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
