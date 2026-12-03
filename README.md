@@ -332,6 +332,7 @@ Mapping and geolocation.
 
 Marketing and analytics tools.
 
+- MentionFox — remote MCP server: brand mentions, buyers to call, and a brief on a person or company, with sign-in — https://mentionfox.com/mcp?ref=awesome-mcp-servers
 - Agent Mindshare — https://agentmindshare.com
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
@@ -437,6 +438,7 @@ Payments, market data, and finance tools.
 
 Papers, datasets, and domain data.
 
+- FoxAPIs — remote MCP server for US company records: layoffs, SEC Form D raises and vendor risk checks, with a key — https://foxapis.com/mcp?ref=awesome-mcp-servers
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
