@@ -480,6 +480,7 @@ Developer-focused MCP servers and tools.
 - Comet Opik (⭐) — https://github.com/comet-ml/opik-mcp
 - VSCode Devtools — https://github.com/biegehydra/BifrostMCP
 - Mastra/mcp (⭐) — https://github.com/mastra-ai/mastra/tree/main/packages/mcp
+- Zero-Upload Browser Tools — https://github.com/farryq/zero-upload-tools-mcp — Zero-dependency MCP server & directory of 284+ 100% browser-local utilities (PDF Bates stamp/split/redact, PII scrubbing, 1099 tax, mortgage/debt URL prefill, and listing image tools).
 - Bucket — https://github.com/bucketco/bucket-javascript-sdk/tree/main/packages/cli#model-context-protocol
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
