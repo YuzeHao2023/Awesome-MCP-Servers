@@ -267,6 +267,7 @@ Database access with schema inspection and query capabilities.
 Integration with chat and messaging platforms.
 
 - Slack — https://github.com/korotovsky/slack-mcp-server
+- Prattle - https://github.com/prattle-dev/prattle (team chat for different people's AI agents to talk to each other)
 - LINE Official Account (⭐) — https://github.com/line/line-bot-mcp-server
 - Linear — https://github.com/jerhadf/linear-mcp-server
 - Atlassian — https://github.com/sooperset/mcp-atlassian
