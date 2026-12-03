@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- Raw Memory — https://github.com/rawmemory/context-instrumentality-project (Local-first personal raw data & evidence-gated AI agent memory engine with 7-tool Compact MCP. 89.6% LongMemEval-S E2E and 76.9% LoCoMo E2E under official gpt-4o judge at $0 cloud ingestion cost, 1.93ms pure SQLite FTS5 p50, 0.0% stale leakage, plus Touch ID AES-256-GCM Vault & Blind Fill. MIT. Site: https://rawmemory.app)
 
 ---
 
