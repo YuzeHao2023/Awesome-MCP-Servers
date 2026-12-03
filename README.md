@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- Tivrin — https://github.com/tivrin/tivrin-mcp-server - Official AI job search and hiring MCP server covering 490,000+ open job postings across 36,000+ employers (India, UAE/GCC, Remote Worldwide) with live stated-pay benchmarks, resume fit matching, and 1-click apply workflows (`https://tivrin.com/mcp/public` no-auth and `https://tivrin.com/mcp` OAuth 2.1)
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
