@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- AI Science Tracker (AI-enabled scientific discoveries, open research questions, AI math attack results, public vulnerabilities; remote, no auth) — https://github.com/marcello-pichini/ai-science-tracker
 
 ---
 
