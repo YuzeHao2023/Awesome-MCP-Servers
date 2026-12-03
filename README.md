@@ -279,6 +279,7 @@ Integration with chat and messaging platforms.
 
 Access observability and monitoring systems.
 
+- Laravel Logs MCP — https://github.com/prajwal89/laravel-logs-mcp
 - Metoro — https://github.com/metoro-io/metoro-mcp-server
 - Raygun — https://github.com/MindscapeHQ/mcp-server-raygun
 - Sentry — https://github.com/modelcontextprotocol/servers/tree/main/src/sentry
