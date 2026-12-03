@@ -398,6 +398,7 @@ Social platforms integration.
 
 - BlueSky — https://github.com/keturiosakys/bluesky-context-server
 - YouTube — https://github.com/anaisbetts/mcp-youtube and https://github.com/kimtaeyoon83/mcp-server-youtube-transcript
+- Video2Agent — https://github.com/Harm0ny-AI/Video2Agent (search subtitles and transcripts and extract source frames from online videos or local recordings)
 - Spotify — https://github.com/varunneal/spotify-mcp
 - TikTok — https://github.com/Seym0n/tiktok-mcp
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
