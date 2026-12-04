@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- Founden - https://github.com/O-mega-Enterprise/founden-mcp - Official MCP server and keyless remote endpoint (https://founden.ai/v1/founden/mcp) to sketch, build, and deploy full-stack companies and web apps from Claude, Cursor, or ChatGPT
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
