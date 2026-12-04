@@ -160,6 +160,7 @@ Official integrations are maintained by companies building production-ready MCP 
 - Box — https://github.com/box-community/mcp-server-box (⭐)
 - Cloudflare — https://github.com/cloudflare/mcp-server-cloudflare (⭐)
 - GitHub — https://github.com/github/github-mcp-server (official)
+- JustMarkdown — https://justmarkdown.com/mcp (hosted document → Markdown MCP; PDF, Word, PowerPoint, Excel, EPUB, HTML and URLs; free text-layer and on-device scans, structured OCR billed per page)
 - Notion — https://github.com/makenotion/notion-mcp (official)
 - Stripe — https://github.com/stripe/agent-toolkit/tree/main (⭐)
 - PayPal — https://github.com/paypal/agent-toolkit/tree/main (⭐)
