@@ -520,6 +520,7 @@ Single MCP endpoints that expose many integrations.
 - Plugged.in — https://github.com/VeriTeknik/pluggedin-mcp-proxy
 - MCP Aggregator / Combine — https://github.com/nazar256/combine-mcp
 - Magg — https://github.com/sitbon/magg
+- Universal MCP — https://github.com/LancasterAgentic/universalmcp — Free remote Streamable HTTP MCP gateway (`https://api.universalmcp.app/mcp`) connecting Claude, ChatGPT, Gemini, Cursor, VS Code, and Claude Code to 167,000+ business software tools via OAuth 2.1 with read-only defaults and zero stored business records.
 
 ---
 
