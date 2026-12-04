@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- Mint — https://mcp.mint.gg/ (remote MCP server at https://mcp.mint.gg/mcp: generate and revise 3D models from text or reference images, download GLB; Mint OAuth for account operations)
 
 ---
 
