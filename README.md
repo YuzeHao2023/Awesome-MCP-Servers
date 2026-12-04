@@ -151,6 +151,7 @@ Official integrations are maintained by companies building production-ready MCP 
 - 21st.dev Magic — https://github.com/21st-dev/magic-mcp
 - 4everland/4everland-hosting-mcp — https://github.com/4everland/4everland-hosting-mcp
 - Adfin — https://github.com/Adfin-Engineering/mcp-server-adfin
+- CheckNewBrands (Live ICANN RDAP 73+ TLDs, 31+ social handle checks, trademark pre-check & brand comparison Remote MCP) — https://github.com/GabrielSDG/checknewbrands-cli
 - Agent Mindshare — https://agentmindshare.com
 - AgentQL — https://github.com/tinyfish-io/agentql-mcp
 - AgentRPC — https://github.com/agentrpc/agentrpc
@@ -332,6 +333,7 @@ Mapping and geolocation.
 
 Marketing and analytics tools.
 
+- CheckNewBrands (Live ICANN RDAP 73+ TLDs, 31+ social handle checks, trademark pre-check & brand comparison Remote MCP) — https://github.com/GabrielSDG/checknewbrands-cli
 - Agent Mindshare — https://agentmindshare.com
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
