@@ -571,6 +571,9 @@ Commerce and marketplace integrations.
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
 
 ---
+- [Shopify Store Intelligence Scraper](https://github.com/little7-qaq/shopify-store-intelligence-scraper) - Extract Shopify product catalogs, variant SKU pricing, compare-at discount rates, installed apps, and public store contacts via Node.js or free hosted Apify MCP (`https://apify.com/geofix-labs/shopify-store-intelligence-scraper`).
+- [Ecommerce GEO & EAA AutoFix MCP](https://github.com/little7-qaq/geofix-llmstxt-toolkit) - Audit e-commerce storefronts for AI crawler access (`robots.txt`, `/llms.txt`, JSON-LD Schema) and EU EAA accessibility compliance, with auto-generated fix packs (`https://apify.com/geofix-labs/ecommerce-geo-eaa-autofix-mcp`).
+- [App Store Reviews Pain Analyzer](https://github.com/little7-qaq/app-store-reviews-pain-analyzer) - Fetch Apple App Store reviews across global storefronts and cluster 1-3 star pain points and version regressions (`https://apify.com/geofix-labs/app-store-reviews-pain-analyzer`).
 
 ## Category: Data Platforms (📦)
 
