@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- RitualDev-Lab/MCPShelf — https://github.com/RitualDev-Lab/MCPShelf — Open-source MCP server registry, 5-factor security trust rubric, 1-click Cursor/Claude/VS Code install configs, and stdio discovery server (`npx -y @ritualdev-lab/mcpshelf mcp`, `https://mcp.ritualdev.in/`).
 - many others in Community Servers and Official Servers
 
 ---
