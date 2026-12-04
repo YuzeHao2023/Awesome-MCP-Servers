@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- ipapi.is — https://github.com/NikolaiT/ipapi.is-mcp — Open-source IP intelligence and log-triage MCP server (named VPN exit nodes, Tor, proxies, datacenters, abuser feeds, reverse DNS, ASN, geolocation, and false-positive warnings for mobile CGNAT, Starlink, and corporate SWGs). Run via `npx -y ipapi.is-mcp` or connect to `https://mcp.ipapi.is/mcp`.
 
 ---
 
