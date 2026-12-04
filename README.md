@@ -334,6 +334,7 @@ Marketing and analytics tools.
 
 - Agent Mindshare — https://agentmindshare.com
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
+- Poptin - Email Marketing & Pop Ups — https://github.com/Poptin-LTD/Poptin-MCP (official hosted MCP for email campaign drafts, audience segments, and popup/form performance; Streamable HTTP and OAuth)
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
