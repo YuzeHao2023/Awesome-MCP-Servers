@@ -315,6 +315,7 @@ Web fetching, scraping, and search.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
+- nowe-firmy (CEIDG business registry) — https://github.com/zordonintelligence/nowe-firmy-mcp
 
 ## Category: Location Services (🗺️)
 
