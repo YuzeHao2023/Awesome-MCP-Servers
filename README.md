@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- Motion3D MCP (`motion3d-mcp`) — https://github.com/maomyu/motion3d-mcp — Official stdio MCP server (`npx -y motion3d-mcp`, MIT) to search and install 76+ verified 60fps Three.js/WebGL2 3D website blueprints and 195+ HTML-to-MP4 Visual Video Agent Skills (34 free commercial assets with zero API key). Docs: https://motion3d.dev/mcp/
 - many others in Community Servers and Official Servers
 
 ---
