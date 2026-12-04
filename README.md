@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- MimikFlow (⭐) — https://mimikflow.com/features/mcp (Remote MCP server for the MimikFlow AI SDR: run LinkedIn prospecting campaigns, search prospects, approve drafts, reply to prospects and see booked meetings. Endpoint `https://mimikflow.com/api/mcp`, OAuth. Paid, 14-day free trial.)
 
 ---
 
