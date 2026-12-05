@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- threenative-asset-mcp (search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio; converts owned Unreal/Fab and Unity packs to GLB; experimental) — https://github.com/ThreeNativeHQ/threenative-asset-mcp [npm: threenative-asset-mcp]
 
 ---
 
