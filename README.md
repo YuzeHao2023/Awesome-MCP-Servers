@@ -404,6 +404,7 @@ Social platforms integration.
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
 
+- DM Magnet AI — https://isocialflow.com/api/mcp — Official hosted MCP (Streamable HTTP, OAuth 2.1 or API key) for Facebook and Instagram comment automation: a public reply, a private message with your link, and a captured lead. Docs: https://dmmagnetai.com/mcp. Site: https://dmmagnetai.com/
 ---
 
 ## Category: Gaming (🎮)
@@ -431,6 +432,7 @@ Payments, market data, and finance tools.
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
+- OKDOC AI — https://okdocai.com/api/mcp — Official hosted MCP (Streamable HTTP, OAuth or Bearer API key) for e-signature and document automation: create, send, track and sign documents with payments (38 tools). Site: https://okdocai.com/
 ---
 
 ## Category: Research & Data (🧬)
@@ -443,6 +445,7 @@ Papers, datasets, and domain data.
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
 
+- Learn AI with Yaakov Tzedek — https://github.com/YaakovTzedek/tzedek-ai-mcp — Official public, no-auth, read-only hosted MCP (Streamable HTTP) for practical AI guides, courses, learning paths and latest AI news. Endpoint: https://tzedek.me/mcp. Docs: https://tzedek.me/en/mcp
 ---
 
 ## Category: AI Services (🤝)
