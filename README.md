@@ -544,6 +544,8 @@ Security-focused servers and scanning tools.
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
 
 ---
+- MCP Config Guard — https://github.com/CraftCamp1/mcp-config-guard — Zero-dependency MIT security & reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP configs and AI agent rules (`AGENTS.md`, `.cursorrules`) against 16 rules with safe `--fix`.
+
 
 ## Category: IoT (🔌)
 
