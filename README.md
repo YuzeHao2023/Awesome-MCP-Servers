@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- SLF Guardian — https://github.com/slfguardian/slf-guardian-mcp — Pre-action security checks an agent runs before it acts: domain trust, package safety (PyPI/npm), shell and SQL command risk, prompt injection, static code audit and passive site scan. Hosted endpoint also payable per call with x402 (0.01 USDC on Base).
 
 ---
 
