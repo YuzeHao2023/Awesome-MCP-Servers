@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- Sprites Google Ads — https://github.com/sprites-ai/google-ads-mcp-server — Google Ads for AI agents: read performance and search terms, change budgets, keywords and campaigns. Every change waits for your approval.
 
 ---
 
