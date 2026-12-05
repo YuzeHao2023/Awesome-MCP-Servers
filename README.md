@@ -315,6 +315,8 @@ Web fetching, scraping, and search.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
+- CraftCamp Apify Web Intelligence MCP Servers — https://github.com/CraftCamp1/apify-mcp-servers — Five hosted Streamable HTTP MCP servers on Apify (multi-ATS career jobs, B2B domain contact & DNS/tech enrichment, Shopify store catalog & app intel, technical SEO & `llms.txt` audits, and iOS/Android app store intel).
+
 
 ## Category: Location Services (🗺️)
 
