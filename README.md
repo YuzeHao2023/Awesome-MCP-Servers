@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- Gmail MCP Server — https://github.com/neutral-Stage/gmail-mcp-server — 100% local TypeScript MCP server with 22 Gmail tools (search, read, attachments, drafts, send/reply/forward, labels, dry-run bulk filters, contact extraction) using `gmail.modify`-only scope.
 
 ---
 
