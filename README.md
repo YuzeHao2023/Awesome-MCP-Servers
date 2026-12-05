@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- threenative-sculpt-mcp (twelve fail-closed tools that turn a reference image into user-owned procedural Three.js source; never generates source or launches a browser itself) — https://github.com/ThreeNativeHQ/threenative-sculpt-mcp [npm: threenative-sculpt-mcp]
 
 ---
 
