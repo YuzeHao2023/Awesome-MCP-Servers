@@ -429,6 +429,7 @@ Payments, market data, and finance tools.
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
+- mcp-server-feraterra (C++23 L3 FIFO order-book backtester & paper-trading simulator for Polymarket and Hyperliquid; zero-install remote Streamable HTTP https://mcp.feraterra.app/mcp and local stdio) — https://github.com/FeraTerra/mcp-server-feraterra
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
