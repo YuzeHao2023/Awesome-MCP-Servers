@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- ClipSwarm (42 annotated MCP tools to turn YouTube, Kick, and Twitch streams into captioned 9:16 shorts across 9 platforms, chat with an AI clip editor, schedule social posts, and create public watch links; remote OAuth 2.1 at https://clipswarm.ai/v1/mcp and local stdio) — https://github.com/marginsystems/clipswarm-mcp [npm: clipswarm-mcp]
 
 ---
 
