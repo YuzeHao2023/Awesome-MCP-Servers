@@ -293,6 +293,7 @@ Access observability and monitoring systems.
 Web fetching, scraping, and search.
 
 - Puppeteer — https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer
+- [Solo Lemon MCP for Ukrainian Founder News](https://sololemonx.com/en/mcp-guide) — Search Ukrainian founder news, guides, and the solo lemon Telegram archive. Hosted Streamable HTTP: `https://sololemonx.com/mcp`. Read-only and no key required.
 - Brave Search — https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search
 - Bright Data — https://github.com/luminati-io/brightdata-mcp
 - Dumpling AI — https://github.com/Dumpling-AI/mcp-server-dumplingai
