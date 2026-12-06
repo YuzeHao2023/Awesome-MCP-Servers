@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- FleetRunner — https://github.com/vohux-dev/fleetrunner-plugin — Safe macOS background job scheduler and launchd firewall for AI coding agents (15 stdio MCP tools) with an Ed25519 signed job ledger, Keychain secret binding, live log tailing, and native Touch ID approval.
 
 ---
 
