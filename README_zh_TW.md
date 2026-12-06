@@ -347,6 +347,7 @@
 - Slite — https://github.com/fajarmf/slite-mcp
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
+- WikiDrive MCP — https://github.com/wikidrive-app/wikidrive-mcp（跨 AI 的純文字工作規範與流程記憶工作區，透過 OAuth 2.1 遠端 MCP 或 `npx -y wikidrive-mcp` 同步至 ChatGPT、Claude Code、Cursor、Codex 與 Gemini CLI，支援 `[SECRET]` 自動遮罩與一步復原 · https://wikidrive.app/en-global?utm_source=github&utm_medium=awesome&utm_campaign=global_202612）
 
 ---
 

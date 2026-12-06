@@ -343,6 +343,7 @@ Web フェッチ、スクレイピング、検索。
 - Slite — https://github.com/fajarmf/slite-mcp
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
+- WikiDrive MCP — https://github.com/wikidrive-app/wikidrive-mcp（ChatGPT・Claude Code・Cursor・Codex・Gemini CLI 間でプレーンテキストの作業ルールと手順メモを同期する MCP ブリッジ。OAuth 2.1 リモート MCP / `npx -y wikidrive-mcp` 対応、`[SECRET]` 自動マスキング・1ステップ Undo 付き · https://wikidrive.app/en-global?utm_source=github&utm_medium=awesome&utm_campaign=global_202612）
 
 ---
 
