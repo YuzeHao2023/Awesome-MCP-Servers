@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- AgentLeak — https://github.com/yagobski/agentleak — MCP server and CLI for privacy-leakage testing of multi-agent LLM systems: preflight checks, code and trace scanning for personal data leaked through inter-agent messages and tool calls, and redaction. Local-first; tooling for the AgentLeak benchmark (IEEE Access 2026). Run via `agentleak mcp` after `pip install agentleak`.
 
 ---
 
