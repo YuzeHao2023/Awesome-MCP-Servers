@@ -364,6 +364,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
+- Firmkit — https://github.com/janwilmake/openpolsia (hosted: https://firmkit.cc/mcp?ref=yuzehao2023) — website and app hosting, own domain, company email, Stripe payments, analytics and Git repos for a company run by AI; OAuth
 
 ---
 
