@@ -375,6 +375,7 @@ Automation platforms and workflow tools.
 - Make (2) — https://github.com/danishashko/make-mcp — Unofficial community fork with 200+ modules, auto-healing, and router support
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
+- Workspace369 — https://github.com/Workspace369-LLC/workspace369-mcp — Official remote MCP server for client-work CRM (proposals, contracts signed online, invoices, projects, scheduling, and client portal)
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
