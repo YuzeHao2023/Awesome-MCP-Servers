@@ -283,6 +283,7 @@ MCP 서버를 검색、설치、관리 및 작업하는 데 도움이 되는 유
 ## 카테고리: 노트 테이킹 (📝)
 
 - Notion — https://github.com/danhilse/notion_mcp
+- WikiDrive MCP — https://github.com/wikidrive-app/wikidrive-mcp (ChatGPT, Claude Code, Cursor, Codex, Gemini CLI 간에 평문 작업 규칙·문서를 동기화하는 크로스-AI MCP 브리지. OAuth 2.1 원격 MCP 및 `npx -y wikidrive-mcp` 지원, `[SECRET]` 자동 마스킹 및 1단계 되돌리기 제공 · https://wikidrive.app/en-global?utm_source=github&utm_medium=awesome&utm_campaign=global_202612)
 
 ---
 

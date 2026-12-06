@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- WikiDrive MCP — https://github.com/wikidrive-app/wikidrive-mcp (Cross-AI plain-text working rules and procedural memory synced across ChatGPT, Claude Code, Cursor, Codex, and Gemini CLI via OAuth 2.1 MCP or `npx -y wikidrive-mcp`, with `[SECRET]` masking and one-step undo · https://wikidrive.app/en-global?utm_source=github&utm_medium=awesome&utm_campaign=global_202612)
 
 ---
 
