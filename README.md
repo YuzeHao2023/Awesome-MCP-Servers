@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- iafri-x402-mcp (30 pay-per-call micro-API tools on Base mainnet USDC via x402 v2, Streamable HTTP at https://x402.iafri.com/mcp) — https://github.com/hpower2/iafri-x402-mcp
 
 ---
 
