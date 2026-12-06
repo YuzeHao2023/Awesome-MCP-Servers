@@ -402,6 +402,7 @@ Social platforms integration.
 - TikTok — https://github.com/Seym0n/tiktok-mcp
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
+- [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) — MIT stdio adapter: search a dated 197-operation catalog, inspect inputs and preview unsent social-data requests. Four tools; paid execution requires a prepaid API key and is disabled by default. GitHub release archive installation (not an npm package-name release). [Documentation](https://socialmediascraper.org/docs/).
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
 
 ---

@@ -380,6 +380,7 @@ Shell、操作系统与任务自动化相关。
 - TikTok — https://github.com/Seym0n/tiktok-mcp
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
+- [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) — MIT stdio 适配器：离线搜索 197 项有日期的操作快照、检查参数并预览未发送的社媒数据请求。4 个工具；收费执行需自备预付费 Key，默认关闭。通过 GitHub 发行归档安装（非 npm 包名上架）。[接口文档](https://socialmediascraper.org/docs/)。
 
 ---
 
