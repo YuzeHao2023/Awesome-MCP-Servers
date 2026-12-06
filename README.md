@@ -293,6 +293,7 @@ Access observability and monitoring systems.
 Web fetching, scraping, and search.
 
 - Puppeteer — https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer
+- [Wall MCP for Independent Products](https://wall.sololemonx.com/en/mcp-guide) — Search independent products and micro-SaaS, then get project details and links. Hosted Streamable HTTP: `https://wall.sololemonx.com/mcp`. Read-only and no key required.
 - Brave Search — https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search
 - Bright Data — https://github.com/luminati-io/brightdata-mcp
 - Dumpling AI — https://github.com/Dumpling-AI/mcp-server-dumplingai
