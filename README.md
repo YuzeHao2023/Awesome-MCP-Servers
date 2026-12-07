@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Sovereign Verify MCP — https://github.com/pjrpjr/sovereign-verify-mcp — Zero-dependency pure Python 3 stdlib MCP server exposing 14 deterministic compliance & FinOps verifiers (EU AI Act, DORA, NIS2, SEC 8-K, CBAM, CRA, HIPAA, Datadog-to-MetricsQL) over stdio and hosted Streamable HTTP endpoints.
 
 ---
 
