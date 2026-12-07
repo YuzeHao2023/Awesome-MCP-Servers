@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- godsagent-ace — https://github.com/DDG0808/godsagent-ace-mcp — Free Augment ACE-grade cloud semantic codebase search, cross-file call-graph context, and smart token-saving compression MCP server for Claude Code, Cursor, Codex CLI & Windsurf (`npx -y godsagent-ace@latest`, live demo: https://ace.godsagent.com/demo).
 - many others in Community Servers and Official Servers
 
 ---

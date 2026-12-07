@@ -96,6 +96,7 @@
 - ⭐ 官方协议实现
 - 数字 1、2、3...：当存在多个实现时的排序标注
 
+- godsagent-ace — https://github.com/DDG0808/godsagent-ace-mcp — 免费公益、对标 Augment ACE 的 云端代码库语义检索与跨文件调用链 MCP（一行 `npx -y godsagent-ace@latest` 接入 Claude Code / Cursor / Codex，免登录在线盲测 5 大开源名仓：https://ace.godsagent.com/demo）。
 ---
 
 # 参考服务器（Reference Servers）
