@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- Fig Email Verification — https://github.com/navin4078/fig-mcp — Checks whether email addresses can receive mail before you send (syntax, MX and an SMTP mailbox check that sends nothing); returns valid, invalid, risky or unknown with a reason.
 
 ---
 
