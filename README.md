@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- Hongyan MCP (Zero-dependency local stdio MCP server for Xiaohongshu/RedNote & Douyin content research, comments, video transcripts, and verified local evidence via your real desktop browser session; 11 tools, MIT) — https://github.com/zhangxun-ai/hongyan-mcp
 
 ---
 
