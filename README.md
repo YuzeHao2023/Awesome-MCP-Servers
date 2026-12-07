@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- PostDovo (hosted social media scheduler: draft, schedule and publish posts to Instagram, LinkedIn, X, TikTok and more; publishing waits for your confirmation; Streamable HTTP with OAuth 2.1 at https://app.postdovo.com/mcp) — https://github.com/postdovo/postdovo-mcp
 
 ---
 
