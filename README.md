@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- Dayze — https://github.com/gohluke/dayze-mcp (Personal life memory for ChatGPT, Claude, Gemini and Cursor: your people, plans, places, money and moments in one private, correctable record over OAuth, with access you can revoke per app. Hosted Streamable HTTP endpoint `https://dayze.com/api/mcp`; official MCP Registry `com.dayze/life-context`.)
 
 ---
 
