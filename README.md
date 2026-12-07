@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- getmcpindex-mcp — https://github.com/tekvisions/getmcpindex-mcp — Read-only search over 36,000+ active MCP servers from the official registry, with install commands for Claude Code, Cursor, Codex, ChatGPT, Claude Desktop and Gemini CLI.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
