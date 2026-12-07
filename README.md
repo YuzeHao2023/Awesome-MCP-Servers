@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- StructMint Automation MCP — https://github.com/stqnbapxao-source/structmint-b2b-automation-kit — Remote Streamable HTTP (`https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp`, zero-auth discovery) & zero-dep `npx` MCP exposing 8 stateless Apify tools for PDF OCR/table diffs, Whisper podcast transcription, R2/S3 bulk WebP media, Sheets sync, dataset dedupe, 2x/4x upscaling, and PageSpeed CWV audits.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
