@@ -410,6 +410,7 @@ Social platforms integration.
 
 Game engines and tooling.
 
+- battle.training (⭐ hosted MCP server for creating, testing, and iterating JavaScript controllers that compete in deterministic tactical battle ladders and sponsored cups) — https://battle.training/docs [MCP: https://api.battle.training/mcp]
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
 
 ---
