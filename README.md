@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- AtMem — https://github.com/aetna000/atmem (Local-first agent memory over SQLite. Signs a Context Receipt for every read and write; `trace` shows which agents were shown a wrong memory and what they wrote afterwards, with reversible quarantine. `uvx --from atmem atmem mcp`)
 
 ---
 
