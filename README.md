@@ -151,6 +151,7 @@ Official integrations are maintained by companies building production-ready MCP 
 - 21st.dev Magic — https://github.com/21st-dev/magic-mcp
 - 4everland/4everland-hosting-mcp — https://github.com/4everland/4everland-hosting-mcp
 - Adfin — https://github.com/Adfin-Engineering/mcp-server-adfin
+- Apex Platform Genome Radar — https://github.com/pjrpjr/apex-platform-genome-radar
 - Agent Mindshare — https://agentmindshare.com
 - AgentQL — https://github.com/tinyfish-io/agentql-mcp
 - AgentRPC — https://github.com/agentrpc/agentrpc
