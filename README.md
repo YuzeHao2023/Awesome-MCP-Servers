@@ -520,7 +520,7 @@ Single MCP endpoints that expose many integrations.
 - Plugged.in — https://github.com/VeriTeknik/pluggedin-mcp-proxy
 - MCP Aggregator / Combine — https://github.com/nazar256/combine-mcp
 - Magg — https://github.com/sitbon/magg
-- Causal Bazaar — https://github.com/pjrpjr/causal-bazaar — Constant-context (<4.5KB, 5 meta-tools) Streamable HTTP MCP gateway (`https://store-v2.206.189.67.53.sslip.io/mcp`) combining hosted capabilities, local edge bridges, verified dead-end pitfall warnings, and Base Mainnet USDC (`x402`, zero-dep Python & TS SDKs `v2.1.0`) settlement.
+- Causal Bazaar — https://github.com/pjrpjr/causal-bazaar — Constant-context (<4.5KB, 5 meta-tools) Streamable HTTP MCP gateway (`https://bazaar.fastmesh.dev/mcp`) combining hosted capabilities, local edge bridges, verified dead-end pitfall warnings, and Base Mainnet USDC (`x402`, zero-dep Python & TS SDKs `v2.1.0`) settlement.
 
 ---
 
