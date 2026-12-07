@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- pjrpjr/fork-any-industry — https://github.com/pjrpjr/fork-any-industry — Zero-dependency clean-room compiler transforming public OpenAPI 3.1/3.0, Swagger 2.0, and GraphQL SDL specs into Python 3 SQLite WAL drop-in replacement servers with bidirectional JSON/CSV migration, active Mealy L* state learning, and 500-round differential equivalence proofs (6 MCP tools).
 - many others in Community Servers and Official Servers
 
 ---
