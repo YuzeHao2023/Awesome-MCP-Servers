@@ -419,6 +419,7 @@ Game engines and tooling.
 Payments, market data, and finance tools.
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
+- Borbur Salary & Tax Calculators — https://borbur.net/developers/ (free remote MCP server, no auth, Streamable HTTP endpoint https://borbur.net/mcp: 2026 take-home pay for Spain, the UK, the US and Canada, 20-country salary tax comparator, employer cost in 17 countries, UAE end-of-service gratuity; official MCP Registry id net.borbur/salary-calculators) [glama](https://glama.ai/mcp/connectors/net.borbur/salary-calculators)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
