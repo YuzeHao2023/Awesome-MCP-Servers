@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- TwoSheep.io (⭐ official MCP server and bot runner for TwoSheep.io, a 100% free, ad-free online alternative to Catan with 12 free expansions, custom hex maps, and 17 keyless stdio tools) — https://github.com/twosheep-io/mcp [npm: @2sheep/mcp]
 
 ---
 
