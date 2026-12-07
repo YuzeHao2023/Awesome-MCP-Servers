@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- Tempmo — https://tempmo.com/ (Free disposable temporary email Remote MCP server at `https://tempmo.com/mcp` with `create_inbox`, `wait_for_email`, `list_emails`, and `read_email` tools)
 
 ---
 
