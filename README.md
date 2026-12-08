@@ -459,6 +459,7 @@ AI model & ML service integrations.
 - PiAPI — https://github.com/apinetwork/piapi-mcp-server
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
+- Nimbus AI Studio (⭐) — https://github.com/backerjim366-maker/nimbus-canvas-mcp - Official remote OAuth 2.1 Canvas MCP server for node-based AI video, image, and 4K upscaling storyboards across 30+ curated models with pre-spend cost quoting
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
 
 ---
