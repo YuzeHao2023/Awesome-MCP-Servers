@@ -488,6 +488,8 @@ Developer-focused MCP servers and tools.
 
 ---
 
+* [stiven-skyward/mekia-connect](https://github.com/stiven-skyward/mekia-connect) 🐍 ☁️ 🏠 🪟 🍎 🐧 - Local-first & remote compact MCP gateway (-82.7% schema overhead) by [Metakron Labs](https://metakronlabs.com) with a 42,890+ compiler-verified bilingual Living Library (ES/EN), local Qwen 4 RAG, 11-language Polyglot Shield, and outbound DLP Proxy.
+
 ## Category: Data Visualization (📊)
 
 Charting and diagram tools.
