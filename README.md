@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- Agent Tools Studio — https://github.com/liujiayi7-vic/agent-tools-studio (Four MIT-licensed Streamable HTTP remote MCP servers for commercial PDF/invoice rendering, company domain intelligence, web-to-Markdown extraction, and website GEO/AI-readiness auditing)
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
