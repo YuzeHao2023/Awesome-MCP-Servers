@@ -505,6 +505,7 @@ Charting and diagram tools.
 Identity and access management.
 
 - Keycloak — https://github.com/ChristophEnglisch/keycloak-model-context-protocol
+- secuveri — https://app.secuveri.com/docs/mcp (official hosted server at https://mcp.secuveri.com/mcp: identity and age verification links, verification outcomes, sanctions/PEP screening; OAuth)
 
 ---
 
