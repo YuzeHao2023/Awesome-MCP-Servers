@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- Boran Compliance MCP (EU VAT/EORI/EPR/Battery Passport/GPSR, zero-auth Streamable HTTP) — https://github.com/szboran-consulting/boran-compliance-mcp
 
 ---
 

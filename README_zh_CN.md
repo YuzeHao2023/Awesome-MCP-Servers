@@ -536,6 +536,7 @@ Shell、操作系统与任务自动化相关。
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy（⭐） — https://github.com/shopsavvy/shopsavvy-mcp-server
+- 柏然跨境电商合规 MCP（欧盟 VAT/EORI/EPR/2027 电池护照/GPSR，免密钥远程 Streamable HTTP） — https://github.com/szboran-consulting/boran-compliance-mcp
 
 ---
 
