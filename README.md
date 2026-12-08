@@ -431,6 +431,8 @@ Payments, market data, and finance tools.
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
+- firmy.ai MCP — https://github.com/mjaskolski/firmy-ai-mcp - Free read-only remote MCP server for Polish company & officer verification (KRS, CEIDG, VAT white list, KRZ insolvency, sanctions, financial statements; https://firmy.ai/mcp)
+
 ---
 
 ## Category: Research & Data (🧬)
