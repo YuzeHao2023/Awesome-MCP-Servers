@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Scavenger Security Labs — https://api.leanupjs.org/docs — Remote Streamable HTTP MCP & x402 Base USDC security API for Solana SPL rug-pull audits, 5-chain EVM token risk scans, and EVM bytecode/EIP-3009 hook checks.
 
 ---
 
