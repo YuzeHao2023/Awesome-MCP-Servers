@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- NicheRadar (Remote Streamable HTTP MCP for B2B/SaaS Opportunity Discovery & ICP Briefs, zero-auth sandbox: `https://nicheradar.lumorb.com/mcp`) — https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api?utm_source=github&utm_medium=directory&utm_campaign=nr22_growth_seo&utm_content=yuzehao_awesome_mcp_servers
 
 ---
 
