@@ -512,6 +512,7 @@ Identity and access management.
 
 Single MCP endpoints that expose many integrations.
 
+- IntelliCore A2A — https://a2a.intelliliving.kr — Paid remote MCP + A2A endpoint for Korean-market compliance skills (Korean statutory business-disclosure inspection, payment-gateway configuration scan, multilingual document rendering); 25 free credits per network per UTC day, no card.
 - SkillBoss — https://github.com/heeyo-life/skillboss-mcp — One API key for 100+ AI services (Claude, GPT, Gemini, DeepSeek, images, video, data scraping, payments, email, and more). OpenAI-compatible. Works in Claude Code, Cursor, Windsurf.
 - MCPJungle — https://github.com/mcpjungle/MCPJungle
 - Rube — https://rube.composio.dev
