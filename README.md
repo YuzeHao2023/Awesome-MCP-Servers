@@ -337,7 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
-- BestAffiliatePrograms.cc - https://github.com/founden-bot/bestaffiliateprograms-mcp (Open remote MCP server at https://bestaffiliateprograms.cc/api/mcp for 4,132+ source-verified affiliate programs and 2027 SaaS commission benchmarks)
+- BestAffiliatePrograms.cc - https://github.com/founden-bot/bestaffiliateprograms-mcp (Open remote MCP server at https://bestaffiliateprograms.cc/v1/mcp for 4,132+ source-verified affiliate programs and 2027 SaaS commission benchmarks)
 
 ---
 
