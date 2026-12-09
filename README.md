@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- AIreceptionists.cc (Remote Streamable HTTP, 121 AI receptionists pricing & missed-call ROI benchmark) - https://aireceptionists.cc/api/mcp
 
 ---
 
