@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- SwipeHarbor (Hosted Streamable HTTP MCP server v1.3.0 with 10 tools, 6 workflow prompts, and OAuth 2.0/2.1 for multi-network ad intelligence across NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube, and Rumble spoken VSL transcripts) — https://swipeharbor.com/mcp
 
 ---
 
