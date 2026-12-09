@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- Hemmingway MCP Server — https://github.com/lukeckprobierts/hemmingway-mcp-server — Zero-dependency stdio and hosted Streamable HTTP MCP server for fast OpenAI-compatible inference, human-like prose drafting, and offline AI-cliché scanning.
 
 ---
 
