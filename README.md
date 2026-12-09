@@ -535,6 +535,8 @@ Translation and language services.
 
 Security-focused servers and scanning tools.
 
+- OLEG x402 Security & DevTools — https://x402.fored.id (Remote Streamable HTTP MCP server at `https://x402.fored.id/mcp` with 250+ live DNS/TLS, HTTP security headers, CSP/CORS, OpenAPI, Dockerfile, and supply-chain audit tools)
+
 - Semgrep — https://github.com/semgrep/mcp
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
