@@ -147,6 +147,7 @@ These are example/reference servers and core SDK examples demonstrating MCP feat
 
 Official integrations are maintained by companies building production-ready MCP servers for their platforms. (Marked with ⭐ when present)
 
+- CareerBoom — https://mcp.careerboom.ai
 - 1mcpserver — https://github.com/particlefuture/1mcpserver
 - 21st.dev Magic — https://github.com/21st-dev/magic-mcp
 - 4everland/4everland-hosting-mcp — https://github.com/4everland/4everland-hosting-mcp
