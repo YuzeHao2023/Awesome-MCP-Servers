@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- textbee (⭐) - https://github.com/textbee/textbee-mcp (send and read SMS through your own Android phone and number: send, wait for replies, check delivery, manage webhooks. Hosted with sign-in or local via npx)
 
 ---
 
