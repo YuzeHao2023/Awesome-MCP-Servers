@@ -432,6 +432,9 @@ Payments, market data, and finance tools.
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
+- [US SaaS Sales Tax Nexus & 2027 CA SB 122 MCP](https://github.com/jintao818/us-saas-sales-tax-2027-ca-sb122-kit) - Hosted Streamable HTTP MCP & MIT kit screening all 51 US jurisdictions for B2B SaaS taxability, economic nexus thresholds, and 2027 CA SB 122 seat apportionment.
+- [Etsy CSV & IRS Schedule C Reconciler MCP](https://github.com/jintao818/etsy-schedule-c-2026-reconciler-kit) - Hosted Streamable HTTP MCP & MIT kit reconciling Etsy Monthly Statement CSVs, 12%/15% Offsite Ads bleed, and QuickBooks/Xero/Wave/Schedule C exports.
+- [Stripe & Shopify 2026 Form 1099-K Reconciler MCP](https://github.com/jintao818/stripe-shopify-1099k-2026-kit) - Hosted Streamable HTTP MCP & MIT kit reconciling Stripe Balance & Shopify Payout CSVs against 2026 Form 1099-K Box 1a thresholds and hidden payment fees.
 
 ## Category: Research & Data (🧬)
 
@@ -487,6 +490,7 @@ Developer-focused MCP servers and tools.
 - many others in Community Servers and Official Servers
 
 ---
+- [2027 AI API & SaaS Sunset Auditor MCP](https://github.com/jintao818/n8n-2027-api-sunset-auditor) - Hosted Streamable HTTP MCP & MIT n8n workflow templates auditing codebases and automations against 201 verified 2027 API deprecation & billing cutoffs (OpenAI, Meta Graph v21, Google Workspace MCP).
 
 ## Category: Data Visualization (📊)
 
