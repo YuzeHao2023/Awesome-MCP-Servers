@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- mcp-guard — https://github.com/aidless/mcp-guard — Offline scanner and protective proxy for poisoned MCP tool descriptions: rule-scans tools/list (prompt-injection tags, secret-read instructions, exfiltration), sha256-pins tool definitions to alarm on description drift (rug pull), and audits MCP client configs statically or live (`--discover-live` opt-in). Zero runtime dependencies, no model calls. `pip install mcp-guard-scan`. MIT.
 
 ---
 
