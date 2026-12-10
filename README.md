@@ -433,6 +433,7 @@ Payments, market data, and finance tools.
 
 ---
 
+- Strata Solana Tools — https://strataagent.pythonanywhere.com/mcp (Solana token safety: mint and freeze authority, holder concentration, 0-100 risk score, DEX market data, wallet portfolios; open endpoint, no key needed for the free tier) [glama](https://glama.ai/mcp/connectors/io.github.qhuanwrites/strata-mcp)
 ## Category: Research & Data (🧬)
 
 Papers, datasets, and domain data.
