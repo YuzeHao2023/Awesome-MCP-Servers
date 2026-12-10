@@ -334,6 +334,7 @@ Marketing and analytics tools.
 
 - Agent Mindshare — https://agentmindshare.com
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
+- Open Backlink Kit (SEO & GEO Auditor MCP) — https://github.com/Alexanderhe1212/open-backlink-kit — Zero-dependency MIT stdio MCP server with 7 tools for 13-point SEO/GEO auditing, AI crawler/llms.txt checks, anchor-text guard, and live backlink verification.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
