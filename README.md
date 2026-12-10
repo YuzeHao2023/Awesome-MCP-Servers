@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- AttriKit (attrikit.io by Clashware Sarl) - Privacy-first iOS/Android mobile attribution & subscription revenue reporting MCP server — https://github.com/KamyarTaher/attrikit-mcp
 
 ---
 
