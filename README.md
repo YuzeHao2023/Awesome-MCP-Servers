@@ -422,6 +422,7 @@ Payments, market data, and finance tools.
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
+- AutoCat Scan — https://github.com/ij8055563-wq/Autocat-mec (read-only Solana token risk scan for agents: price, liquidity, holders, mint/freeze authority, LP lock and RugCheck score, plus 176 free tools and 50 decoded Solana errors; no API key or wallet)
 - Chargebee (⭐) — https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol
 - DexPaprika (⭐) — https://github.com/donbagger/dexpaprika-mcp-server
 - Mercado Pago — https://mcp.mercadopago.com/
