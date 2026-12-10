@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- HeyAlgo — https://heyalgo.ai/mcp (Hosted 130+ tool B2B sales, buying signals, cold email, and LinkedIn outbound MCP server, OAuth 2.1)
 
 ---
 
