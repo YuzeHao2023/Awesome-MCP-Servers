@@ -462,6 +462,7 @@ AI model & ML service integrations.
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
 
 ---
+- **[Tokentide](https://tokentide.app/docs/mcp)** - Official remote Streamable HTTP MCP server (`https://api.tokentide.app/mcp`) for live AI model prices, 400+ models, daily quality-vs-cost Pareto frontier, cost estimates and OpenAI-compatible inference with zero data retention.
 
 ## Category: Development Tools (💻)
 
