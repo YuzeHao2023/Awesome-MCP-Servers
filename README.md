@@ -432,6 +432,7 @@ Payments, market data, and finance tools.
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
+- [KovaTools Studio](https://github.com/hugo12358/kovatools-mcp-server) — Stateless zero-retention Remote MCP server (`https://kovatoolsstudio.com/api/mcp`, v12.0.0) with 12 deterministic finance, EU VAT/EN 16931, Japan T-number, contract, WCAG, and 14-pack statutory compliance tools.
 
 ## Category: Research & Data (🧬)
 
