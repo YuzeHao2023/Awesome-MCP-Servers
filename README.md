@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- ChiroFlow Clinic Growth — https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp (Free zero-auth remote Streamable HTTP MCP server at https://chiroflow.ai/api/mcp for chiropractic marketing benchmarks, Google review math, offer ROI modeling, and live clinic AI search visibility checks)
 
 ---
 
