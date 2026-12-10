@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- **[Ultra](https://www.ultramcp.com)** — https://github.com/ultramcp/ultra-plugins (Official remote Streamable HTTP MCP server at https://www.ultramcp.com/mcp, with per-user OAuth. Search and update a team's knowledge base, find and run shared skills, and create or find work cards, within each person's workspace permissions.)
 
 ---
 
