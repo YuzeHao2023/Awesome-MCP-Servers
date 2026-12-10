@@ -396,6 +396,7 @@ Shell, OS, and task automation.
 
 Social platforms integration.
 
+- AutoReels (hosted remote MCP server, OAuth 2.1: create faceless AI video series that post on a schedule to TikTok, YouTube, Instagram, Facebook, Bluesky, Telegram and X; list, pause and resume series; see failed videos with the reason) — https://autoreels.ai/ai-assistants [endpoint: https://autoreels.ai/mcp]
 - BlueSky — https://github.com/keturiosakys/bluesky-context-server
 - YouTube — https://github.com/anaisbetts/mcp-youtube and https://github.com/kimtaeyoon83/mcp-server-youtube-transcript
 - Spotify — https://github.com/varunneal/spotify-mcp
