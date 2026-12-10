@@ -363,6 +363,7 @@ Cloud vendors and orchestration.
 - Kubernetes (multiple implementations) — https://github.com/strowk/mcp-k8s-go (1), https://github.com/weibaohui/k8m (2), https://github.com/StacklokLabs/mkp (3)
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
+- Floo — https://getfloo.com/docs/guides/mcp (remote MCP server at https://api.getfloo.com/mcp, Streamable HTTP, Bearer `FLOO_KEY`; build and run production web apps with hosting, Postgres, auth, scheduled jobs and storage, 40 tools)
 - Render — https://render.com/docs/mcp-server
 
 ---
