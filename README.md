@@ -163,6 +163,7 @@ Official integrations are maintained by companies building production-ready MCP 
 - Notion — https://github.com/makenotion/notion-mcp (official)
 - Stripe — https://github.com/stripe/agent-toolkit/tree/main (⭐)
 - PayPal — https://github.com/paypal/agent-toolkit/tree/main (⭐)
+- Rixl — https://github.com/rixlhq/skills (⭐)
 - Tinybird — https://github.com/tinybirdco/mcp-tinybird (⭐)
 - Cloud-run, AWS, Azure, Google offerings — various official MCP servers in the awslabs and Google repos under modelcontextprotocol.
 
@@ -364,6 +365,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
+- Rixl (⭐) — https://github.com/rixlhq/skills — Official read-only MCP server and AI agent skills for Rixl media infrastructure (`https://api.rixl.com/mcp`, Streamable HTTP)
 
 ---
 
