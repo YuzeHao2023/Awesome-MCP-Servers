@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- CleanTranscript — https://github.com/zhaolinnan12/youtube-transcript-toolkit (Free zero-auth Remote Streamable HTTP MCP server at https://cleantranscript.com/mcp for extracting, searching, and cleaning YouTube & Shorts transcripts into timestamp-free TXT, Obsidian YAML Markdown, SRT, and WebVTT.)
 
 ---
 
