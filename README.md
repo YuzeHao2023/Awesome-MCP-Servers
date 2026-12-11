@@ -320,6 +320,7 @@ Web fetching, scraping, and search.
 
 Mapping and geolocation.
 
+- Bitvoya — https://github.com/seanbabalala/bitvoya-mcp (Hosted remote MCP server for curated luxury hotel search, structured VIP perks & official loyalty SNP comparison, and secure booking handoff)
 - Campertunity — https://github.com/campertunity/mcp-server
 - Google Maps — https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
