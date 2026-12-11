@@ -624,6 +624,7 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 
 ---
 
+- doc2schema — https://github.com/shadow1x88/doc2schema
 # Clients
 
 Clients and UI tools that consume MCP servers:
