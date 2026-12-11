@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- FAIR Appraisers (6,400+ U.S. personal-property appraiser registry + CC BY 4.0 fee dataset, `https://mcp.fairappraisers.org/mcp`) — https://github.com/Appraisily/fair-appraisers-mcp
 
 ---
 
