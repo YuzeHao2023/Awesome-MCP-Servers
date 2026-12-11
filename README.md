@@ -290,6 +290,8 @@ Access observability and monitoring systems.
 
 ## Category: Search & Web (🔍)
 
+- [Health Vietnam Medical MCP Server](https://healthvietnam.com/en/ai-agent) - Public, zero-auth Streamable-HTTP remote MCP server (`https://healthvietnam.com/mcp`) for evidence-based medical guide search, knowledge graph traversal, and 16 validated clinical calculators across 8 languages.
+
 Web fetching, scraping, and search.
 
 - Puppeteer — https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer
