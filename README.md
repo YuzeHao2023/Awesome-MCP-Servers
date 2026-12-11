@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Oriancy Sovereign B2B & Compliance MCP (pure-HTTP remote MCP servers on mcp.apify.com for US SEC Form D funding signals, 6-list global/EU sanctions screening, EU/FR KYB & VIES VAT checks, public tenders, and EU TARIC duties) — https://github.com/oriancy/oriancy-mcp-servers
 
 ---
 
