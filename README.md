@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- SameDayDesk Gateway - https://github.com/epistemedeus/x402-url-extractor - Hosted MCP that reads, extracts, and enriches public pages. Keyless trial, then 0.05 USDC to read or extract and 0.25 USDC to enrich.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
