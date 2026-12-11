@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- SocialBatchAPI (Read-only batch social media data & transcripts across 16 global and Chinese platforms via Streamable HTTP MCP https://socialbatchapi.com/mcp and npx socialbatchapi) — https://github.com/mcncarl/socialbatchapi [npm: socialbatchapi, PyPI: socialbatchapi]
 
 ---
 
