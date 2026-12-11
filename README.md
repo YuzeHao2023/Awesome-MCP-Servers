@@ -365,7 +365,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
-- Rixl (⭐) — https://github.com/rixlhq/skills — Official read-only MCP server and AI agent skills for Rixl media infrastructure (`https://api.rixl.com/mcp`, Streamable HTTP)
+- Rixl (⭐) — https://github.com/rixlhq/skills — Official MCP server and multi-platform AI agent plugins/skills (Claude Code, Codex, Cursor) for Rixl media infrastructure (`https://api.rixl.com/mcp`, Streamable HTTP)
 
 ---
 
