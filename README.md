@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- Nuttle — https://github.com/shiyue1250/nuttle (Local-first library of the posts, reply threads, group chats and videos you read; Claude Code, Codex or any MCP client can search it and quote the originals. Open source, AGPL-3.0.)
 
 ---
 
