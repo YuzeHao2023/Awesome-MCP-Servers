@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- KYB — https://github.com/alex09x/kyb (Shared, Git-backed knowledge base for a fleet of coding agents: versioned entries, tasks and incidents, hybrid keyword and vector search; MCP over HTTP)
 
 ---
 
@@ -542,6 +543,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- XRef — https://github.com/alex09x/xref — Read-only stdio MCP server for binary analysis: cross-references, callers, pseudo-C and pseudo-C# for ELF, Mach-O, PE and .NET
 
 ---
 
