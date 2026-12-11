@@ -354,7 +354,6 @@ Personal knowledge and notes integrations.
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
 - Ekamula — https://github.com/walkover-mcp/ekamula (hosted remote server at https://mcp.ekamula.com/mcp; long-term memory for your AI: saves what matters as you work and recalls it in later chats, OAuth sign-in)
 
-
 ---
 
 ## Category: Cloud Platforms (⚡)
