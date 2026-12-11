@@ -513,6 +513,7 @@ Identity and access management.
 Single MCP endpoints that expose many integrations.
 
 - SkillBoss — https://github.com/heeyo-life/skillboss-mcp — One API key for 100+ AI services (Claude, GPT, Gemini, DeepSeek, images, video, data scraping, payments, email, and more). OpenAI-compatible. Works in Claude Code, Cursor, Windsurf.
+- X-APIKEY — https://github.com/thieuhoangviet/x-apikey-mcp — Zero-dependency MCP server for [X-APIKEY](https://x-apikey.com) (`https://api.x-apikey.com/v1`) providing OpenAI-compatible LLM chat, 4K image generation, XVoice Studio MP3 TTS, and B2B digital catalog tools with self-serve pay-as-you-go billing.
 - MCPJungle — https://github.com/mcpjungle/MCPJungle
 - Rube — https://rube.composio.dev
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
