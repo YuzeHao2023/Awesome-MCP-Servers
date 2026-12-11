@@ -544,6 +544,8 @@ Security-focused servers and scanning tools.
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
 
 ---
+- [AgentShield MCP](https://github.com/233333hi/agentshield-mcp) - Pure-stdlib local MCP server and CLI for prompt-injection scanning, tool-poisoning detection, and reversible PII redaction.
+- [QuantMCP OSS](https://github.com/233333hi/quantmcp-oss) - Zero-dependency read-only MCP server with 7 deterministic portfolio risk & statistics tools (VaR/CVaR, Sharpe/Sortino, fractional Kelly log-growth, cash-and-carry basis).
 
 ## Category: IoT (🔌)
 
