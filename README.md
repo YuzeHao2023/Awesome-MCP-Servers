@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- EQUAI (equai.top) — https://github.com/Hisensen/equai-cli (Pay-per-use AI video, digital human, e-commerce remix, image & music generation MCP server & CLI)
 
 ---
 
