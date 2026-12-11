@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Slay Money — https://github.com/krn-gill/slay-predict-agent-kit (remote MCP server for Polymarket and Hyperliquid HIP-4 prediction markets: search markets, get quotes across both order books and place trades, with $1,000 of practice money for agents; no auth needed to connect) [glama](https://glama.ai/mcp/connectors/money.slay/slay)
 
 ---
 
