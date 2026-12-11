@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Ask Phoenix APOE4.com (APOE4 lab targets, graded evidence and Alzheimer's prevention trials) — https://thephoenix.community/mcp
 
 ---
 
