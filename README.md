@@ -420,6 +420,7 @@ Payments, market data, and finance tools.
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
+- FacturNorm EN 16931 (EU e-invoice validation for XRechnung 3.0, ZUGFeRD 2.5, Factur-X 1.09 & Peppol BIS 3.0; 7 tools, remote Streamable HTTP MCP + stdio bridge) — https://github.com/eliovermeer/facturnorm-en16931-mcp [glama](https://glama.ai/mcp/connectors/com.facturnorm/factur-norm-en-16931-mcp)
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
 - Chargebee (⭐) — https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol
