@@ -304,6 +304,7 @@ Web フェッチ、スクレイピング、検索。
 - Playwright — https://github.com/executeautomation/mcp-playwright
 - Websearch (SearXNG) — https://github.com/mnhlt/WebSearch-MCP and https://github.com/ihor-sokoliuk/mcp-searxng
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
+- remolova — https://github.com/daiki-lova/remolova-releases - 普段ログイン済みの Chrome の裏タブをフォーカス・IME を奪わず操作する Mac ローカル MCP サーバー＆Skills over MCP（AI 呼び出しゼロ約 4 秒再生・33 禁止ドメイン・CDP 通信層ドライラン）([公式サイト](https://remolova.com/ja))
 - Scrapeless やその他の Web スクレイピングに特化した MCP サーバーはコミュニティサーバーに多数リストされています。
 
 ---
