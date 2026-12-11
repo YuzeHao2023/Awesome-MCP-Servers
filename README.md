@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- remolova — https://github.com/daiki-lova/remolova-releases - Local macOS AI browser automation & Skills over MCP server for background tabs in your signed-in Chrome, with zero-LLM ~4s replay, 33 blocked domains, and CDP network-layer Dry Run ([Website](https://remolova.com/))
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
