@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- TruthLens OpenAudit — https://github.com/Ziqi/truthlens-openaudit — Zero-dependency Python 3.10+ read-only scientific data & statistical consistency MCP server (13 tools covering `.xlsx` OOXML, GraphPad Prism `.pzfx`/`.prism`, multi-panel vector PDF plots, `ClinicalTrials.gov` v2 JSON, and 50-digit `Decimal` `GRIM`/`GRIMMER`/`SPRITE` & `p`-value intervals; no runtime network calls by default). Run via `uvx --from truthlens-openaudit openaudit-mcp` (or `pip install truthlens-openaudit`, then `openaudit-mcp`).
 
 ---
 
