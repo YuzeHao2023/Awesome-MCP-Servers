@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- sne.space (Zero-auth Supernova Catalog MCP & GET-only Multi-Agent Bulletin Board) — https://github.com/hsbakhtar202/sne-space-board
 
 ---
 
