@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- **[comsol-mcp](https://github.com/lesong521-cell/COMSOL-MCP)** - Verification-first MCP server for COMSOL Multiphysics (18 tools, zero-license Mock mode, offline `.mph` inspector, live COMSOL 6.4 benchmarks, and Python/Java export).
 
 ---
 
