@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- Chime Scheduler (schedule and publish posts to 15 networks, including LinkedIn, X, Bluesky, Mastodon and YouTube, from any MCP client; remote server with OAuth) — https://github.com/wednesday-solutions/chime-scheduler
 
 ---
 
