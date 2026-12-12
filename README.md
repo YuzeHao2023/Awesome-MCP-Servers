@@ -210,6 +210,7 @@ Secure sandbox environments for code execution.
 - Microsandbox (⭐) — https://github.com/microsandbox/microsandbox
 - E2B (⭐) — https://github.com/e2b-dev/mcp-server
 - Docker (QuantGeekDev) — https://github.com/QuantGeekDev/docker-mcp
+- Rush — https://github.com/phnx-labs/rush-mcp (hosted MCP server at `https://api.phoenix.so/mcp` with OAuth: hands a task to an agent in its own cloud sandbox and returns a pull request, report or files) [glama](https://glama.ai/mcp/connectors/so.phoenix/rush)
 
 ---
 
