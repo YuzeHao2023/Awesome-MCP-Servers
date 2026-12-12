@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- U.S. Government Public Data (40+ federal data APIs, free hosted, no keys) — https://github.com/arvindrk/us-gov-public-data
 
 ---
 
