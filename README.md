@@ -569,7 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
-- Teamdock — https://teamdock.ai/mcp - Hosted WooCommerce shops and their back office (orders, products, tickets, Peppol invoices) for AI assistants; OAuth, changes approved by a person
+- Teamdock — https://teamdock.ai/mcp - Hosted WooCommerce shops and their back office (orders, products, tickets, Peppol invoices) for AI assistants; OAuth, refunds, invoices and customer messages wait for a person's approval
 
 ---
 
