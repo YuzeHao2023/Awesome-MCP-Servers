@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Zentinel MCP — https://github.com/zentinelll/zentinel-mcp — Official MCP server for AI-assisted penetration testing scoping, SOC 2/ISO 27001/HIPAA/OWASP compliance standards, and anonymized vulnerability case studies. Remote endpoint: `https://zentinel.dev/api/mcp` · MCP Registry `io.github.zentinelll/zentinel-mcp`.
 
 ---
 
