@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Moonlist Auto-Trade (24/7 non-custodial Base Mainnet spot trading rules, Vault monitoring, and AI Auto-Pilot via Remote MCP) — https://trade.moonlist.site/mcp ([docs](https://moonlist.app/docs.html), [glama](https://glama.ai/mcp/connectors/io.github.yenmulla/moonlist-auto-trade))
 
 ---
 
