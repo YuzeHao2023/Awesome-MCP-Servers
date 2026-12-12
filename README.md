@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- MCPMails (⭐, Remote Streamable HTTP MCP for real physical USPS mail, Certified Mail, EDDM & custom-domain email fleets) — https://github.com/FlicLabs/mcpmails-mcp
 
 ---
 
