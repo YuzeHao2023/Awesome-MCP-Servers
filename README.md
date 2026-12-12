@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- x402-mcp (480+ pay-per-call data APIs for agents, paid in USDC via x402, with an exactly-once ledger against double charges) — https://github.com/Kopachelli/x402-mcp [glama](https://glama.ai/mcp/servers/Kopachelli/x402-mcp)
 
 ---
 
@@ -442,6 +443,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- socrata-mcp (query 88 Socrata government open-data portals: data.gov, NYC, Chicago, CDC; no API keys) — https://github.com/Kopachelli/socrata-mcp [glama](https://glama.ai/mcp/servers/Kopachelli/socrata-mcp)
 
 ---
 
