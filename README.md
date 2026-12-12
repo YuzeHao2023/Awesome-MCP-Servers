@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- decision-cascade (⭐) — https://github.com/slavabars/decision-cascade — local typed decision engine MCP for Noul/Choice/Score probabilities, Apache-2.0.
 
 ---
 
