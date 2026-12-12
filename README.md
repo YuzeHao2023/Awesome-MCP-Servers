@@ -430,7 +430,6 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
-- [usernamap/eu-b2b-compliance-mcp](https://github.com/usernamap/eu-b2b-compliance-mcp) ☁️ - Hosted Streamable HTTP MCP server (`https://compliance.bltech.tech/mcp`, 27 read-only tools, Official MCP Registry `tech.bltech/eu-b2b-compliance-api@2.24.0`): validates & converts 7 European e-invoice formats (Factur-X PDF/A-3, Peppol BIS 3.0, XRechnung 3.0, Dutch NLCIUS, Norway EHF 3.0, Denmark 0184 CVR, Austrian ebInterface, Italian FatturaPA, Polish KSeF, Spanish Facturae), live EU VIES Art. 138, French INSEE SIRENE, OpenPeppol Directory & ISO 20022 SEPA `pain.001`/`pain.008`/`camt.053` XML. Free Tier-0 sandbox (zero signup).
 - EU B2B Compliance & Factur-X MCP — https://github.com/usernamap/eu-b2b-compliance-mcp (hosted Streamable HTTP MCP at https://compliance.bltech.tech/mcp with 27 read-only tools for Pan-EU/Nordics e-invoicing, live EU VIES Art. 138, French INSEE SIRENE, OpenPeppol & ISO 20022 SEPA XML; free Tier-0 sandbox) [glama](https://glama.ai/mcp/connectors/tech.bltech/eu-b2b-compliance-api)
 
 ---
