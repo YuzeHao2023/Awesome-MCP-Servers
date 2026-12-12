@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- CAPO Solana Rug Checker — https://capo-playbook.github.io/capo/check/ — Free, read-only remote MCP server for informational Solana token security screening. `check_solana_token` runs a 12-check red-flag screen on a token mint (mint and freeze authority, Token-2022 extensions, top-holder concentration, liquidity and more); `get_capo_info` returns tool links. Remote endpoint: `https://capo-rugbot.capo-research-labs.workers.dev/mcp` (Streamable HTTP, no API key). Not financial advice.
 
 ---
 
