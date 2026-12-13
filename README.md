@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- free-search MCP (@free-search/mcp) — https://github.com/terry2010/free-search-mcp - Keyless multi-engine web search across 25 free engines with failure-aware fallback and consensus fan-out; `npx -y @free-search/mcp`, no API key or account.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
