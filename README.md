@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- isonyma: https://isonyma.com/mcp (remote MCP server, Streamable HTTP at https://api.isonyma.com/mcp). Detects account farms, multi-accounting and free trial abuse in AI apps and SaaS; read-only tools, docs tools work without a key.
 
 ---
 
