@@ -444,6 +444,8 @@ Papers, datasets, and domain data.
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
 
 ---
+- **[PeptideCompare.co](https://peptidecompare.co/mcp)** ([Docs](https://peptidecompare.co/developers) | [Dataset](https://github.com/founden-bot/us-peptide-prices)) — Free, no-auth remote MCP server returning verified 30-day cash prices across 457 US prescribing peptide & NAD+ telehealth clinics and FDA 503A compounding status (CC BY 4.0 dataset DOI `10.5281/zenodo.25139094`).
+
 
 ## Category: AI Services (🤝)
 
