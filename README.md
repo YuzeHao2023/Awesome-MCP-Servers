@@ -234,6 +234,7 @@ Access to cloud storage platforms.
 - Box (⭐) — https://developer.box.com/guides/box-mcp/
 - VideoDB (agent-toolkit) — https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol (⭐)
 - Microsoft 365 — https://github.com/softeria/ms-365-mcp-server
+- Nubbo — https://nubbo.app/integrations/mcp/
 
 ---
 
