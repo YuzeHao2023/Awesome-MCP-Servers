@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- Rewarx Studio — https://www.rewarx.com/lang/en/rewarx-mcp (Official remote Streamable HTTP MCP server at `https://www.rewarx.com/mcp` with OAuth 2.1 for AI e-commerce product photography, background removal, virtual model try-on, and packaging mockups; Official MCP Registry: `io.github.rewarxstudio/rewarx`)
 
 ---
 
