@@ -558,6 +558,8 @@ MCP servers for device and IoT integration.
 Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
+- Mentioned in Podcasts — https://github.com/mentionedinpodcasts/mip-mcp — Search 28,900+ books recommended across 140+ podcasts with verbatim quotes and timestamped audio clips (6 read-only tools via npx @mentionedinpodcasts/mcp-server)
+
 - Pollinations — https://github.com/pollinations/model-context-protocol
 
 ---
