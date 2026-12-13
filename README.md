@@ -623,6 +623,7 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 (For the exhaustive long list of community servers and links, refer to the aggregated listings in community and official sections across the MCP ecosystem. This README collects and organizes the major categories and many example projects; the community maintains a rapidly growing set of servers — check the linked repos for the latest.)
 
 ---
+- YPipe Open Medical Reasoning MCP — https://github.com/neurosymbolic-ai/open-medical-reasoning (Open CC-BY-4.0 clinical reasoning & WHO ATC drug-interaction KnowledgeModules with public MCP at https://ypipe.com/mcp and local zero-egress execution)
 
 # Clients
 
