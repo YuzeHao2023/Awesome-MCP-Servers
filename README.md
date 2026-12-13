@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- Mirvio (Hosted Streamable HTTP MCP server v1.1.1 with 7 tools and 9 cloud video/audio ad-creative operations: reframe, compress, metadata replacement, Creative Mesh, Audio Mesh, thumbnails, audio split, and video/audio join) — https://mirvio.ai/mcp
 
 ---
 
