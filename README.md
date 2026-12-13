@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- MyLastWill (free 501(c)(3) nonprofit remote MCP server & Agent Skill with 15 zero-auth tools for U.S. will & codicil drafting, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate audits, and IRA tax-alpha calculations; endpoint: https://mylastwill.org/mcp) — https://github.com/FlicLabs/mylastwill-mcp
 
 ---
 
