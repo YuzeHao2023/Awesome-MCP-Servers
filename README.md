@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- CoopRank Game Server Benchmarks (⭐) — https://github.com/YANW-RGB/game-server-ram-benchmarks (read-only Streamable HTTP MCP server at https://cooprank.com/api/mcp providing Docker-verified RAM sizing formulas, TCP/UDP firewall ports, 123 troubleshooting playbooks, and hosting cost benchmarks for 72 multiplayer co-op games) [Registry: io.github.YANW-RGB/cooprank-mcp]
 
 ---
 
