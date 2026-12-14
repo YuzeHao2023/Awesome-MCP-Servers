@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Webin Intelligence Gateway — https://github.com/webinstudio-plugins/webin-x402-mcp-gateway — Hosted Streamable HTTP (`https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp`) and zero-dependency local stdio MCP server for sub-millisecond prompt-injection and invisible Unicode firewalling, GitHub/DNS/SSL audits, Google OSV CVE checks, URL-to-Markdown conversion, and KRX/SaaS signals (MIT, free previews + optional x402 Base USDC).
 
 ---
 
