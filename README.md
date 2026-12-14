@@ -430,6 +430,8 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- x402Pilot (Cross-chain x402 clearinghouse and 45-tool MCP server (`https://apix402data.com/mcp` & `npx -y apix402data-mcp`) with Veto402 pre-payment firewall, Vault402 scoped spend sub-keys, SEC EDGAR, Solana/EVM DeFi, and DevOps security audits) — https://github.com/CoachyBit/apix402data-mcp
+
 
 ---
 
