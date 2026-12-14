@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- ShipReady Metrics — https://github.com/persooninc/shipreadymetrics-mcp — Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue. Hosted server, read-only, public repositories only: `https://shipreadymetrics.com/mcp`
 
 ---
 
