@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- CompBond — https://github.com/compbond/compbond-open-data (zero-auth read-only remote MCP server with 7 tools for 50-state US workers' comp class codes, statutory settlement caps, commercial surety bond limits & BLS QCEW/SOII open data; docs: https://compbond.com/developers) [glama](https://glama.ai/mcp/connectors/com.compbond/us-wc-surety)
 
 ---
 
