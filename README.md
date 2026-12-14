@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- Vodka GTA MCP — https://github.com/lpm-ai/vodkagta-mcp (local GPU compatibility checks and frame-time analysis for VODKA)
 
 ---
 
