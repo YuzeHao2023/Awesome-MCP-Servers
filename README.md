@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Cazimi (planetary retrograde timing) — https://cazimi.live/methodology#api (remote, read-only, no auth: `https://cazimi.live/api/mcp`; retrograde station times for Mercury through Pluto to the minute, from NASA JPL DE421)
 
 ---
 
