@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Central Bank Rates — https://github.com/AllRates-Today/central-bank-mcp (official exchange rates from about 140 central banks and 68 tax and customs authorities, each with the institution's own rate date; stdio via npm `@allratestoday/central-bank-mcp` or hosted at `https://allratestoday.com/api/mcp`)
 
 ---
 
