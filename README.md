@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- Onyxcine PDF MCP — https://github.com/THANGHYPER/onyxcine-pdf-mcp — Zero-dependency MIT MCP server & n8n kit for rendering HTML, Markdown, and JSON templates into print-ready PDFs or 1200x630 OG cards via https://onyxcine.com/pdf.
 - many others in Community Servers and Official Servers
 
 ---
