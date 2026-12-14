@@ -535,6 +535,7 @@ Translation and language services.
 
 Security-focused servers and scanning tools.
 
+- Deadfall Security — https://github.com/alexcarney460-hue/deadfall-security-quickstart — Remote Streamable HTTP MCP server (`https://deadfallbench-portal.vercel.app/api/mcp`, Official MCP Registry `si.ghostpinelabs/deadfall-security@1.0.0`) exposing 5 read-only tools for active-defense cyber AI models, 13-benchmark proof (0.83% InjecAgent ASR, 0.00% CAVR), Ed25519 certificate verification, and Strict-ZDR gateway health.
 - Semgrep — https://github.com/semgrep/mcp
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
