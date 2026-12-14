@@ -576,6 +576,7 @@ Commerce and marketplace integrations.
 
 Orchestration and data pipeline platforms.
 
+- Fulcra Context (⭐) — https://github.com/fulcradynamics/fulcra-context-mcp
 - Keboola (⭐) — https://github.com/keboola/keboola-mcp-server
 
 ---
