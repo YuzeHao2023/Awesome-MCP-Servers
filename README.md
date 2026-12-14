@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- QuorumProof (⭐) — https://quorumproof.com/docs/ — Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, Official MCP Registry `com.quorumproof/quorumproof-mcp`) with zero-LLM verification tools for live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits, C# vs SQL Server banker's rounding checks, and AWS RDS/SQL Extended Support calculators.
 
 ---
 
