@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- PitchSeal - https://github.com/Bibarud/pitchseal - Open-source self-hosted interactive proposals, dynamic pricing, SHA-256 e-signatures, client onboarding, and native JSON-RPC 2.0 /mcp server in Rust (MIT)
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
