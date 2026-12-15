@@ -313,7 +313,7 @@ Web fetching, scraping, and search.
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
-- [Juanwar89/tablens-mcp](https://github.com/Juanwar89/tablens-mcp) 🐍 🏠 - Opt-in Chrome MV3 extension + zero-dependency Python MCP server (10 annotated tools) for inspecting already-logged-in tabs with local C++20/Python secret redaction (-96.7% context tokens) and human Approve/Reject action gates.
+- TabLens MCP — https://github.com/Juanwar89/tablens-mcp
 
 ---
 
