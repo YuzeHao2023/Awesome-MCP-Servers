@@ -445,6 +445,8 @@ Papers, datasets, and domain data.
 
 ---
 
+- [tmlr-group/Spatial-Harness](https://github.com/tmlr-group/Spatial-Harness/tree/main/spatial_harness/examples/mcp_server) 🐍 🏠 - Stateful 3D MuJoCo physics engine MCP server (NeurIPS 2026) exposing 14 deterministic spatial reasoning, camera control, metric distance, and headless 3D rendering tools.
+
 ## Category: AI Services (🤝)
 
 AI model & ML service integrations.
