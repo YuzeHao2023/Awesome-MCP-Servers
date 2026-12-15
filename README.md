@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Binance Liquidation Price (exact Binance USD-M futures liquidation price from the maintenance-margin brackets, mark price and distance to liquidation; public data, no API key) — https://github.com/axeautomate1-ui/binance-liquidation-price
 
 ---
 
