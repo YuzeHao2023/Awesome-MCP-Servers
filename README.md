@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Signal Brief — https://github.com/ChengTang1205/signal-brief (zero-auth, free hosted 7-tool Remote MCP server for 120 bilingual CN/EN finance/macro/AI feeds, 45+ live global asset quotes, and arbitrary ticker technical indicators MA/RSI/MACD/52W) [glama](https://glama.ai/mcp/connectors/io.github.ChengTang1205/signal-brief)
 
 ---
 
