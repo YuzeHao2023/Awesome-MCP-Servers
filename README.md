@@ -544,6 +544,7 @@ Security-focused servers and scanning tools.
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
 
 ---
+- DARWIN Income MCP — https://github.com/ryder777777/darwin-omega-wealth-swarm — Pay-per-call x402 MCP: scam/drainer fingerprint scans, EVM risk digests, bug-bounty scope intel; USDC on Base, no API keys. Remote: https://darwin-omega-wealth-swarm-grj8.onrender.com/mcp
 
 ## Category: IoT (🔌)
 
