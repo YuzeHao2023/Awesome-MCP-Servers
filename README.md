@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- CompsAPI — https://compsapi.com/docs#mcp (remote: `https://api.compsapi.com/mcp`, eBay and resale marketplace sold prices)
 
 ---
 
