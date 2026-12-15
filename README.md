@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- PQBlocks MCP — https://github.com/PQBlocks/pqblocks-mcp — Helps coding assistants choose the right post-quantum cryptography package for a task, with its install line, import and a tested quickstart. Read-only, runs locally over stdio with no API key.
 
 ---
 
