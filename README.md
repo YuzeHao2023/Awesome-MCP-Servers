@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- ReadAnyDoc (parse PDFs, scans and Office files to Markdown/JSON, page citation per value) — https://github.com/arpitpatel25/ReadAnyDoc
 
 ---
 
