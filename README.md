@@ -674,6 +674,7 @@ Frameworks and scaffolding for building MCP servers:
 - Check each server repo for documentation about transports (stdio, SSE, HTTP), authentication, and example clients.
 - This ecosystem evolves rapidly — many new servers, clients, and frameworks are added frequently. If you maintain a server, ensure the repo has clear installation and security instructions.
 - [SkillFlow MCP Server](https://github.com/rafsilva85/skillflow-mcp-server) - Search and discover AI agent skills from the SkillFlow marketplace. Browse 500+ skills with trust metrics, categories, and ratings.
+- [apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) - 10-in-1 MCP suite for B2B contact leads, AI Search (GEO) & SEO audit, docs/OpenAPI RAG chunking, SEC EDGAR XBRL filings, arXiv/PubMed papers, YouTube transcripts, HN/Hiring intent, Shopify & GitHub intelligence.
 
 <div align="right">
     <b><a href="#Contents">↥ back to top</a></b>
