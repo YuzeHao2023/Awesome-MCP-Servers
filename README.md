@@ -375,6 +375,7 @@ Automation platforms and workflow tools.
 - Make (2) — https://github.com/danishashko/make-mcp — Unofficial community fork with 200+ modules, auto-healing, and router support
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
+- Velopact — https://github.com/AliAdil55/velopact-mcp — Zero-knowledge AES-256-GCM e-signatures, offline Ed25519 seals, 86 MCP tools in 916-token Verifiable Code Mode (https://velopact.com/mcp/code, 97.2% reduction), and 30 compliance/security packs.
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
