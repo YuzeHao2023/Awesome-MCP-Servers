@@ -417,6 +417,7 @@ Game engines and tooling.
 ## Category: Finance (💹)
 
 Payments, market data, and finance tools.
+- FounderSync — https://foundersync.io/docs/ai-agents/overview (remote MCP server for cofounder agreements, equity contribution tracking and cap tables; OAuth)
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
