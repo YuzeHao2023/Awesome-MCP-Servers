@@ -428,6 +428,7 @@ Payments, market data, and finance tools.
 - PayPal (⭐) — https://github.com/paypal/agent-toolkit
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
+- Exit Reality — https://github.com/5xbb/exitreality-mcp (sell-side exit pricing for Solana tokens: quotes the buy, then the sell of the exact tokens received, reads the mint for Token-2022 exit risks, and returns a verdict, round-trip cost and a size sweep; hosted MCP at https://exitreality.archlinuxonthinkpad.workers.dev/mcp, free tools plus a 10-call trial, then 0.005 USDC per call via x402 on Solana)
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
