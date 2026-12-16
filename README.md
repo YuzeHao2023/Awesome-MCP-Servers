@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- ZapToll — https://github.com/agrandrey-sys/zaptoll (hosted pay-per-call data MCP for finance and real-estate agents: stocks, crypto, SEC filings, insider trades, earnings, economic data, property risk; new keys get $5 of free credits, no card; remote MCP at https://zaptoll.com/mcp) [glama](https://glama.ai/mcp/connectors/com.zaptoll/mcp)
 
 ---
 
