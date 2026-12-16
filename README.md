@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- SinoBridge (China Used Cars & Machinery Export MCP) — https://github.com/luoxiafeng-1990/sinobridge-mcp
 
 ---
 
