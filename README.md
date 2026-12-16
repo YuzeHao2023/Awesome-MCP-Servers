@@ -614,6 +614,7 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 - Box community server — https://github.com/hmk/box-mcp-server
 - Browser MCPs — multiple implementations for local and remote browser automation
 - bytebase/dbhub — https://github.com/bytebase/dbhub
+- CADground — https://github.com/flatlogic/cadground — Local 3D scan inspection, measurements and editable CAD through MCP.
 - Calculator — https://github.com/githejie/mcp-server-calculator
 - CalDAV MCP — https://github.com/dominik1001/caldav-mcp
 - Context-aware & discovery servers (context-awesome, ref, etc.)
