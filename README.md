@@ -429,6 +429,7 @@ Payments, market data, and finance tools.
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
+- baseguard402-mcp (15 Base Mainnet x402 v2 USDC intelligence APIs from $0.002–$0.01 + 0-USDC free trial tool; zero-dep Python stdio & remote HTTP MCP) — https://github.com/mirkoleesch-ai/baseguard402-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
