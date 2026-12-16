@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- FeedMCP (Hosted OAuth 2.1 remote MCP & local stdio bridge with 4 compact tools covering 193 read-only endpoints across 21 global & Chinese social media and 4 ad library platforms: YouTube, X, Instagram, TikTok, Reddit, LinkedIn, Meta/Google/LinkedIn/TikTok Ads, Xiaohongshu, Douyin, WeChat, Bilibili) — https://github.com/FeedMCP/social-media-mcp [npm: @feedmcp/mcp] [Remote: https://api.feedmcp.com/mcp]
 
 ---
 
