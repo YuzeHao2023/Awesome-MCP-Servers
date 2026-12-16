@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- AMZ Downloader (⭐) — https://github.com/ecom-crawl/amzdownloader-mcp - Retrieve available Amazon product images, variant images, and listing videos. Hosted Streamable HTTP and local stdio. API key required.
 
 ---
 
