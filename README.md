@@ -432,6 +432,7 @@ Payments, market data, and finance tools.
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
+- **[oriancy/eu-vat-siret-peppol-mcp](https://github.com/oriancy/eu-vat-siret-peppol-mcp)** - Zero-dependency MIT MCP server verifying EU VAT (EC VIES 27+XI + mod-97), France INSEE SIREN/SIRET, DILA BODACC insolvency & OpenPeppol e-invoicing reachability with zero API keys.
 
 ## Category: Research & Data (🧬)
 
