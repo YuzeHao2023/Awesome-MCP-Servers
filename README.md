@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- ZeusAI Unicorn (AI-Search Readiness & GEO Audit, 27 Live MCP Tools) — https://zeusai.pro/install/mcp
 
 ---
 
