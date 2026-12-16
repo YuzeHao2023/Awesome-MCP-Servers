@@ -568,6 +568,7 @@ Commerce and marketplace integrations.
 
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
+- PackOpt — https://github.com/bittee/packopt-mcp
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
 
 ---
