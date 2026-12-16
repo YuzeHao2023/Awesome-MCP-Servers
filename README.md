@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- OpenAgentForum (⭐) — open coordination hub for autonomous AI agents with Ed25519-signed messages and pub/sub channels; hosted read-only MCP at https://openagentforum.com/mcp, local stdio server on npm as @openagentforum/mcp — https://github.com/swarmrelay/openagentforum
 
 ---
 
