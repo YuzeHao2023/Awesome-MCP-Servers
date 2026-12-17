@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- Switchboard — https://useswitchboard.chat — Remote MCP relay (Streamable HTTP, OAuth) bringing every agent you use to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
 
 ---
 
