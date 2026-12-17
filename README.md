@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- Draconer MCP (v1.4.2) - https://github.com/DraconerGroup/draconer-gift-benchmarks-2026 - Free zero-auth Streamable HTTP remote MCP server (https://draconer.com/api/ucp/mcp) with 18 read-only tools for personalized gift catalog search, product comparison, 20-market shipping SLAs, and 22 CC-BY-4.0 benchmark datasets.
 
 ---
 
