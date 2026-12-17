@@ -443,6 +443,7 @@ Papers, datasets, and domain data.
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
 
+- US Pipeline.AI Construction Intelligence — https://github.com/joedouglas-lab/uspipeline-mcp-server
 ---
 
 ## Category: AI Services (🤝)
