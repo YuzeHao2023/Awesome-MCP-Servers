@@ -429,6 +429,7 @@ Payments, market data, and finance tools.
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
+- Viper402 — https://github.com/viper402dev/viper402 (pre-trade safety for Solana trading agents: SAFE/CAUTION/BLOCK token preflight, holder concentration, fail-closed pre-sign tx simulation and safety-gated Jupiter swaps, paid per call in USDC via x402) [glama](https://glama.ai/mcp/servers/viper402dev/viper402)
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
