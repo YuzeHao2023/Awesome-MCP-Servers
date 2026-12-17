@@ -520,6 +520,7 @@ Single MCP endpoints that expose many integrations.
 - Plugged.in — https://github.com/VeriTeknik/pluggedin-mcp-proxy
 - MCP Aggregator / Combine — https://github.com/nazar256/combine-mcp
 - Magg — https://github.com/sitbon/magg
+- ModelPop AI — https://github.com/modelpop-ai/modelpop-mcp-server — Unified MCP server (hosted remote HTTP `https://modelpop.dev/mcp` & local `npx`) for frontier LLMs, AI video (Seedance 2.5, MiniMax-H3, HappyWan, Grok 1.5), AI image (GPT Image 2.6, Nano Banana Pro/3), and Discord-free Midjourney with automatic $0 failure refunds.
 
 ---
 
