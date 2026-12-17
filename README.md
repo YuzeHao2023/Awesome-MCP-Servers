@@ -374,6 +374,7 @@ Automation platforms and workflow tools.
 - Make (⭐) — https://github.com/integromat/make-mcp-server
 - Make (2) — https://github.com/danishashko/make-mcp — Unofficial community fork with 200+ modules, auto-healing, and router support
 - Taskade (⭐) — https://github.com/taskade/mcp
+- Temple Board — https://github.com/rescue888/temple-protocol — Git-native personal task board for humans and AI agents with an MCP stdio server, escrowed credits and an append-only hash-chained ledger
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
