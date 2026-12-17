@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- Arr Remote MCP — https://github.com/corytron/arr-remote-mcp — Remote MCP for a self-hosted Sonarr (Radarr, Prowlarr, Bazarr and Profilarr are planned): TV library, queue, health and stuck-download imports, behind OAuth with a passkey
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
