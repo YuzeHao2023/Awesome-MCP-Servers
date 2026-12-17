@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- GiftAnalyzer (remote AI gift finder MCP & HTTP x402 server analyzing public social profiles and curating real gifts across eBay, Etsy, Amazon, and Open Library; 5 free tools + 3 paid AI tools via Stripe passes $9+ or Base USDC x402) — https://github.com/theguysaccount/giftanalyzer-mcp
 
 ---
 

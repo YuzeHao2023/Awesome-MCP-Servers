@@ -548,6 +548,7 @@ AI モデルおよび ML サービスとの統合。
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- GiftAnalyzer（公開SNSプロフィールを分析し、予算と配送締切内で eBay・Etsy・Amazon・Open Library から購入可能なギフトを提案するリモート AI ギフト検索 MCP ＆ HTTP x402 サーバー；無料ツール5種＋Stripe/Base USDC x402 有料AIツール3種） — https://github.com/theguysaccount/giftanalyzer-mcp
 
 ---
 
