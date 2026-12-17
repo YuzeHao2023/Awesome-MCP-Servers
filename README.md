@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Indian Statute MCP (zero-dependency Node.js STDIO MCP server for Indian DPDP Act 2023, IT Act 2000 & MSMED Act 2006 compliance summaries) — https://github.com/kinverylong-ai/indian-statute-mcp
 
 ---
 
