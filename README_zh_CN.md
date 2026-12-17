@@ -536,6 +536,7 @@ Shell、操作系统与任务自动化相关。
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy（⭐） — https://github.com/shopsavvy/shopsavvy-mcp-server
+- GiftAnalyzer（远程 AI 礼物搜索 MCP 与 HTTP x402 服务器，分析公开社交主页并在预算与物流截止期内跨 eBay、Etsy、Amazon 与 Open Library 筛选真实可购礼物；含 5 个免费工具 + 3 个付费 AI 工具，支持 Stripe 或 Base USDC x402） — https://github.com/theguysaccount/giftanalyzer-mcp
 
 ---
 

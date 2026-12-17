@@ -550,6 +550,7 @@ AI 與機器學習服務整合：
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy（⭐） — https://github.com/shopsavvy/shopsavvy-mcp-server
+- GiftAnalyzer（遠端 AI 禮物搜尋 MCP 與 HTTP x402 伺服器，分析公開社群主頁並在預算與物流截止期內跨 eBay、Etsy、Amazon 與 Open Library 篩選真實可購禮物；含 5 個免費工具 + 3 個付費 AI 工具，支援 Stripe 或 Base USDC x402） — https://github.com/theguysaccount/giftanalyzer-mcp
 
 ---
 
