@@ -430,6 +430,8 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- US Compliance Validator MCP — https://github.com/xiaomo945/us-compliance-validator-mcp — Zero-PII MIT Node.js MCP server validating US IFTA 58-jurisdiction fuel tax, OSHA 29 CFR 1904 ITA CSVs, and SSA EFW2 512-byte W-2 layouts.
+- EU Trade Preflight API & MCP — https://github.com/xiaomo945/eu-trade-preflight-api — MIT-licensed Node.js MCP server and stateless Worker validating German XRechnung 3.0 EN 16931 XML, EUDR GeoJSON polygons, and EU DPP GS1 links.
 
 ---
 
@@ -484,6 +486,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- OpenAPI MCP Optimizer — https://github.com/xiaomo945/openapi-mcp-optimizer — MIT-licensed Node.js MCP server stripping bloated OpenAPI 3.0/3.1 schemas into compact MCP tool manifests to cut context-window token overhead.
 - many others in Community Servers and Official Servers
 
 ---
@@ -542,6 +545,8 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- MCP Security Token Auditor — https://github.com/xiaomo945/mcp-security-token-auditor — MIT-licensed Node.js MCP server statically auditing `mcp.json` configurations for least privilege, ANSI/base64 prompt poisoning, and leaked tokens.
+- AI Slopsquat & OSV License Guard MCP — https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp — MIT-licensed Node.js MCP server checking AI-suggested npm/PyPI dependencies against slopsquatting, OSV CVEs, and copyleft SPDX risks.
 
 ---
 
