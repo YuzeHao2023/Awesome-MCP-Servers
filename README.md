@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- Firma — https://github.com/mmajoris/firma — Open-source, self-hosted ESIGN/UETA electronic signature platform built for AI agents over Streamable HTTP MCP and REST, with PDF flattening, hash-chained audit certificates, and zero-upload SHA-256 verification
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
