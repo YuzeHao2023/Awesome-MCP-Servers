@@ -424,6 +424,7 @@ Payments, market data, and finance tools.
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
 - Chargebee (⭐) — https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol
 - DexPaprika (⭐) — https://github.com/donbagger/dexpaprika-mcp-server
+- Leilão de Imóveis Brasil — https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp — Hosted remote MCP server (Streamable HTTP, no login/API key) to search real properties up for auction across Brazil with bid, appraisal, discount, closing date and official auctioneer/bank link. Endpoint: https://leilaodeimoveisbr.com.br/mcp
 - Mercado Pago — https://mcp.mercadopago.com/
 - PayPal (⭐) — https://github.com/paypal/agent-toolkit
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
@@ -566,6 +567,7 @@ Books, libraries, and creative tools.
 
 Commerce and marketplace integrations.
 
+- Achadinho — https://github.com/alexgurrao/achadinho-mcp — Hosted remote MCP server (Streamable HTTP, no login/API key) to search and compare real products for sale in Brazil with checked, dated prices and official-store links. Endpoint: https://ofertasachadinhos.com.br/mcp
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
