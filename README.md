@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- Beyibo Growth MCP (Offline mobile app-growth tools for Apple Ads CPT bids, Google Ads n-gram waste, 42-country PPP pricing, ad creative wedges, 1-star review clustering, ASO metadata audits, and paywall unit economics) — https://github.com/berdemyahsi/beyibo-growth-mcp
 
 ---
 
