@@ -469,6 +469,7 @@ Developer-focused MCP servers and tools.
 
 - CentralMind/Gateway — https://github.com/centralmind/gateway
 - Currents (⭐) — https://github.com/currents-dev/currents-mcp
+- DatumGuard — https://github.com/tjwnsdhfz/datumguard — Local MCP server that reopens DXF drawings to check dimensions and detect gaps in exterior walls.
 - Octocode — https://github.com/bgauryy/octocode-mcp
 - OpenAPI Schema Explorer — https://github.com/kadykov/mcp-openapi-schema-explorer
 - OpenRPC — https://github.com/shanejonas/openrpc

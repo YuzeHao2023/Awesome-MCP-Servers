@@ -340,6 +340,7 @@ MCP 서버를 검색、설치、관리 및 작업하는 데 도움이 되는 유
 ## 카테고리: 개발 도구 (💻)
 
 - Currents (⭐) — https://github.com/currents-dev/currents-mcp
+- DatumGuard — https://github.com/tjwnsdhfz/datumguard — DXF 도면을 다시 읽어 치수를 검증하고 외벽이 끊긴 곳을 찾는 로컬 MCP 서버입니다.
 
 ---
 
