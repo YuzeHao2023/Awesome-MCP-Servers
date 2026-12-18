@@ -526,6 +526,7 @@ Shell、操作系统与任务自动化相关。
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- 天纪紫微 / Tianji Ziwei（零依赖 STDIO MCP 服务器与 Agent Skill，确定性紫微斗数三层叠宫排盘与《天纪》阳宅 64 卦起卦，MIT 开源，配套在线工具 https://tianji-ziwei-a26.pages.dev）— https://github.com/xuejinwei97/tianji-ziwei-skill
 
 ---
 

@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- Tianji Ziwei (Zero-dependency STDIO MCP server & Agent Skill for deterministic Ziwei Doushu 3-layer charts and Yangzhai 64-hexagram lookup, MIT, paired with https://tianji-ziwei-a26.pages.dev) — https://github.com/xuejinwei97/tianji-ziwei-skill
 
 ---
 
