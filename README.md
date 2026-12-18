@@ -364,6 +364,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
+- GeminiLaunch (Remote Streamable HTTP MCP server with 11 tools to publish HTML, React JSX, and static ZIP websites directly to live HTTPS URLs with free SSL, SEO metadata, and optional custom domains; free tier includes 3 live sites and 20 publishes/day) — https://www.geminilaunch.com/mcp (`https://www.geminilaunch.com/api/mcp`, https://github.com/FlicLabs/agent-skills)
 
 ---
 
