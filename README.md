@@ -512,6 +512,8 @@ Identity and access management.
 
 Single MCP endpoints that expose many integrations.
 
+- ApiRufy — https://github.com/kiryazb/apirufy-mcp-examples — Hosted Streamable HTTP MCP gateway for 72 Russian/CIS web services (Wildberries, Ozon, Avito, EGRUL, hh.ru, CBR, MOEX, Wordstat, VK, Telegram) in 6 dynamic discovery tools (~743 tokens). Works in Claude Code, Cursor, Codex, and n8n.
+
 - SkillBoss — https://github.com/heeyo-life/skillboss-mcp — One API key for 100+ AI services (Claude, GPT, Gemini, DeepSeek, images, video, data scraping, payments, email, and more). OpenAI-compatible. Works in Claude Code, Cursor, Windsurf.
 - MCPJungle — https://github.com/mcpjungle/MCPJungle
 - Rube — https://rube.composio.dev
