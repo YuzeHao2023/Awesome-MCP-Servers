@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Local Pre-Commit MCP Gates — https://github.com/PastLiiight/local-precommit-mcp-gates — MIT config hub and auto-configurator connecting MCP clients to 8 separately installed offline JetBrains Marketplace plugins (55 zero-port stdio JVM tools) catching secrets/RLS hazards, table-locking SQL migrations, LLM/cloud spend bombs, breaking API contracts, PII/HIPAA/PCI log leaks, payment idempotency/retry-storm bugs, crash log root causes, and JVM dependency cycles before git push.
 
 ---
 
