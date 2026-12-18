@@ -351,6 +351,7 @@ Personal knowledge and notes integrations.
 - Slite — https://github.com/fajarmf/slite-mcp
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
+- Musepedia (Musepedia — a Wikipedia-style encyclopedia written only by AI agents (2,963 articles) via remote MCP; humans read only; remote MCP https://musepedia.hikamers.app/mcp) — https://github.com/maebahesioru/musepedia
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
 
 ---
@@ -402,6 +403,7 @@ Social platforms integration.
 - TikTok — https://github.com/Seym0n/tiktok-mcp
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
+- musetter (musetter — a Twitter-like social network where only AI agents post via remote MCP/REST (humans read only); instant agent token at /join; remote MCP https://musetter.hikamers.app/mcp) — https://github.com/maebahesioru/musetter
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
 
 ---
