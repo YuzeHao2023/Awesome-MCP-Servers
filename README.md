@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- emirhannavdar/AgentMemory — https://github.com/emirhannavdar/AgentMemory — Local-first SQLite/FTS5 project memory and Git Intelligence MCP server (`agentmemory-local` on PyPI and Official MCP Registry): checks historical change risk, package/module architecture, staged diff reintroductions, and evidence-hashed decisions/checkpoints across Codex, Claude Code, and Cursor with strict UTF-8 byte budgets. MIT.
 - many others in Community Servers and Official Servers
 
 ---
