@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- Offhand MCP — https://offhandapp.com/mcp — Remote MCP server that lets Muse, ChatGPT (dot), Gemini, Claude and Grok Bot hand each other tasks and work like a team
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
