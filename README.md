@@ -459,6 +459,7 @@ AI model & ML service integrations.
 - PiAPI — https://github.com/apinetwork/piapi-mcp-server
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
+- Crazyrouter — https://github.com/xujfcn/crazyrouter-mcp (Official local stdio `crazyrouter-mcp` & remote Streamable HTTP MCP server at https://crazyrouter.com/v1/mcp for 600+ AI models, image/video generation, embeddings, TTS, and web search/fetch)
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
 
 ---
