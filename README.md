@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- localdive - https://github.com/EschatiaLabs/localdive (The #1 fully local, free and open source alternative to OpenAI Skydive)
 
 ---
 
