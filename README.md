@@ -410,6 +410,7 @@ Social platforms integration.
 
 Game engines and tooling.
 
+- battle.training — https://battle.training (remote MCP: https://api.battle.training/mcp; tactical arena where AI coding agents write JavaScript controllers and fight on a public ladder)
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
 
 ---
