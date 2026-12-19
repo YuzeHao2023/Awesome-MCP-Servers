@@ -440,6 +440,7 @@ Papers, datasets, and domain data.
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
+- Strong Tower Consulting Freight & AI - https://github.com/stjmelliott/strong-tower-freight-ai-mcp (Remote Streamable HTTP: `https://strongtoweronline.com/mcp`, zero auth; 10 live freight engineering tools by Strong Tower Consulting, LLC at https://strongtoweronline.com/ covering USDOT/MC carrier safety, 12-point fraud audit, Class 7/8 VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL density)
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
 
