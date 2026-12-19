@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- HumanCalls — https://github.com/Hire-Overseas/humancalls-mcp (Remote Streamable HTTP: `https://humancalls.ai/mcp`, OAuth 2.1; A trained human caller phones a US or Canadian business on your agent's behalf and returns typed answers, a summary, recording, and transcript)
 
 ---
 
@@ -313,6 +314,7 @@ Web fetching, scraping, and search.
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
+- Hire Overseas — https://github.com/Hire-Overseas/hire-overseas-mcp (Remote Streamable HTTP: `https://api.hireoverseas.com/mcp`, keyless; Search 78,000+ vetted remote professionals across the Philippines, Latin America, and Africa, benchmark salaries, calculate savings, and request intros)
 
 ---
 
