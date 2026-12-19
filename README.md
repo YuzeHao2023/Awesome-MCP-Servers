@@ -410,6 +410,8 @@ Social platforms integration.
 
 Game engines and tooling.
 
+- Bingofy Music Bingo (remote Streamable HTTP, no auth: `https://www.bingofy.co/api/mcp`; generates and styles 1–10 printable Spotify music bingo cards in 3x3/4x4/5x5 with live SVG Card 1 previews and photo uploads) — https://www.bingofy.co/blog/music-bingo-in-chatgpt
+
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
 
 ---
