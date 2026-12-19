@@ -432,6 +432,7 @@ Shell、操作系统与任务自动化相关。
 - PiAPI — https://github.com/apinetwork/piapi-mcp-server
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
+- Scenepond（⭐） — https://github.com/lingozhi/scenepond-mcp
 - ZenML（⭐） — https://github.com/zenml-io/mcp-zenml
 
 ---
