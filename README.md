@@ -535,6 +535,7 @@ Translation and language services.
 
 Security-focused servers and scanning tools.
 
+- SignerScan — https://github.com/benkelaya/signerscan-mcp — Remote MCP server (`https://mcp.signerscan.com/mcp`, OAuth 2.1, 18 tools) for real-time multi-chain EVM governance, proxy upgrades, Safe multisig quorums, centralization risk scores, and USDT/USDC blacklist checks across Ethereum, Arbitrum, Optimism, Base, and Polygon.
 - Semgrep — https://github.com/semgrep/mcp
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
