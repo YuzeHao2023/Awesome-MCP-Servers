@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Resync — https://resyncsecrets.com — Remote MCP server (`https://app.resyncsecrets.com/api/mcp`, OAuth) for a hosted team secrets manager built on OpenBao: list projects, environments and key names, set or delete keys after confirmation, and read named values, each read recorded in the audit log.
 
 ---
 
