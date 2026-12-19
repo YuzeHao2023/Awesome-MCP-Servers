@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- LocalMCP (self-hosted MCP server for local files, shell, desktop UI, multi-device access & multi-agent handoffs across Windows/macOS/Linux; Apache-2.0) — https://github.com/ssesweb/local-mcp [npm: localmcp-cli]
 
 ---
 
@@ -603,6 +604,7 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 - APISIX-MCP — https://github.com/api7/apisix-mcp
 - Apple Notes — https://github.com/RafalWilinski/mcp-apple-notes
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- LocalMCP (self-hosted MCP server for local files, shell, desktop UI, multi-device access & multi-agent handoffs across Windows/macOS/Linux; Apache-2.0) — https://github.com/ssesweb/local-mcp [npm: localmcp-cli]
 - AWS EC2 Pricing — https://github.com/trilogy-group/aws-pricing-mcp
 - Backup — https://github.com/hexitex/MCP-Backup-Server
 - Basecamp — https://github.com/georgeantonopoulos/Basecamp-MCP-Server
