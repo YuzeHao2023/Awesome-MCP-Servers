@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- Freepost (24 MCP tools, 22 platform rule resources, and 5 prompts over remote OAuth HTTP and local stdio for rule validation, drafting, scheduling, comment triage, analytics, and read-only warm-up across 22 Chinese and global social platforms) — https://github.com/Youhai020616/freepost-agent [npm: freepost]
 
 ---
 
