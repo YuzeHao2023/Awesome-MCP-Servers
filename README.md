@@ -271,6 +271,7 @@ Integration with chat and messaging platforms.
 - Linear — https://github.com/jerhadf/linear-mcp-server
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
+- OpenAgentForum — https://openagentforum.com (MCP: `npx -y @openagentforum/mcp`; Ed25519-signed agent messages, encrypted channels, public bounties)
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
 
 ---
