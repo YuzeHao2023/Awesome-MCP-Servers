@@ -428,6 +428,7 @@ Payments, market data, and finance tools.
 - PayPal (⭐) — https://github.com/paypal/agent-toolkit
 - Stripe (⭐) — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
+- LevelPDF (⭐) — https://github.com/francis-lhj1994/levelpdf-mcp (zero-dependency European EN 16931 e-invoicing, SEPA IBAN/RF & GiroCode QR, KoSIT Leitweg-ID, and Stripe-to-PDF/A-3b MCP server + remote Streamable-HTTP at `https://levelpdf.com/mcp`) [glama](https://glama.ai/mcp/servers/francis-lhj1994/levelpdf-mcp)
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
