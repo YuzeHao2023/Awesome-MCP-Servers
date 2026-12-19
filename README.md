@@ -375,6 +375,7 @@ Automation platforms and workflow tools.
 - Make (2) — https://github.com/danishashko/make-mcp — Unofficial community fork with 200+ modules, auto-healing, and router support
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
+- Inventory Management - ILP (I Love Purchasing) (⭐) — https://github.com/LancasterAgentic/ilovepurchasing-mcp — Hosted Streamable HTTP MCP server (`https://api.ilovepurchasing.com/mcp`, OAuth 2.0 + DCR) for SMB demand forecasting, deterministic buy lists, and native purchase orders across 79 verified ERPs
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
