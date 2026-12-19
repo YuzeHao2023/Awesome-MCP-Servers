@@ -410,6 +410,7 @@ Social platforms integration.
 
 Game engines and tooling.
 
+- OpenVFX — https://github.com/open-era/OpenVFX (remote MCP server that finds game visual effects by description and returns JavaScript or TypeScript code)
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
 
 ---
