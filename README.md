@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Fahali (read-only market-risk judgment for AI agents: portfolio and crypto risk, contagion, stress testing, crash precursors, and signed pre-trade clearance receipts; predictive warnings are registered before the outcome exists and scored against realized prices, misses published) — https://github.com/Future-Legends-Inc/fahali-mcp
 
 ---
 
