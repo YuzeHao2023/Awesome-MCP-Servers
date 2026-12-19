@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- Magic UI MCP (⭐) — https://github.com/magicuidesign/mcp — Official MCP server for [Magic UI](https://magicui.design/) providing live access to React and Tailwind CSS component registry metadata, install instructions, source code, and examples (`listRegistryItems`, `getRegistryItem`). [npm: @magicuidesign/mcp]
 - many others in Community Servers and Official Servers
 
 ---
