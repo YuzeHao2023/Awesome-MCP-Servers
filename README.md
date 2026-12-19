@@ -325,6 +325,7 @@ Mapping and geolocation.
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
 - IP2Location.io — https://github.com/ip2location/mcp-ip2location-io
 - QGIS — https://github.com/jjsantos01/qgis_mcp
+- [Strong Tower Freight MCP](https://strongtoweronline.com/api) - Open zero-auth remote Streamable HTTP MCP server (`https://strongtoweronline.com/mcp`) and MIT repo ([strong-tower-freight-mcp](https://github.com/stjmelliott/strong-tower-freight-mcp)) by [Strong Tower Consulting](https://strongtoweronline.com/) for USDOT/MC carrier vetting, ANSI X12 freight EDI validation, U.S. EIA diesel FSC, FMCSA state census, and lane math.
 
 ---
 
