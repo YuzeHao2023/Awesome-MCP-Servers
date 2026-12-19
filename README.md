@@ -442,6 +442,8 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Pasal.id (Indonesian legislation & Constitutional Court decisions) — https://github.com/Aturio/pasal-id-mcp
+- Aturio Regional Law (Singapore, Malaysia, Brunei & Sri Lanka legislation) — https://github.com/Aturio/aturio-readers
 
 ---
 
