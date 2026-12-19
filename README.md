@@ -272,6 +272,9 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- InkCardHQ — https://github.com/IRL-MCPs/ink-card-mcp (Remote Streamable HTTP: `https://inkcardhq.com/mcp`, OAuth 2.1; Real pen-written cards and physical gift cards, mailed from our card desk)
+- SendRealInk — https://github.com/IRL-MCPs/send-real-ink-mcp (Remote Streamable HTTP: `https://sendrealink.com/mcp`, OAuth 2.1; Send real handwritten letters on heavy stationery with real pen ink and postage stamps)
+- USPSProof — https://github.com/IRL-MCPs/usps-proof-mcp (Remote Streamable HTTP: `https://uspsproof.com/mcp`, OAuth 2.1; Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat)
 
 ---
 
@@ -285,6 +288,7 @@ Access observability and monitoring systems.
 - sslmon — https://github.com/firesh/sslmon-mcp
 - Signoz — https://github.com/DrDroidLab/signoz-mcp-server
 - VictoriaMetrics — https://github.com/VictoriaMetrics-Community/mcp-victoriametrics
+- StayedLive — https://github.com/IRL-MCPs/stayed-live-mcp (Remote Streamable HTTP: `https://stayedlive.com/mcp`, OAuth 2.1; 24/7 website, competitor change, restock, and backlink takedown monitor)
 
 ---
 
@@ -313,6 +317,7 @@ Web fetching, scraping, and search.
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
+- OverseasSalary — https://github.com/IRL-MCPs/overseas-salary-mcp (Remote Streamable HTTP: `https://overseassalary.com/mcp`, OAuth 2.1; Global 2026 offshore salary benchmark estimates and hiring plans)
 
 ---
 
@@ -337,6 +342,9 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- HumanSecretShop — https://github.com/IRL-MCPs/human-secret-shop-mcp (Remote Streamable HTTP: `https://humansecretshop.com/mcp`, OAuth 2.1; Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding)
+- PostEscrow — https://github.com/IRL-MCPs/post-escrow-mcp (Remote Streamable HTTP: `https://postescrow.com/mcp`, OAuth 2.1; Direct-publisher guest posts backed by 12-month live escrow)
+- SubmitMyDir — https://github.com/IRL-MCPs/submit-my-dir-mcp (Remote Streamable HTTP: `https://submitmydir.com/mcp`, OAuth 2.1; Launch your product across 50+ startup & AI directories)
 
 ---
 
@@ -352,6 +360,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- ShareMyReport — https://github.com/IRL-MCPs/share-my-report-mcp (Remote Streamable HTTP: `https://sharemyreport.com/mcp`, OAuth 2.1; Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages)
 
 ---
 
@@ -377,6 +386,12 @@ Automation platforms and workflow tools.
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
+- BookWithHuman — https://github.com/IRL-MCPs/book-with-human-mcp (Remote Streamable HTTP: `https://bookwithhuman.com/mcp`, OAuth 2.1; Real human assistants call venues that do not offer online booking and lock in your slot)
+- FloristDrop — https://github.com/IRL-MCPs/florist-drop-mcp (Remote Streamable HTTP: `https://floristdrop.com/mcp`, OAuth 2.1; Same-day local flower delivery arranged directly with top-rated neighborhood florists)
+- GetRealQuotes — https://github.com/IRL-MCPs/get-real-quotes-mcp (Remote Streamable HTTP: `https://getrealquotes.com/mcp`, OAuth 2.1; Real human operators call local vendors and return 3 itemized quotes)
+- HumanCancel — https://github.com/IRL-MCPs/human-cancel-mcp (Remote Streamable HTTP: `https://humancancel.com/mcp`, OAuth 2.1; Real human advocates sit on hold to cancel subscriptions and negotiate lower bills)
+- PortalFiler — https://github.com/IRL-MCPs/file-it-mcp (Remote Streamable HTTP: `https://portalfiler.com/mcp`, OAuth 2.1; Submit legacy web forms and business or civic portals with verified confirmation proof)
+- PrintDropHQ — https://github.com/IRL-MCPs/print-drop-mcp (Remote Streamable HTTP: `https://printdrophq.com/mcp`, OAuth 2.1; Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets)
 
 ---
 
@@ -389,6 +404,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- RealUserQA — https://github.com/IRL-MCPs/real-user-qa-mcp (Remote Streamable HTTP: `https://realuserqa.com/mcp`, OAuth 2.1; Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video)
 
 ---
 
