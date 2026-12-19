@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- Telebee (⭐) — Hosted remote MCP server (`https://api.telebee.ai/mcp`, OAuth 2.1) that lets AI agents place real phone calls to US and Canadian numbers, navigate phone menus, wait on hold, and return transcripts — https://telebee.ai
 
 ---
 
