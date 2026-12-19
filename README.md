@@ -418,6 +418,7 @@ Game engines and tooling.
 
 Payments, market data, and finance tools.
 
+- TickPulse24 MCP — https://github.com/benkelaya/tickpulse24-mcp (remote Streamable HTTP MCP at `https://mcp.tickpulse24.com/mcp`: real-time 24/7 tokenized US stocks across 26 CEX/DEX venues, fee & slippage calculator, Weekend Radar, and live SEC EDGAR Form 4 / 8-K / 13F / IPO filings; 20 public zero-auth tools) [docs](https://tickpulse24.com/docs#mcp)
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
