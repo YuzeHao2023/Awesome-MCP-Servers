@@ -535,6 +535,7 @@ Translation and language services.
 
 Security-focused servers and scanning tools.
 
+- ARC Open Governance — https://github.com/arc-open-governance/arc-standard-library — Zero-auth remote MCP server (`https://noetica-public.fly.dev/mcp`, Streamable HTTP, 12 tools) that checks AI and agent work and returns Ed25519-signed receipts, with receipt verification, agent standing badges, and lookup across the 350 Open Alignment Values. 3 free checks per actor per UTC day, then x402 from $0.02 USDC on Base or prepaid packs ($5 / $19 / $49) at https://arcopengovernance.org/desk. Payment buys scrutiny, never a verdict.
 - Semgrep — https://github.com/semgrep/mcp
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
