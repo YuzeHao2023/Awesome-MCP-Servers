@@ -447,6 +447,7 @@ Papers, datasets, and domain data.
 
 ## Category: AI Services (🤝)
 
+- SealedIn MCP — https://github.com/sealedin/sealedin.github.io/tree/main/mcp — MCP discovery of models, prices and documentation for a privacy-focused AI router with no registration, including uncensored models and abliterated routes.
 AI model & ML service integrations.
 
 - Agentset AI — https://github.com/agentset-ai/mcp-server
