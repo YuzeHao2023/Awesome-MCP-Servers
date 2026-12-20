@@ -313,6 +313,7 @@ Web fetching, scraping, and search.
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
+- <img src="https://avatars.githubusercontent.com/u/259011161?v=4" height="14"/> [偏门知识志 Obscure Knowledge](https://github.com/feng20100326/obscure-knowledge) - Search and cite obscure facts from Chinese Wikipedia — 8,349+ entries across 583 categories, each carrying its original source and a confidence level, for RAG pipelines and LLM citations. Chinese-language knowledge base.
 
 ---
 
