@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Longevity World Cup (standings and athlete comparisons) — https://longevityworldcup.com/plugin/support#mcp
 
 ---
 
