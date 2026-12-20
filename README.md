@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- DOT Verdict — https://github.com/StoicEnso/dotverdict-mcp — Free hosted read-only Remote MCP server (`https://dotverdict.com/mcp`) for U.S. FMCSA USDOT/MC carrier compliance, DOL OSHA citations, and USCG vessel documentation verification.
 
 ---
 
