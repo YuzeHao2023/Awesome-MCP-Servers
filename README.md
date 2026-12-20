@@ -325,6 +325,7 @@ Mapping and geolocation.
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
 - IP2Location.io — https://github.com/ip2location/mcp-ip2location-io
 - QGIS — https://github.com/jjsantos01/qgis_mcp
+- BaroWatch — https://github.com/StoicEnso/barowatch-mcp — Free hosted read-only Remote MCP server (`https://barowatch.com/mcp`) for 96-hour barometric pressure-drop velocity (Δ6h), migraine risk, AQHI, and fishing alerts across 1,600+ cities.
 
 ---
 
