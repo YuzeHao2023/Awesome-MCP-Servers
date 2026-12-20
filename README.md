@@ -437,6 +437,7 @@ Payments, market data, and finance tools.
 
 Papers, datasets, and domain data.
 
+- [Wwai Bio Microscope](https://github.com/stellarx-global/wwai-bio-microscope) — 212 real optical biology microscope slides with calibrated micron scale bars, NGSS mapping, and observation guides (remote Streamable HTTP `https://mcp.wwaibio.com/mcp`, no auth).
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
