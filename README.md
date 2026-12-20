@@ -292,6 +292,9 @@ Access observability and monitoring systems.
 
 Web fetching, scraping, and search.
 
+- [veltraxlabs-gif/crawlslim-mcp](https://github.com/veltraxlabs-gif/crawlslim-mcp) 🐍 ☁️ - Extract public web pages into clean LLM-ready Markdown, link graphs, sitemaps, and structured JSON (Remote Streamable HTTP MCP + thin Python CLI).
+- [veltraxlabs-gif/docloom-mcp](https://github.com/veltraxlabs-gif/docloom-mcp) 🐍 ☁️ - Deterministic PDF, HTML, and plain text to clean Markdown with table extraction and financial math verification (Remote Streamable HTTP MCP + thin Python CLI).
+- [veltraxlabs-gif/mailguard-cn-cli](https://github.com/veltraxlabs-gif/mailguard-cn-cli) 🐍 ☁️ - Bilingual CN/EN email deliverability audit (SPF, DKIM, DMARC, MX, RBL) with DNS fix guides (Remote Streamable HTTP MCP + thin Python CLI).
 - Puppeteer — https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer
 - Brave Search — https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search
 - Bright Data — https://github.com/luminati-io/brightdata-mcp
