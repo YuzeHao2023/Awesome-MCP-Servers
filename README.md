@@ -431,6 +431,7 @@ Payments, market data, and finance tools.
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
+- MarsEdge Perpetual Spread Arbitrage MCP — https://github.com/akgod/marsedge-mcp (zero-key 1-second perpetual futures spread scanner across 15 CEX & Perp DEX venues covering crypto, USDT/USDC basis, and tokenized US equities/ETFs like NVDA/TSLA/QQQ, with 1h–30d mean-reversion stats and 4-leg net PnL simulation) [live board](https://marsedge.vip/en/spread/) · [glama](https://glama.ai/mcp/servers/akgod/marsedge-mcp)
 ---
 
 ## Category: Research & Data (🧬)
