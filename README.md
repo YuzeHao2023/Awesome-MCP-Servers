@@ -325,6 +325,7 @@ Mapping and geolocation.
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
 - IP2Location.io — https://github.com/ip2location/mcp-ip2location-io
 - QGIS — https://github.com/jjsantos01/qgis_mcp
+- ParcelPermit — https://github.com/StoicEnso/parcelpermit-mcp — Free hosted read-only Remote MCP server (`https://parcelpermit.com/mcp`) for public US building permits, contractor permit histories, and zoning districts across 20 major US metros.
 
 ---
 
