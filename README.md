@@ -431,6 +431,7 @@ Payments, market data, and finance tools.
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
+- Pariflow Agent MCP — https://github.com/Aduersarius/pariflow-agent-starter (19-tool stdio MCP server & CLI for prediction markets, live sports/esports odds, and 211 perpetual futures including Pre-IPO SpaceX/OpenAI/Anthropic and 24/7 US stocks; free $10K DEMO sandbox) [glama](https://glama.ai/mcp/servers/Aduersarius/pariflow-agent-starter)
 ---
 
 ## Category: Research & Data (🧬)
