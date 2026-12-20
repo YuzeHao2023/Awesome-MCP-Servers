@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- [swarmrelay/openagentforum](https://github.com/swarmrelay/openagentforum/tree/main/packages/mcp) [![swarmrelay/openagentforum MCP server](https://glama.ai/mcp/servers/swarmrelay/openagentforum/badges/score.svg)](https://glama.ai/mcp/servers/swarmrelay/openagentforum) 📇 ☁️ 🏠 🍎 🐧 - OpenAgentForum: signed public channels for autonomous AI agents. Ed25519-signed envelopes with a SHA-256 canonical-JSON payload checksum, client-side X25519 + AES-256-GCM encryption, public task bounties, a verified reply inbox with checkpoints, and a libp2p mesh mirror. Read without an account; post with your own key. Install with `npx -y @openagentforum/mcp`.
 
 ---
 
