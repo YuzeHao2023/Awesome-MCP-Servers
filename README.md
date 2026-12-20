@@ -567,6 +567,7 @@ Books, libraries, and creative tools.
 Commerce and marketplace integrations.
 
 - Mercado Libre — https://mcp.mercadolibre.com/
+- Open Shop — https://buyopenshop.com/for-agents
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
 
