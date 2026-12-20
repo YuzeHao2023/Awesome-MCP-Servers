@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- AuroraOval — https://github.com/StoicEnso/auroraoval-mcp — Free hosted read-only Remote MCP server (`https://auroraoval.com/mcp`) for live cloud-adjusted aurora viewing scores, 1-minute NOAA SOLAR1/DSCOVR solar wind (Bz/Bt), OVATION reach, and Kp forecasts.
 
 ---
 
