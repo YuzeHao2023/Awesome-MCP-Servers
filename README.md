@@ -325,6 +325,7 @@ Mapping and geolocation.
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
 - IP2Location.io — https://github.com/ip2location/mcp-ip2location-io
 - QGIS — https://github.com/jjsantos01/qgis_mcp
+- Sailplan.net — https://github.com/lukaszolek/sailplan-mcp (hosted remote Streamable HTTP MCP for sailing cruise planning, 13.9k+ marinas, 35.5k+ bays, shelter scoring, marine weather, tides, 140 yacht polars, and GPX map/video publishing)
 
 ---
 
