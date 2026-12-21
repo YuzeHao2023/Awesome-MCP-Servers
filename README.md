@@ -387,6 +387,7 @@ Shell, OS, and task automation.
 - Shell (wcgw) — https://github.com/rusiaaman/wcgw
 - Windows CLI — https://github.com/SimonB97/win-cli-mcp
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
+- clippy (hidden Windows desktop) — https://github.com/Wrumple/clippy
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
 
