@@ -437,6 +437,7 @@ Payments, market data, and finance tools.
 
 Papers, datasets, and domain data.
 
+- [chatjesus/rea-life](https://github.com/chatjesus/rea-life) - Local-first physics, optics, and acoustics MCP server (15 deterministic Python 3 stdlib + FFmpeg solvers, 74.7% smaller initial stdio `tools/list`, explicit failure states, and interactive browser mic lab).
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
