@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- [ArchLang](https://github.com/ChanMeng666/archlang) - Open-source (MIT) floor plans as code compiler and MCP server (`https://mcp.archlang.uk/mcp`, no auth) that compiles plain-text `.arch` plans to dimensioned SVG with deterministic geometry lint checks.
 
 ---
 
