@@ -432,6 +432,7 @@ Payments, market data, and finance tools.
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
 
 ---
+- **[noidium/parano1d-api-mcp](https://github.com/noidium/parano1d-api-mcp)** - Official hosted Streamable HTTP MCP server for the Parano1d (NOID) Layer 1 blockchain: zero-auth public block explorer, live NOID/USD market data, OHLCV technical analysis, DEX token forensics & time-locks, SafeTrade depth, ONE staking, and NFTs (`https://mcp.noidium.com/mcp/public`), plus OAuth 2.1 non-custodial portfolio & wallet-approved actions (`https://mcp.noidium.com/mcp`).
 
 ## Category: Research & Data (🧬)
 
