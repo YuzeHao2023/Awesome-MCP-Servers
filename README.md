@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- noca-desktop-mcp — https://github.com/Utkarsh-Sinha0/noca-desktop-mcp — Local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with focusless semantic actions, local WinRT OCR, DLP redaction, out-of-band HMAC approvals, and SHA-256 audit logs.
 
 ---
 
