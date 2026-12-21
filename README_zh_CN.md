@@ -331,6 +331,7 @@
 - Slite — https://github.com/fajarmf/slite-mcp
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
+- intent-memory — https://github.com/leongaooo/intent-memory（项目决策连同理由、范围、例外存在本地目录，代理动手前按工作查规则，撤回的规则不再生效）
 
 ---
 
