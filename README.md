@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- Computer Use Linux — https://github.com/omerdeb/computer-use-linux — Cross-platform desktop & live terminal control (32-tool MCP, CLI, HTTP) with AT-SPI/UIA/AX refs, 0.1s PipeWire frames, and parallel agent cursors.
 
 ---
 
