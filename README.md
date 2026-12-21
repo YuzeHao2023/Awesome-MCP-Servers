@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- WageHourEngine (zero-PII US pre-payroll wage, overtime, break penalty, and 50-state 2027 minimum wage compliance MCP server) — https://api.wagehourengine.com/mcp ([docs](https://wagehourengine.com/developers), [glama](https://glama.ai/mcp/connectors/com.wagehourengine/wage-hour-engine-mcp))
 
 ---
 
