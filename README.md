@@ -313,7 +313,7 @@ Web fetching, scraping, and search.
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - FetchX — https://fetchx.ai/docs/mcp - Hosted remote MCP server (FetchX Studio) at https://mcp.fetchx.ai/mcp that fetches pages as HTML, markdown, text, links, JSON or a screenshot, and builds web crawlers
-- - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
+- Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
 
