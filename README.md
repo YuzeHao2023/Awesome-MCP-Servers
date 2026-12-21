@@ -543,6 +543,7 @@ Security-focused servers and scanning tools.
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
 
+- Clayton Cybersecurity — https://github.com/claytoncybersecurity/claytoncyber-mcp — Zero-auth, zero-SSRF Streamable HTTP MCP server (`https://claytoncyber.com/mcp`) for passive DMARC/DNSSEC audits, CISA KEV lookups, offline MCP config security linting, HTTP header grading, and U.S./Florida compliance reference.
 ---
 
 ## Category: IoT (🔌)
