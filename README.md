@@ -423,6 +423,7 @@ Payments, market data, and finance tools.
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
 - Chargebee (⭐) — https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol
+- Bitpont — [Connection guide](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) (Streamable HTTP at `https://www.bitpont.com/api/v1/mcp` for token lookups, bridge quotes and submission of signed transactions)
 - DexPaprika (⭐) — https://github.com/donbagger/dexpaprika-mcp-server
 - Mercado Pago — https://mcp.mercadopago.com/
 - PayPal (⭐) — https://github.com/paypal/agent-toolkit
