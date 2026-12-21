@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Lician — https://github.com/SebastianBO/lician-mcp-server (read-only US public-company research data: SEC filings and diffs, earnings call transcripts, insider trades and 13D/G stakes, FINRA short interest, quant grades; remote at https://lician.com/mcp)
 
 ---
 
