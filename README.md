@@ -387,6 +387,7 @@ Shell, OS, and task automation.
 - Shell (wcgw) — https://github.com/rusiaaman/wcgw
 - Windows CLI — https://github.com/SimonB97/win-cli-mcp
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
+- clippy (Hidden Windows desktop MCP server & CLI in Rust — runs real apps and browsers out of sight, reads UI Automation trees as text, acts without touching your mouse or keyboard) — https://github.com/Wrumple/clippy
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
 
