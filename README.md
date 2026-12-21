@@ -364,6 +364,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
+- CheapCheapHosting — https://github.com/codecasastudios/cheapcheaphosting-mcp — Deploy static, Node.js, Python, PHP, or WordPress websites, manage PostgreSQL/MySQL databases, and register custom domains via remote Streamable HTTP MCP
 
 ---
 
