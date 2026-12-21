@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- StaticBox - https://github.com/staticbox-co/staticbox - Persistent cloud desktop Chrome browser over remote Streamable HTTP MCP (`https://staticbox.co/mcp`) and CDP for agent workflows, staging checks, and live human handoff.
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
