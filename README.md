@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- DARWIN Income MCP — https://github.com/ryder777777/darwin-omega-wealth-swarm — Remote Streamable HTTP x402 pay-per-call security-intel MCP (17 paid tools, $0.05–$5.00 USDC on Base per tool call via HTTP 402; initialize and tools/list free, no API key): scam/drainer text scans, EVM address risk digests, bug-bounty scope intel. Endpoint: `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp`
 
 ---
 
