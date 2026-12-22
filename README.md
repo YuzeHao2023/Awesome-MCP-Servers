@@ -518,6 +518,7 @@ Single MCP endpoints that expose many integrations.
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Zapier — https://zapier.com/mcp
 - Plugged.in — https://github.com/VeriTeknik/pluggedin-mcp-proxy
+- MartLLM — https://martllm.com/docs/mcp — One prepaid key for 490+ text, image, video, music and speech models (Claude, GPT, Gemini, Seedance, Kling, Veo and more): list models, quote a price, make and edit images, make videos, read your balance. Remote Streamable HTTP with OAuth sign-in or an API key; keyless read-only endpoint at /mcp/public for models and prices. In the official MCP Registry as com.martllm/mcp.
 - MCP Aggregator / Combine — https://github.com/nazar256/combine-mcp
 - Magg — https://github.com/sitbon/magg
 
