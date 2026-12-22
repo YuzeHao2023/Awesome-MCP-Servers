@@ -533,6 +533,7 @@ Translation and language services.
 
 ## Category: Security (🔒)
 
+- [idioma/txguard](https://github.com/idioma/txguard) - Pre-sign transaction, token honeypot, and EIP-712 security firewall for AI agents across 10 EVM chains + Solana (remote MCP at https://txguard.aiutino-sfida.workers.dev/mcp).
 Security-focused servers and scanning tools.
 
 - Semgrep — https://github.com/semgrep/mcp
