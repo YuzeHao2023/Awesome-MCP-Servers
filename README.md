@@ -561,6 +561,7 @@ Books, libraries, and creative tools.
 - Pollinations — https://github.com/pollinations/model-context-protocol
 
 ---
+- [zsthimself/fatedial-bazi-mcp](https://github.com/zsthimself/fatedial-bazi-mcp) — Deterministic Chinese calendar & BaZi MCP server (`npx -y fatedial-bazi-mcp`) with 6 zero-API-key tools: Four Pillars, Life K-Line, Ziwei Doushu, Chinese Almanac, Compatibility, and 2027 Tai Sui.
 
 ## Category: E-Commerce (🛒)
 
