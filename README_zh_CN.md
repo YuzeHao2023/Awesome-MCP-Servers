@@ -466,6 +466,7 @@ Shell、操作系统与任务自动化相关。
 - ECharts — https://github.com/hustcc/mcp-echarts
 - Mermaid — https://github.com/hustcc/mcp-mermaid
 - unified-diff-mcp — https://github.com/gorosun/unified-diff-mcp
+- Editorial Doc MCP（中英文出版级 300 DPI 图表/瀑布图 + 16:9 PPTX/DOCX/公式 Excel） — https://github.com/taibaosen/editorial-doc-mcp
 
 ---
 
