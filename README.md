@@ -542,6 +542,11 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- DMARCPulse MCP — https://github.com/karimdjermoun-svg/dmarcpulse-mcp — Zero-dependency stdio MCP server for live DMARC, SPF 10-lookup, and DKIM DNS verification
+- EAAPulse MCP — https://github.com/karimdjermoun-svg/eaapulse-mcp — Zero-dependency stdio MCP server for automated WCAG 2.2 AA and EU EAA technical pre-audits
+- ScriptVouch MCP — https://github.com/karimdjermoun-svg/scriptvouch-mcp — Zero-dependency stdio MCP server for PCI DSS 4.0.1 (Req 6.4.3 & 11.6.1) script inventory, CSP, and SRI checks
+- SignetRoom MCP — https://github.com/karimdjermoun-svg/signetroom-mcp — Zero-dependency stdio MCP server for B2B Trust Center posture checks, GDPR subprocessor RSS, and security.txt
+- VeriSBOM MCP — https://github.com/karimdjermoun-svg/verisbom-mcp — Zero-dependency stdio MCP server for EU CRA SBOM readiness, OSV/CISA KEV checks, and OpenVEX v0.2.0 statements
 
 ---
 
