@@ -364,6 +364,7 @@ Cloud vendors and orchestration.
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
 - Google Cloud Run — https://github.com/GoogleCloudPlatform/cloud-run-mcp
 - Render — https://render.com/docs/mcp-server
+- 0x Cloud - https://github.com/0xcloud-dev/mcp - VPS cloud that AI agents can buy and set up themselves via MCP
 
 ---
 
