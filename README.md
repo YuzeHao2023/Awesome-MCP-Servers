@@ -15,6 +15,7 @@ BTW, we provide a [full list of MCP (Master Control Program) Servers](https://gi
 ## All Documents
 > Call for translators! [We're looking for translators](https://github.com/YuzeHao2023/Awesome-MCP-Servers/issues/1) to help translate this spec for everyone!
 
+
 **Read our documentation in the following languages:**
 
 | Language | Link                                                                 |
@@ -44,6 +45,7 @@ BTW, we provide a [full list of MCP (Master Control Program) Servers](https://gi
 
 * [r/mcp Reddit](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
+* [BestMCPServers.ai](https://bestmcpservers.ai) - Searchable directory and comparison hub for Model Context Protocol (MCP) servers.
 
 ---
 
