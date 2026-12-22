@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Moon Catcher Wire (free remote MCP server for crypto news ranked by AI market-impact score, with search, topics, a daily digest and Bitcoin signals) — https://www.mooncatcherwire.com/agents/
 
 ---
 
