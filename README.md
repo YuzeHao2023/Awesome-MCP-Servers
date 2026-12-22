@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Financial AI (⭐) — https://thefinancial.ai (official remote MCP server at `https://thefinancial.ai/api/finai-mcp`, OAuth 2.1: company research, proprietary forecasts, stock screens and strategy backtests; docs: https://github.com/thefinancial-ai/financial-ai)
 
 ---
 
