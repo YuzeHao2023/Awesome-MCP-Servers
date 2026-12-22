@@ -418,6 +418,8 @@ Game engines and tooling.
 
 Payments, market data, and finance tools.
 
+- SAL'AD PULSE MCP — https://github.com/SaladPulse/pulse-mcp (crypto market attention data for AI agents: Social Index, Fear & Greed, per-asset discussion, L1 ecosystems, narratives; stdio server over the SAL'AD PULSE API, MIT)
+
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
