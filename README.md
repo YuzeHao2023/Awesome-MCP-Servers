@@ -430,6 +430,8 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- FinQuest US Stock (US stocks and ETFs: SEC financials, segment revenue, valuation, ETF holdings; hosted, no API key, results in Korean) — https://mcp.finquest.space/public/us/mcp
+- FinQuest Korea Stock (KOSPI and KOSDAQ: DART financials, stated reasons for earnings changes, disclosures, bonds; hosted, no API key, results in Korean) — https://mcp.finquest.space/public/mcp
 
 ---
 
