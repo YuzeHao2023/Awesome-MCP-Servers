@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- LaunchMyStore (⭐) — https://docs.launchmystore.io/mcp/overview - Hosted remote MCP server (OAuth) for managing a LaunchMyStore store: products, orders, customers and themes
 
 ---
 
