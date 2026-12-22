@@ -45,6 +45,7 @@ BTW, we provide a [full list of MCP (Master Control Program) Servers](https://gi
 
 * [r/mcp Reddit](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
+* [BestMCPServers.ai](https://bestmcpservers.ai) - Searchable directory and comparison hub for Model Context Protocol (MCP) servers.
 
 ---
 
