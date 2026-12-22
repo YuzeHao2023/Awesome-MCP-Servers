@@ -496,6 +496,7 @@ Charting and diagram tools.
 - Chart (AntV) — https://github.com/antvis/mcp-server-chart
 - ECharts — https://github.com/hustcc/mcp-echarts
 - Mermaid — https://github.com/hustcc/mcp-mermaid
+- MathTalking (Image-to-SVG, 2D/3D Math Graphs & Charts) — https://github.com/architectds/mathgraphs-mcp
 - unified-diff-mcp — https://github.com/gorosun/unified-diff-mcp
 
 ---
