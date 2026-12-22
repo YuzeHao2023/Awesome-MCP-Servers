@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- [ALPARTA MCP](https://github.com/snickersoid/alparta-mcp) - Auto parts data for AI agents: search by part number, OEM and aftermarket cross-references, brands, vehicles, part-to-vehicle fitment and VIN decoding. Remote Streamable HTTP endpoint `https://mcp.alparta.com/mcp` (Bearer API key).
 
 ---
 
