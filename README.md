@@ -416,6 +416,7 @@ Game engines and tooling.
 
 ## Category: Finance (💹)
 
+- [idioma/txguard](https://github.com/idioma/txguard) - Pre-sign transaction, token honeypot, and EIP-712 security firewall for AI agents across 10 EVM chains + Solana (remote MCP at https://txguard.aiutino-sfida.workers.dev/mcp).
 Payments, market data, and finance tools.
 
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
