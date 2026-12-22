@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- Veselo — https://veselo.ai/mcp — Remote Streamable HTTP MCP server (`ai.veselo/mcp`, OAuth 2.1 + API key) for 200+ text, image, video, speech, audio, and embedding models; companion zero-dependency CLI (`npx veselo-ai`), SDKs, and docs at https://github.com/KOLAYDER69/veselo-ai
 
 ---
 
