@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- HypePaper (SOTA results per benchmark with source papers, analyses of new arXiv papers, code release status; remote MCP server, free to read, paid plans available) — https://hypepaper.app/docs/mcp
 
 ---
 
