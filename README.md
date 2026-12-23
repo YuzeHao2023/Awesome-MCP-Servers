@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- Post-Upload (hosted remote MCP server: publish, schedule and retry posts and read analytics on 22 social networks; Streamable HTTP, OAuth 2.1 or API key) — https://docs.post-upload.com/guides/mcp-server
 
 ---
 
