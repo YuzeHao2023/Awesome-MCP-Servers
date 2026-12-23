@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- grft-dev/graftcode — https://github.com/grft-dev/graftcode — Cross-language runtime where plain public methods built for frontend and microservice-to-microservice calls become callable via MCP out of the box, using the same approach across .NET, JVM, Node.js, Python, PHP, and Ruby.
 - many others in Community Servers and Official Servers
 
 ---
