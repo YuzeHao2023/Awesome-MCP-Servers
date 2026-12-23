@@ -404,6 +404,8 @@ Social platforms integration.
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
 
+- A1 Lane (Hosted remote MCP server for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts) - https://a1lane.ai/mcp
+
 ---
 
 ## Category: Gaming (🎮)
