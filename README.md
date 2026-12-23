@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- Commercelogica — https://github.com/commercelogica/commercelogica-mcp - E-commerce software plan prices and US marketplace seller fees, each with the date it was read
 
 ---
 
