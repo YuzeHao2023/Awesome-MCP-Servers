@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- VerifiedDose (US GLP-1 telehealth cash prices, each with its read date; remote at https://verifieddose.com/mcp) — https://github.com/verifieddose/verifieddose-mcp
 
 ---
 
