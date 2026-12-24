@@ -266,6 +266,8 @@ Database access with schema inspection and query capabilities.
 
 Integration with chat and messaging platforms.
 
+- CXRove (⭐) — https://github.com/amitcis-droid/cxrove-mcp
+
 - Slack — https://github.com/korotovsky/slack-mcp-server
 - LINE Official Account (⭐) — https://github.com/line/line-bot-mcp-server
 - Linear — https://github.com/jerhadf/linear-mcp-server
