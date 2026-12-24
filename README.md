@@ -314,6 +314,8 @@ Web fetching, scraping, and search.
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
+- SatsForge L402 API — https://github.com/satsforge-labs/satsforge-l402-api - Pay-per-call web search, clean Markdown, page metadata, DNS/TLS audits and JS rendering for AI agents via Bitcoin Lightning L402.
+
 ---
 
 ## Category: Location Services (🗺️)
