@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- Marly Studio (hosted Streamable HTTP MCP server with 18 tools for turning YouTube, Twitch, Kick, and uploaded videos into 9:16 vertical Shorts with source-FPS output up to 60fps, face-tracked framing, and captions) — https://marly.studio/llms.txt
 
 ---
 
