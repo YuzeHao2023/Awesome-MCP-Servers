@@ -418,6 +418,7 @@ Game engines and tooling.
 
 Payments, market data, and finance tools.
 
+- Appcanto MCP — https://github.com/Younkyum/appcanto-mcp (hosted Streamable HTTP server for App Store, Google Play, AdMob and AdSense revenue, GA4 metrics, payout estimates, ranks and reviews; Finance keys expose 12 read-only tools) [glama](https://glama.ai/mcp/connectors/io.github.Younkyum/appcanto-mcp)
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
