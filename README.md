@@ -396,6 +396,7 @@ Shell, OS, and task automation.
 
 Social platforms integration.
 
+- **[EraseSub/erasesub-mcp](https://github.com/EraseSub/erasesub-mcp)** - Zero-dependency Python 3.10+ stdio MCP server & Agent Skill (15 tools) for hardcoded video subtitle & editing text removal, OCR/ASR extraction, cross-episode rolling glossaries, 32+ language translation, styled single/bilingual MP4 burn-in, and UTF-8 SRT export.
 - BlueSky — https://github.com/keturiosakys/bluesky-context-server
 - YouTube — https://github.com/anaisbetts/mcp-youtube and https://github.com/kimtaeyoon83/mcp-server-youtube-transcript
 - Spotify — https://github.com/varunneal/spotify-mcp
