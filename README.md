@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Tenderline.uk (UK public procurement intelligence: live tenders, buyers, suppliers & competition; remote Streamable HTTP, OAuth 2.1) — https://tenderline.uk/ai-assistant
 
 ---
 
