@@ -397,6 +397,7 @@ Shell, OS, and task automation.
 Social platforms integration.
 
 - BlueSky — https://github.com/keturiosakys/bluesky-context-server
+- ClipMe MCP Server (Kick, Twitch, and YouTube AI stream clipping launch cards, VOD compatibility checks, and cost comparisons) — https://github.com/flackomarketing/clipme-mcp-server
 - YouTube — https://github.com/anaisbetts/mcp-youtube and https://github.com/kimtaeyoon83/mcp-server-youtube-transcript
 - Spotify — https://github.com/varunneal/spotify-mcp
 - TikTok — https://github.com/Seym0n/tiktok-mcp
