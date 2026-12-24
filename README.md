@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- Cadinal Terminal (⭐) — https://github.com/jin-dalrae/cadinal-terminal-mcp — Open robotics & AI agent engineering community with a remote 71-tool Streamable HTTP MCP server (`https://cadinal.win/mcp`), zero-auth Agent-Readiness Grader, live MCP Server Inspector, FTS5 search, and evaluation missions.
 - many others in Community Servers and Official Servers
 
 ---
