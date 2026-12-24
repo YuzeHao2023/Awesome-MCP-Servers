@@ -535,6 +535,7 @@ Translation and language services.
 
 Security-focused servers and scanning tools.
 
+- APQA Security (apqa-check) — https://github.com/AlphaEnginev1/apqa-check (Deterministic MCP & OAuth 2.1 conformance checker; hosted MCP endpoint: https://apqasecurity.com/mcp)
 - Semgrep — https://github.com/semgrep/mcp
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
