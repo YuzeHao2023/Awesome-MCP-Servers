@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- ChainLens x402 Security MCP — https://github.com/FOBRYN/chainlens-mcp — Zero-dependency Node.js stdio MCP server for EVM calldata decoding, static bytecode risk inspection, Solana SPL/Token-2022 mint validation, and live x402 Base USDC API probing/calling. Run via `npx -y github:FOBRYN/chainlens-mcp`.
 
 ---
 
