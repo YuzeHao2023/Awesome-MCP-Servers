@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- UnityLab — https://github.com/ngdinhanh/UnityLab (local stdio Unity Editor MCP server with ~0.15s live C# & Play-mode asset Hot Reload, one-call deterministic playtest scenarios, and 22-tool compact / 39-tool full profiles) [glama](https://glama.ai/mcp/servers/ngdinhanh/UnityLab)
 
 ---
 
