@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- EuroStoreIndex (European e-commerce store intelligence across 30 countries, zero-auth remote MCP) — https://eurostoreindex.com/mcp
 
 ---
 
