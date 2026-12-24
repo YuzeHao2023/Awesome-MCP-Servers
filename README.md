@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Magent (842 cited clinical calculators & ICD-10-CM, RxNorm, LOINC code lookup) — https://magentlab.com/docs/mcp
 
 ---
 
