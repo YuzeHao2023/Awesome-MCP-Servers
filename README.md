@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- exile-mcp — https://github.com/grayslawson/exile-mcp — MIT-licensed, zero-runtime-dependency MCP server and CLI for Path of Exile 2 (1.0.1) with 68 tools (10 core) for crafting MDP math, Trade2 live pricing comps, PoB2 build audits, loot filter checks, and waystone regexes. [npm: exile-mcp]
 
 ---
 
