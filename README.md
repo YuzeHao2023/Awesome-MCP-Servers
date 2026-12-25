@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- Duomika (⭐) — https://github.com/shijie617/duomika-mcp (hosted Streamable HTTP remote MCP server at `https://duomika.com/api/mcp` for an open, 100% ad-free AI interactive web lab with 288+ single-file HTML5 games, toys, simulators, micro-apps & blind AI Game Arena) [glama](https://glama.ai/mcp/connectors/com.duomika/duomika)
 
 ---
 
