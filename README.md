@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- WeSlack (Local-first, read-only WeChat 6-tool Rust stdio MCP server with SQLite WAL hybrid search and family privacy hard-lock) — https://github.com/muyanaicode/WeSlack
 
 ---
 
@@ -337,6 +338,8 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- PulseAgent AX 3.0 (⭐ Keyless 7-tool Streamable HTTP MCP for AI Buyer Readiness audits, PR patches, catalog search, and SHA-256 B2A quotes: https://pulseagent.io/api/ax/mcp) — https://pulseagent.io
+- PulseAgent Workspace (⭐ OAuth 2.1 DCR / Device Flow Streamable HTTP MCP for GEO AI visibility, enterprise knowledge, B2B prospecting, SDR & CRM: https://console.pulseagent.io/api/agent/mcp) — https://console.pulseagent.io
 
 ---
 
@@ -403,6 +406,8 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- PostPilot (⭐ Open-source 55-tool local stdio + optional 24/7 Hybrid Cloud MCP publisher across 18 China & Global social platforms with safe LinkedIn OAuth and $0 X link-tax routing) — https://github.com/muyanaicode/postpilot
+- Castwren / PostPilot Cloud (⭐ Hosted 24/7 Streamable HTTP OAuth 2.1 MCP with 10 annotated tools across 18 China & Global platforms and live static residential IP slots: https://cast.pulseagent.io/mcp) — https://github.com/muyanaicode/castwren-cli
 
 ---
 
@@ -569,6 +574,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- AX3 Edge Commerce Starter (MIT single-file Cloudflare Worker starter for AX 3.0 B2A agentic commerce, llms.txt, UCP, WebMCP, SHA-256 quotes, x402, and MCP 2025-06-18) — https://github.com/muyanaicode/ax3-edge-commerce-starter
 
 ---
 
