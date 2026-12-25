@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- dagen life — https://github.com/Dagen-Life/dagen-mcp (official remote Streamable HTTP MCP server at https://dagen.life/mcp for a cozy idle creature-evolution & 0%-fee player-market game with live 256×256 PNG portraits and daily caps)
 
 ---
 
