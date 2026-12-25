@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Sawdust Plans (CAD-verified 3D woodworking plans, cut-list optimizer, shelf sag & cabinet math) — https://github.com/sawdustplans/sawdust-plans-mcp
 
 ---
 
