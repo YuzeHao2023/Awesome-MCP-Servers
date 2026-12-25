@@ -557,6 +557,7 @@ MCP servers for device and IoT integration.
 
 Books, libraries, and creative tools.
 
+- Bump.fm Artist Audio & Rig Tools MCP — https://github.com/BumpIntoPresent/bump-tools-mcp
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
 
