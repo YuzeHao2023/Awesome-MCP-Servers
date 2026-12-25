@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- Sculta Cloud MCP — https://sculta.org/guides/sculta-mcp-setup/ (Remote Streamable HTTP 3D CAD & PBR sculpt generation via `https://sculta.org/mcp`)
 
 ---
 
