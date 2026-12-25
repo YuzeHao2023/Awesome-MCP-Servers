@@ -521,6 +521,7 @@ AI モデルおよび ML サービスとの統合。
 - OSV — https://github.com/StacklokLabs/osv-mcp
 - Vulert — https://vulert.com
 - Thales / CDSP サーバー — シークレットや鍵管理のための各種 MCP 統合
+- MikroTik MCP — https://github.com/mikrotik-mcp/mikrotik-mcp — MikroTik RouterOS のファイアウォールルールをオフラインでテストし、各パケットがどのルールに一致したかを確認できます。
 
 ---
 
