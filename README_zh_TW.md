@@ -523,6 +523,7 @@ AI 與機器學習服務整合：
 - OSV — https://github.com/StacklokLabs/osv-mcp
 - Vulert — https://vulert.com
 - Thales / CDSP 類伺服器 — 用於金鑰與機密管理的 MCP 整合
+- MikroTik MCP — https://github.com/mikrotik-mcp/mikrotik-mcp — 離線測試 MikroTik RouterOS 防火牆規則，查看每個測試封包符合哪一條規則。
 
 ---
 

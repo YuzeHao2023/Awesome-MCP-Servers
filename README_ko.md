@@ -370,6 +370,7 @@ MCP 서버를 검색、설치、관리 및 작업하는 데 도움이 되는 유
 ## 카테고리: 보안 (🔒)
 
 - Semgrep — https://github.com/semgrep/mcp
+- MikroTik MCP — https://github.com/mikrotik-mcp/mikrotik-mcp — MikroTik RouterOS 방화벽 규칙을 오프라인으로 테스트하고 각 패킷에 어떤 규칙이 적용됐는지 확인합니다.
 
 ---
 

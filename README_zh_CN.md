@@ -509,6 +509,7 @@ Shell、操作系统与任务自动化相关。
 - OSV — https://github.com/StacklokLabs/osv-mcp
 - Vulert — https://vulert.com
 - Thales / CDSP 类服务器 — 针对密钥与机密管理的 MCP 集成
+- MikroTik MCP — https://github.com/mikrotik-mcp/mikrotik-mcp — 离线测试 MikroTik RouterOS 防火墙规则，查看每个测试数据包命中了哪条规则。
 
 ---
 
