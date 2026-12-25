@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- Recupero Ariane Public Forensics MCP (⭐) — https://recupero.io/terminal.html — Stateless, read-only multi-chain blockchain forensics and crypto threat intelligence remote MCP server (15 deterministic tools: OFAC/EU/UKSL/UN-1718 sanctions screening, offline phishing & ENSIP-15 homoglyph OSINT, stablecoin freeze eligibility, cross-chain bridge decoding, EVM proxy/EIP-7702 drainer inspection, post-quantum exposure audits, and STIX 2.1/CASE-UCO/MISP export). Streamable HTTP endpoint `https://recupero.io/mcp` (free discovery & 5 demo calls/hour, optional free Bearer API key); companion MIT skills at https://github.com/DONJELESEIN/recupero-ariane-skills.
 
 ---
 
