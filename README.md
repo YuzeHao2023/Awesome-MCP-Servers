@@ -402,6 +402,7 @@ Social platforms integration.
 - TikTok — https://github.com/Seym0n/tiktok-mcp
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
+- Overdrive Lab Agent (hosted OAuth MCP for drafting, reviewing, scheduling, and publishing brand posts, with performance reporting) — https://github.com/shifteddevlabs/overdrive-lab-agents [remote: https://mcp.overdrivelab.com/mcp]
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
 
 ---
