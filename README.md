@@ -321,6 +321,7 @@ Web fetching, scraping, and search.
 Mapping and geolocation.
 
 - Campertunity — https://github.com/campertunity/mcp-server
+- Ceibo Travel — https://www.ceibo.me/connect-ai (hosted server at `https://app-api.ceibo.me/v1/mcp`, OAuth: visa and entry requirements by passport, countries and cities by name, walking tours and their stops, saved trips)
 - Google Maps — https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
 - IP2Location.io — https://github.com/ip2location/mcp-ip2location-io
