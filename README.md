@@ -460,6 +460,7 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- NeuLume OCR (neulume-ocr-mcp) — https://github.com/neulume/neulume-ocr-mcp — Local stdio MCP server (`uvx neulume-ocr-mcp`) with 11 MCP tools and 7 Agent Skills for batch image/screenshot OCR and video hard-subtitle OCR (SRT/WebVTT export, timestamp search); wraps the NeuLume Batch OCR API v1. PyPI: https://pypi.org/project/neulume-ocr-mcp/
 
 ---
 
