@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- SuperMacaw — https://supermacaw.com/docs/mcp (hosted OAuth server for comparing partner referrals, sales and commissions on live paid programs with verified tracking)
 
 ---
 
