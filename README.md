@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- sworks-mcp — https://github.com/rime187/sworks-mcp (Lightweight Spec-First Rust MCP server and Python runtime for SolidWorks 2021–2026 3D part modeling, assembly, geometry/interference verification, multi-view rendering, and AP214 STEP export.)
 
 ---
 
@@ -603,6 +604,7 @@ A broad collection of community-maintained MCP servers (selected highlights — 
 - APISIX-MCP — https://github.com/api7/apisix-mcp
 - Apple Notes — https://github.com/RafalWilinski/mcp-apple-notes
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- sworks-mcp — https://github.com/rime187/sworks-mcp (Lightweight Spec-First Rust MCP server and Python runtime for SolidWorks 2021–2026 3D part modeling, assembly, geometry/interference verification, multi-view rendering, and AP214 STEP export.)
 - AWS EC2 Pricing — https://github.com/trilogy-group/aws-pricing-mcp
 - Backup — https://github.com/hexitex/MCP-Backup-Server
 - Basecamp — https://github.com/georgeantonopoulos/Basecamp-MCP-Server
