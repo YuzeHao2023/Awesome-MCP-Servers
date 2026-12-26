@@ -367,6 +367,7 @@ Shell、操作系统与任务自动化相关。
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- sworks-mcp — https://github.com/rime187/sworks-mcp （面向 SolidWorks 2021–2026 的轻量级 Spec-First Rust MCP 服务端与 Python 运行时，支持三维零件建模、装配、几何/干涉高亮核验、多视角渲染与 AP214 STEP 导出。）
 
 ---
 
@@ -570,6 +571,7 @@ Shell、操作系统与任务自动化相关。
 - APISIX-MCP — https://github.com/api7/apisix-mcp
 - Apple Notes — https://github.com/RafalWilinski/mcp-apple-notes
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- sworks-mcp — https://github.com/rime187/sworks-mcp （面向 SolidWorks 2021–2026 的轻量级 Spec-First Rust MCP 服务端与 Python 运行时，支持三维零件建模、装配、几何/干涉高亮核验、多视角渲染与 AP214 STEP 导出。）
 - AWS EC2 Pricing — https://github.com/trilogy-group/aws-pricing-mcp
 - Backup — https://github.com/hexitex/MCP-Backup-Server
 - Basecamp — https://github.com/georgeantonopoulos/Basecamp-MCP-Server
