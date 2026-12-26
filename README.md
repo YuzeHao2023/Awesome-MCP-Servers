@@ -320,6 +320,7 @@ Web fetching, scraping, and search.
 
 Mapping and geolocation.
 
+- Atlavoy — https://github.com/shijie617/atlavoy-mcp
 - Campertunity — https://github.com/campertunity/mcp-server
 - Google Maps — https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
