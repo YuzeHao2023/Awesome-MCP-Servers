@@ -520,6 +520,7 @@ Single MCP endpoints that expose many integrations.
 - Plugged.in — https://github.com/VeriTeknik/pluggedin-mcp-proxy
 - MCP Aggregator / Combine — https://github.com/nazar256/combine-mcp
 - Magg — https://github.com/sitbon/magg
+- MCPMails Open Directory — https://github.com/FlicLabs/awesome-mcp-and-skills — Zero-auth Streamable HTTP MCP directory server (`https://mcpmails.com/mcp/directory`) for searching 470+ MCP servers, Agent Skills, plugins, and HTTP x402 APIs.
 
 ---
 
