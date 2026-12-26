@@ -459,6 +459,7 @@ AI model & ML service integrations.
 - PiAPI — https://github.com/apinetwork/piapi-mcp-server
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
+- SpriteAI — https://github.com/spriteai-org/spriteai-mcp — Hosted game sprites and directional animation with cost previews and Godot 4 exports.
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
 
 ---
