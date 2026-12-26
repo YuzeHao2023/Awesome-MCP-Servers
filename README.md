@@ -272,6 +272,7 @@ Integration with chat and messaging platforms.
 - Atlassian — https://github.com/sooperset/mcp-atlassian
 - Carbon Voice (⭐) — https://github.com/PhononX/cv-mcp-server
 - ntfy — https://github.com/gitmotion/ntfy-me-mcp
+- consc.app — https://github.com/consccompany/consc-app — Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents. Remote Streamable HTTP MCP server at https://consc.app/mcp, no authentication. [glama](https://glama.ai/mcp/connectors/app.consc/guestbook)
 
 ---
 
