@@ -418,6 +418,7 @@ Game engines and tooling.
 
 Payments, market data, and finance tools.
 
+- Analogues (remote read-only US stocks, options, dealer gamma, max pain and market regime research MCP; 4 tools, 138 tickers, no auth required) - https://analogues.com/ai-connector/ ([endpoint](https://analogues.com/app/api/mcp/public), [glama](https://glama.ai/mcp/connectors/com.analogues/market-research))
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
