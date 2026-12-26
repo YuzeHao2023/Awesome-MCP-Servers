@@ -339,6 +339,7 @@ Marketing and analytics tools.
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
 
 ---
+- [NeoUGC MCP](https://neougc.com/mcp) - Remote Streamable HTTP MCP server & open-source [Agent Skills](https://github.com/neougc/agent-skills) for quoting live USD costs across 15 native-audio video models and producing multi-scene AI UGC video ads.
 
 ## Category: Note Taking (📝)
 
