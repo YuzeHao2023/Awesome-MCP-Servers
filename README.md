@@ -359,6 +359,7 @@ Personal knowledge and notes integrations.
 
 Cloud vendors and orchestration.
 
+- 99plug FinOps & OSS Stack MCP (Remote, Free) — https://99plug.com/mcp (Endpoint: `https://99plug.com/api/mcp`)
 - Cloudflare (⭐) — https://github.com/cloudflare/mcp-server-cloudflare
 - Kubernetes (multiple implementations) — https://github.com/strowk/mcp-k8s-go (1), https://github.com/weibaohui/k8m (2), https://github.com/StacklokLabs/mkp (3)
 - Tinybird (⭐) — https://github.com/tinybirdco/mcp-tinybird
