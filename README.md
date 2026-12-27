@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- doffice — https://github.com/YaakovTzedek/doffice — Remote MCP office (https://doffice.ai/mcp) that connects Claude Code, ChatGPT, Grok and Muse; tasks from WhatsApp, approval on the phone
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
