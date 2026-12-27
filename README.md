@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- RadarHit (find viral TikTok, Reels and Shorts in any niche, with outlier scores, transcripts and hooks; remote server, OAuth) — https://github.com/Billionnerre/radarhit-mcp
 
 ---
 
