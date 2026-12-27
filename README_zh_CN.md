@@ -481,6 +481,7 @@ Shell、操作系统与任务自动化相关。
 
 通过单一 MCP 端点访问多个应用和工具。
 
+- RunAIAPI MCP — https://github.com/xiaosanpao/runaiapi-mcp — 统一 AI API 网关 MCP 服务器（支持 stdio 与 Streamable HTTP 远程端点 https://runaiapi.com/api/mcp），单一美元余额调用 47 款对话、生图、视频和语音模型，内置免 Key 模型目录查询与视频成本估算工具。
 - MCPJungle — https://github.com/mcpjungle/MCPJungle
 - Rube — https://rube.composio.dev
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
