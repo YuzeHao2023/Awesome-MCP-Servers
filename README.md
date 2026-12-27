@@ -472,6 +472,7 @@ Developer-focused MCP servers and tools.
 - Octocode — https://github.com/bgauryy/octocode-mcp
 - OpenAPI Schema Explorer — https://github.com/kadykov/mcp-openapi-schema-explorer
 - OpenRPC — https://github.com/shanejonas/openrpc
+- Piton Studio — https://github.com/berryhill/piton-beta (Local-first OpenCASCADE 3D CAD workbench & 49-tool stdio MCP server (`piton-mcp`) for exact B-rep parts, modeled threads, 14 SE(3) assembly mates, interference/clearance checks, structural/MEP/LiDAR builders, and STEP/IFC/3MF/ISO A3 exports. macOS, Linux & Windows — https://pitonstudio.com/get-started.md)
 - Postman — https://github.com/delano/postman-mcp-server
 - QA Sphere (⭐) — https://github.com/Hypersequent/qasphere-mcp
 - flutter-skill — https://github.com/ai-dashboad/flutter-skill — AI-powered E2E testing bridge for any app. Supports Flutter, iOS, Android, Web, Electron, Tauri, KMP, React Native, .NET MAUI.
