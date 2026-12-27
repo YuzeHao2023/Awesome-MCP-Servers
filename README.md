@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Membrane Intel — https://membrane-control-plane.vercel.app (Verifiable SEC EDGAR 8-K/Form 4/13D, FDA shortage/recall/warning-letter, OFAC and CFTC signals for agents; free tools plus x402 USDC pay-per-call.)
 
 ---
 
