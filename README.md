@@ -437,6 +437,7 @@ Payments, market data, and finance tools.
 
 Papers, datasets, and domain data.
 
+- DEEP Data — https://data.wearedeepworks.com/mcp-server (Remote Streamable HTTP MCP server for cited Caribbean & global weather, NHC storms, marine passage, FX, freight, and World Bank open-data feeds)
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
 - Probe.dev — https://mcp.probe.dev
