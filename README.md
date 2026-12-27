@@ -528,6 +528,7 @@ Single MCP endpoints that expose many integrations.
 Translation and language services.
 
 - Lara (⭐) — https://github.com/translated/lara-mcp
+- OmniDoc — https://github.com/lamg-Chen/omnidoc-mcp — Official 56-tool MCP server for [OmniDoc](https://omnidoc.top/): layout-preserving PDF, LaTeX, scanned OCR, Word, Excel, PPTX, and EPUB translation across 259 languages, plus local document creation and editing.
 
 ---
 
