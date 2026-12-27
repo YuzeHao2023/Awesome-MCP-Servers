@@ -396,6 +396,8 @@ Shell, OS, and task automation.
 
 Social platforms integration.
 
+- MuseOn Social Growth (30 remote Streamable HTTP MCP tools with OAuth 2.1 DCR for TikTok, Instagram, YouTube, and Xiaohongshu competitor/ad research, video hook analysis, UGC creator briefs, authorized publishing, and campaign analytics) — https://www.museon.ai/integrations [remote: https://mcp.museon.ai/mcp?toolset=ugc-ops]
+
 - BlueSky — https://github.com/keturiosakys/bluesky-context-server
 - YouTube — https://github.com/anaisbetts/mcp-youtube and https://github.com/kimtaeyoon83/mcp-server-youtube-transcript
 - Spotify — https://github.com/varunneal/spotify-mcp
