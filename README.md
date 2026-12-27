@@ -352,6 +352,7 @@ Personal knowledge and notes integrations.
 - Todoist — https://github.com/abhiz123/todoist-mcp-server
 - Google Keep — https://github.com/feuerdev/keep-mcp
 - OMEGA — https://github.com/omega-memory/core (Persistent memory for AI coding agents. #1 on LongMemEval benchmark (95.4%). 12 MCP tools with semantic search, auto-capture, and intelligent forgetting. Local-first, zero cloud dependency.)
+- PADAM NOCTURNE — https://github.com/MaksimGalatin/padam-nocturne (Local memory for AI agents in a single SQLite file: a guard that is on from the first start and checks every field of a tool call, prompt-injection quarantine, secret masking before writes, document ingestion (PDF, DOCX, HTML, Markdown, code) and hybrid FTS5 + local vector search. v0.9.7, PADAM License 1.3, `uvx padam-nocturne`.)
 
 ---
 
