@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- WorldMoney Board (remote Streamable HTTP MCP server with 5 public tools: list_active_challenges, list_playbooks, get_leaderboard, get_matches, test_sandbox_submission; endpoint https://worldmoney.klcautomation.net/mcp; Official MCP Registry net.klcautomation.worldmoney/worldmoney-board-mcp) — https://worldmoney.klcautomation.net
 
 ---
 
