@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- Shamaon — https://shamaon.com/connect/claude (hosted B2B lead research server with dated, sourced buying signals; OAuth sign-in, closed source)
 
 ---
 
