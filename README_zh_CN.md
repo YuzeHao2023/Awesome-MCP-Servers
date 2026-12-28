@@ -403,6 +403,7 @@ Shell、操作系统与任务自动化相关。
 - PayPal（⭐） — https://github.com/paypal/agent-toolkit
 - Stripe（⭐） — https://github.com/stripe/agent-toolkit
 - LongPort OpenAPI（⭐） — https://github.com/longportapp/openapi/tree/main/mcp
+- 96Claw（⭐） — https://github.com/fuxuefei1015/96claw-mcp（21 款实时远程 Streamable HTTP 与本地 stdio MCP 工具：永续合约与预测市场套利、链上代币貔貅与官网安全/GEO 体检、美股 SEC 与美债汇率宏观行情及智能省钱大模型路由，开箱含每日免费额度，支持预存密钥与 Base USDC x402 按次结算）
 
 ---
 
