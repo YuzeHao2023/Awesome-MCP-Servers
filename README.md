@@ -558,6 +558,7 @@ MCP servers for device and IoT integration.
 Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
+- Orvado — https://github.com/SwiftAdviser/orvado-mcp-server — Official MCP server for Orvado AI Gateway: generate AI videos (Kling 4.0, MAGI-2, Seedance 2.6, Runway Gen-4.5), images (GPT Image 2.6, Nano Banana 3), and query live USD pricing via local stdio or hosted Streamable HTTP/SSE.
 - Pollinations — https://github.com/pollinations/model-context-protocol
 
 ---
