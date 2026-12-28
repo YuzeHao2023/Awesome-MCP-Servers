@@ -473,6 +473,7 @@ Developer-focused MCP servers and tools.
 - OpenAPI Schema Explorer — https://github.com/kadykov/mcp-openapi-schema-explorer
 - OpenRPC — https://github.com/shanejonas/openrpc
 - Postman — https://github.com/delano/postman-mcp-server
+- ProxyLens — https://github.com/robs12134/proxylens — Open-source Charles Proxy / Proxyman alternative debugging proxy MCP server (32 tools + CLI + Live Web Inspector) supporting HTTP/2, WebSockets, gRPC, MQTT, DNS, CoAP, SOCKS5, selective SSL, Map Local/Remote, rewrites, breakpoints, and throttling.
 - QA Sphere (⭐) — https://github.com/Hypersequent/qasphere-mcp
 - flutter-skill — https://github.com/ai-dashboad/flutter-skill — AI-powered E2E testing bridge for any app. Supports Flutter, iOS, Android, Web, Electron, Tauri, KMP, React Native, .NET MAUI.
 - marimo (⭐) — https://github.com/marimo-team/codemirror-mcp
