@@ -332,6 +332,7 @@ Mapping and geolocation.
 
 Marketing and analytics tools.
 
+- Plinda — https://github.com/plindacom/plinda-mcp (AI Visibility / GEO / AEO monitoring across 9 AI engines; remote Streamable HTTP MCP at https://app.plinda.com/mcp with 59 tools, OAuth 2.1)
 - Agent Mindshare — https://agentmindshare.com
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
