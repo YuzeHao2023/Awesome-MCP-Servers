@@ -403,6 +403,7 @@ Social platforms integration.
 - Instagram DMs — https://github.com/trypeggy/instagram_dm_mcp
 - X/Twitter — https://github.com/mbelinky/x-mcp-server
 - Social Neuron (52 MCP tools for AI-powered social media content lifecycle — ideation, creation, distribution, analytics, and optimization with closed-loop learning) — https://github.com/socialneuron/mcp-server [npm: @socialneuron/mcp-server]
+- ZHITONG Content Distributor (Remote Streamable HTTP MCP server with 51 tools and OAuth for drafting, preflight validation, scheduling, and publishing videos, images, posts, and articles across 15 social media platforms via official APIs; free tier supports remote MCP; official registry `com.xingyuzhitong/content-distributor`) — https://github.com/HUHANWEN09/zhitong-agent-plugins
 
 ---
 
