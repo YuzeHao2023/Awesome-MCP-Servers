@@ -539,6 +539,7 @@ Security-focused servers and scanning tools.
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
 - OSV — https://github.com/StacklokLabs/osv-mcp
+- Neuramance Verify — https://github.com/NeuramanceHQ/neuramance-verify-cli — US federal compliance verification MCP server (OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC XBRL, openFDA, eCFR) with canonical SHA-256 receipts; hosted Streamable HTTP at https://verify.neuramance.com/mcp
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
