@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- 96Claw (⭐) — https://github.com/fuxuefei1015/96claw-mcp (21 live remote & stdio MCP tools for perpetual/prediction arbitrage, DeFi honeypot & website security/GEO audits, SEC/Treasury macro feeds, and cost-aware LLM routing; free daily trials + Base USDC x402) [glama](https://glama.ai/mcp/connectors/com.96claw/truthtoll-mcp)
 
 ---
 
