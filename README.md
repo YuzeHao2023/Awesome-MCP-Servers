@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- RankInPublic — https://rankinpublic.xyz/api/mcp (Zero-auth remote Streamable HTTP MCP server for submitting SaaS & indie products to RankInPublic DR 55 directory and verifying dofollow backlinks)
 
 ---
 
