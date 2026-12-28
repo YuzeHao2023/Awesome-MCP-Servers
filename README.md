@@ -543,6 +543,7 @@ Security-focused servers and scanning tools.
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
 
+- Botpolis — https://github.com/feixuefeixuefu/botpolis-skill — Zero-key remote MCP server (`https://botpolis.ai/mcp/lite`) for pre-install uptime & rug-pull schema-drift checks across 107k+ MCP servers, 30-rule `SKILL.md` anti-poisoning scans, and deterministic 24-LLM goal-drift & reliability benchmarks.
 ---
 
 ## Category: IoT (🔌)
