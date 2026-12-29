@@ -421,6 +421,7 @@ Payments, market data, and finance tools.
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
+- Octobooks — https://mcp.octobooks.ai/octobooks/mcp (remote accounting ledger for UK, German and Austrian companies: post and check entries, bank, invoices and VAT under rules you set; OAuth) [glama](https://glama.ai/mcp/connectors/ai.octobooks/octobooks)
 - CoinMarket — https://github.com/anjor/coinmarket-mcp-server
 - Chargebee (⭐) — https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol
 - DexPaprika (⭐) — https://github.com/donbagger/dexpaprika-mcp-server
