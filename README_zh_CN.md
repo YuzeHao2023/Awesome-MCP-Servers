@@ -365,6 +365,7 @@ Shell、操作系统与任务自动化相关。
 - Shell（wcgw） — https://github.com/rusiaaman/wcgw
 - Windows CLI — https://github.com/SimonB97/win-cli-mcp
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
+- AstraDesk（Windows 子会话桌面，stdio） — https://github.com/Moresyl/AstraDesk
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
 
