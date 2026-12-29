@@ -275,6 +275,8 @@ Integration with chat and messaging platforms.
 
 ---
 
+* **[InboxSubmit](https://github.com/sonnet35/inboxsubmit)** - Zero-auth disposable email inboxes (*@in.inboxsubmit.com) with OTP/link extraction, public webhook receivers, and permanent artifact hosting for AI agents via Streamable HTTP MCP (`https://inboxsubmit.com/api/mcp`).
+
 ## Category: Monitoring (📈)
 
 Access observability and monitoring systems.
