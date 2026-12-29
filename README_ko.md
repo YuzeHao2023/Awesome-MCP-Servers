@@ -303,6 +303,7 @@ MCP 서버를 검색、설치、관리 및 작업하는 데 도움이 되는 유
 ## 카테고리: 시스템 자동화 (🤖)
 
 - Shell (wcgw) — https://github.com/rusiaaman/wcgw
+- AstraDesk (Windows 하위 세션의 데스크톱, stdio) — https://github.com/Moresyl/AstraDesk
 
 ---
 
