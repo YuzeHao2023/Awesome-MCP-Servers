@@ -313,6 +313,7 @@ Web fetching, scraping, and search.
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
+- AIBuy — https://github.com/LaoSun0720/aibuy-mcp-client — Real-time AI subscription price comparison across 89 specs, upstream API relay benchmarks, 520+ AI tools search, and anti-scam blacklist verification (local zero-auth Python FastMCP stdio & hosted OAuth 2.1 Streamable HTTP).
 
 ---
 
