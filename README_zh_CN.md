@@ -293,6 +293,7 @@
 - Playwright — https://github.com/executeautomation/mcp-playwright
 - Websearch/SearXNG — https://github.com/mnhlt/WebSearch-MCP 与 https://github.com/ihor-sokoliuk/mcp-searxng
 - Apify Actors 与 RAG Web Browser — https://github.com/apify/actors-mcp-server 与 https://github.com/apify/mcp-server-rag-web-browser
+- AIBuy — https://github.com/LaoSun0720/aibuy-mcp-client — 覆盖 89 个主流 AI 订阅/账号规格实时去噪比价、上游跑付渠道牌价、520+ 实用 AI 工具检索、33 篇采购指南与防骗黑名单核验（提供免登录本地 Python FastMCP stdio 与远程 OAuth 2.1 Streamable HTTP 托管端点）。
 
 ---
 
