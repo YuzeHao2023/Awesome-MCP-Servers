@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- RankCLI — https://github.com/integrallis/rankcli — Technical SEO and AI-search (GEO) audits of a URL or local build: 280+ checks, AI crawler access, llms.txt, structured data. Run with `npx -y @rankcli/mcp-server`.
 
 ---
 
