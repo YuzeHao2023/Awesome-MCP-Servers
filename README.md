@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Public Data Desk x402 (open-source stdio MCP server to search and call 186 pay-per-call crypto, DeFi, SEC and prediction-market data endpoints, paid per request in USDC on Base via x402) — https://github.com/Git2TheChoppa/public-data-desk-x402 [glama](https://glama.ai/mcp/servers/Git2TheChoppa/public-data-desk-x402)
 
 ---
 
