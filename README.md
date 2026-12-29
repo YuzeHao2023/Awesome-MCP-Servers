@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- Rentshelf — https://github.com/yavuzoktay/rentshelf-mcp (hosted remote Streamable HTTP MCP server for Shopify product rentals, 23 tools, OAuth 2.1)
 
 ---
 
