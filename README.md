@@ -442,6 +442,7 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- **[victorjones2027/inci-comedogenic-parser](https://github.com/victorjones2027/inci-comedogenic-parser)** - Zero-dependency local stdio MCP server for cosmetic INCI parsing across 912 canonical rules (comedogenic, Malassezia, pregnancy, barrier-irritant) with FDA/EU 1%-line weighting. Available on npm (`porelab-inci-mcp-server`), [Glama (B)](https://glama.ai/mcp/servers/victorjones2027/inci-comedogenic-parser), and [Zenodo](https://zenodo.org/records/25742538) (MIT, offline, no API key).
 
 ---
 
