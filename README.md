@@ -377,6 +377,7 @@ Automation platforms and workflow tools.
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
+- WareRushAI — https://github.com/gastom1987-prog/WareRushAI-Public — Remote MCP server (Streamable HTTP + OAuth 2.1) for multi-channel e-commerce inventory, orders, and invoicing
 
 ---
 
