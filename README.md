@@ -213,6 +213,8 @@ Secure sandbox environments for code execution.
 
 ---
 
+- **ChronoVM** — https://github.com/apenugon/chronovm (Remote Streamable HTTP MCP `https://chronovm.com/mcp` for bare-metal Linux 6.12 KVM microVMs, ~2 ms forks, 3-way swarm merge & Tier-0 Wasm isolates)
+
 ## Category: Version Control (🔄)
 
 Git and version control related MCP servers.
