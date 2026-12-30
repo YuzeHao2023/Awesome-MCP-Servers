@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- DutyMeter MCP — https://github.com/folkkey/dutymeter-mcp-server (zero-auth Remote Streamable-HTTP MCP at https://mcp.dutymeter.com/mcp for 2026–2028 cross-border landed cost, US Sec 321 repeal + FY2027 MPF, EU €3+€2 IOSS, and 32-market de minimis rules) [glama](https://glama.ai/mcp/connectors/io.github.folkkey/dutymeter-mcp)
 
 ---
 
