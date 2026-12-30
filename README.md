@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- Conduit (Unity & VRChat) — https://github.com/ItsRenjiii/conduit-unity-mcp — Native in-editor Unity & VRChat MCP server with 308 typed tools (UdonSharp, ClientSim, ProBuilder, Shaders, Profiler, Animators, built-in file history) [glama](https://glama.ai/mcp/servers/ItsRenjiii/Conduit)
 
 ---
 
