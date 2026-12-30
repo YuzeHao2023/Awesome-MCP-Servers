@@ -336,6 +336,7 @@ Marketing and analytics tools.
 - Open Strategy Partners Marketing Tools — https://github.com/open-strategy-partners/osp_mark
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
+- SCOUT Buyer Research — https://github.com/anzy-renlab-ai/scout-mcp
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
 
 ---
