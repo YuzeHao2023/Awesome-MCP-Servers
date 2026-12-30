@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- Giky API (54+ AI Video, Image, Music & 3D Generation Models) — https://github.com/GikyAPI/gikyapi-mcp
 
 ---
 
