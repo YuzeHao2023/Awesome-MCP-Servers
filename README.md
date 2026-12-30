@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- LiveShoply — https://liveshoply.app/mcp (hosted read-only Streamable HTTP remote MCP server for Shopify live shopping & shoppable video: plans, viewer-minute calculator, 34 app comparisons, FAQ; registered as `app.liveshoply/liveshoply`)
 
 ---
 
