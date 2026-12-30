@@ -389,6 +389,7 @@ Shell, OS, and task automation.
 - Windows Control — https://github.com/Cheffromspace/nutjs-windows-control
 - Command Line — https://github.com/phialsbasement/cmd-mcp-server
 - Apple Shortcuts — https://github.com/recursechat/mcp-server-apple-shortcuts
+- **PhoneOnPC MCP** - https://github.com/adanuk231/phoneonpc-mcp (Control real physical iPhones, iPads, and Android phones from Windows 10/11 with 39 MCP tools: live screen, tap, swipe, gestures, apps, typing; no Mac, Xcode, or jailbreak. Docs: https://phoneonpc.com/claude-iphone-mcp?utm_source=github&utm_medium=awesome_mcp&utm_campaign=yuzehao)
 
 ---
 
