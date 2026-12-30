@@ -315,6 +315,8 @@ Web fetching, scraping, and search.
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
+- <img src="https://referry.io/rounded-logo-64x64.webp" height="14" /> [Referry Remote Jobs](https://referry.io/ai-connector) - Public zero-auth remote MCP server (`https://referry.io/api/mcp`) for searching 1,400+ verified remote & AI jobs and live 2026 hourly pay benchmarks across 32 languages.
+
 
 ## Category: Location Services (🗺️)
 
