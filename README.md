@@ -411,6 +411,7 @@ Social platforms integration.
 Game engines and tooling.
 
 - Unity Engine (various) — https://github.com/IvanMurzak/Unity-MCP, https://github.com/CoderGamester/mcp-unity, https://github.com/codemaestroai/advanced-unity-mcp
+- Reify Engine MCP (`reify-mcp`, 29-tool zero-dependency Python stdio MCP server for deterministic C++23 3D game development & GPU/audio/input causal probes) — https://github.com/reify-engine/reify
 
 ---
 
