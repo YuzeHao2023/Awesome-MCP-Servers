@@ -258,6 +258,7 @@ Database access with schema inspection and query capabilities.
 - NocoDB — https://github.com/edwinbernadus/nocodb-mcp-server
 - Couchbase (⭐) — https://github.com/Couchbase-Ecosystem/mcp-server-couchbase
 - Redis (⭐) — https://github.com/redis/mcp-redis
+- ODAP Gateway — https://github.com/open-data-agent-platform/odap-gateway (PostgreSQL: execute approved COUNT or SUM reads and inspect receipts via Streamable HTTP.)
 - Many other DB-specific servers are listed in Community Servers.
 
 ---
