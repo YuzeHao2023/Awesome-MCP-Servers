@@ -325,6 +325,8 @@ Mapping and geolocation.
 - IPLocate — https://github.com/iplocate/mcp-server-iplocate
 - IP2Location.io — https://github.com/ip2location/mcp-ip2location-io
 - QGIS — https://github.com/jjsantos01/qgis_mcp
+- NuboTrip Global Visa, Arrival Cards & Travel Utilities MCP — https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp (free, zero-auth, read-only Streamable HTTP remote MCP server at https://nubotrip.com/mcp covering bilateral visa rules across 11 passports x 14 destinations, official digital arrival cards, roaming vs 5G eSIM benchmarks, and EU261/UK261 flight delay rights)
+
 
 ---
 
