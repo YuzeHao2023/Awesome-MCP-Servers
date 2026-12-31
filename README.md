@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- outprinted — https://github.com/outprinted/outprinted — Local parametric 3D CAD workbench and MCP server for coding agents (Claude Code, Codex, Cursor, Antigravity, Gemini CLI, opencode) with build123d Python, Netgen/NGSolve FEA, MuJoCo physics simulation, and bundled OrcaSlicer 2.4.2 slicing.
 - many others in Community Servers and Official Servers
 
 ---
