@@ -433,6 +433,8 @@ Payments, market data, and finance tools.
 
 ---
 
+- **[NEUROBOY 9B MCP](https://github.com/neuroboy-ai/neuroboy-mcp)** - 28 read-only live data & specialist Qwen3.5-9B AI cartridge tools (SEC EDGAR XBRL, Hyperliquid, XRPL, OpenFDA, OSV.dev CVEs, Grid Ops) via zero-key Streamable HTTP (`https://neuroboy.ai/mcp`) and stdio (`npx -y neuroboy-mcp`).
+
 ## Category: Research & Data (🧬)
 
 Papers, datasets, and domain data.
