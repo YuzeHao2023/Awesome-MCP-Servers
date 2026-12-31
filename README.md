@@ -539,6 +539,7 @@ Security-focused servers and scanning tools.
 - Microsoft Entra ID — Microsoft-related MCPs for identity
 - Netwrix (⭐) — https://github.com/netwrix/mcp-server-naa
 - OSV — https://github.com/StacklokLabs/osv-mcp
+- TowerGuard MCP - https://github.com/carthagesys/towerguard-mcp - Read-only passive HTTP, TLS, security header, and MX/SPF/DMARC/CAA email deliverability auditor for AI agents (MIT, `npx -y towerguard-mcp`, Glama Grade A).
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
