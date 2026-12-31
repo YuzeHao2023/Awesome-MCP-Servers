@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- FSOME — https://github.com/Fsome-com/fsome-mcp (Hosted remote MCP server at https://fsome.com/mcp for B2B contact and company search, verified emails and mobiles, and daily funding, M&A, and leadership signals.)
 
 ---
 
