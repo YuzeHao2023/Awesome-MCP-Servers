@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- Aero AcePilot (read-only x402 data and analytics for Aero Concentrated LP on Base; range, out-of-range and recenter evidence; data/analytics only; not investment advice; no promised returns; trust the live 402 and catalogue before payment.) — https://github.com/mvrksn-cmd/acepilot-mcp
 
 ---
 
