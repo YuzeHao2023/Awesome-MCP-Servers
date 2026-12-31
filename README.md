@@ -436,6 +436,7 @@ Payments, market data, and finance tools.
 ## Category: Research & Data (🧬)
 
 Papers, datasets, and domain data.
+- Determination Data Risk Desk — https://github.com/kolwqaj9-cpu/determinationdata-risk-desk — Zero-key MCP tools for US statutory public records; [Statutory Desk reference](https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=canary&src=gh-pr-awesome-mcp-servers)
 
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
