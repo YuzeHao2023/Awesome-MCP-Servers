@@ -418,6 +418,7 @@ Game engines and tooling.
 
 Payments, market data, and finance tools.
 
+- Ours MCP — https://github.com/oursmemeg-dev/ours-mcp (non-custodial BNB Smart Chain chainId 56 perpetual DEX & 0-fee launchpad MCP with 48/50 tools at https://api.ours.meme/api/mcp, DefiLlama-indexed, plus free 10M USDC testnet sandbox chainId 97 at https://test.ours.meme and agent skills at https://github.com/oursmemeg-dev/oursmeme-agent-skills)
 - Omnis Venture Intelligence MCP — https://github.com/HCS412/ventureautomated (remote venture intelligence for autonomous agents: startup discovery, company scoring, monitoring, and enterprise workspace automation) [glama](https://glama.ai/mcp/connectors/io.github.HCS412/ventureautomated-omnis)
 - AgentFund — https://github.com/RioBot-Grind/agentfund-mcp
 - Octagon (⭐) — https://github.com/OctagonAI/octagon-mcp-server
