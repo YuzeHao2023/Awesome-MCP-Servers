@@ -559,6 +559,7 @@ Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
 - Pollinations — https://github.com/pollinations/model-context-protocol
+- Revana — https://revana.si/mcp (Unified remote MCP server for AI video, image, voice, and music generation across 180+ models)
 
 ---
 
