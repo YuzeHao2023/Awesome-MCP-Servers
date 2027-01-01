@@ -424,6 +424,7 @@ Web フェッチ、スクレイピング、検索。
 
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
+- genealogy-mcp（家系調査、文書館ガイド、GEDCOM 家系図のチェック） — https://github.com/igormel81/genealogy-mcp
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress（立法データ） — https://github.com/amurshak/congressMCP

@@ -412,6 +412,7 @@ Shell、操作系统与任务自动化相关。
 
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
+- genealogy-mcp（家族史研究、档案馆指南和 GEDCOM 家谱检查） — https://github.com/igormel81/genealogy-mcp
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress（立法数据） — https://github.com/amurshak/congressMCP

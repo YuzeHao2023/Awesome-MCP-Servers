@@ -328,6 +328,7 @@ MCP 서버를 검색、설치、관리 및 작업하는 데 도움이 되는 유
 ## 카테고리: 연구 & 데이터 (🧬)
 
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
+- genealogy-mcp (가족사 연구, 기록 보관소 안내, GEDCOM 가계도 검사) — https://github.com/igormel81/genealogy-mcp
 
 ---
 
