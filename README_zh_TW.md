@@ -427,6 +427,7 @@ Shell、作業系統與任務自動化相關工具：
 
 - ArXiv — https://github.com/blazickjp/arxiv-mcp-server
 - Ancestry — https://github.com/reeeeemo/ancestry-mcp
+- genealogy-mcp（家族史研究、檔案館指南與 GEDCOM 家譜檢查） — https://github.com/igormel81/genealogy-mcp
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress（立法資料） — https://github.com/amurshak/congressMCP
