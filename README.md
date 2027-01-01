@@ -339,7 +339,7 @@ Marketing and analytics tools.
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
 
 ---
-- <img src="https://brevily.com/public/favicon.ico" height="14"/> [Brevily](https://brevily.com/mcp)<sup><sup>⭐</sup></sup> - Official remote Streamable HTTP MCP server (OAuth + API key, 38 tools) for own-domain short links, bulk creation, click analytics, LTV/cohorts, broken-link checks, QR styling, and live API docs (`https://api.brevily.com/mcp`).
+- <img src="https://brevily.com/public/favicon.ico" height="14"/> [Brevily](https://brevily.com/mcp)<sup><sup>⭐</sup></sup> - Official remote Streamable HTTP MCP server (OAuth + API key, 38 tools) for own-domain short links, bulk creation, click analytics, LTV/cohorts, broken-link checks, QR styling, and live API docs (`https://api.brevily.com/mcp`, [repo](https://github.com/psionic-ventures/brevily-mcp)).
 
 
 ## Category: Note Taking (📝)
