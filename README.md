@@ -200,6 +200,7 @@ Provides access to local or remote file systems with configurable permissions.
 - Everything Search — https://github.com/mamertofabian/mcp-everything-search
 - fast-filesystem-mcp — https://github.com/efforthye/fast-filesystem-mcp
 - llm-context — https://github.com/cyberchitta/llm-context.py
+- Crisplo ADA Title II PDF Accessibility & WCAG Reflow (ada-pdf-mcp) — https://github.com/ww1049282751/ada-pdf-mcp
 
 ---
 
@@ -569,6 +570,9 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- Crisplo US Tariff & Post-De-Minimis Audit (us-tariff-audit-mcp) — https://github.com/ww1049282751/us-tariff-audit-mcp
+- Crisplo EU Packaging EPR & PPWR (eu-epr-packaging-mcp) — https://github.com/ww1049282751/eu-epr-packaging-mcp
+- Crisplo Shopify & WooCommerce CSV Preflight (shopify-csv-preflight-mcp) — https://github.com/ww1049282751/shopify-csv-preflight-mcp
 
 ---
 
