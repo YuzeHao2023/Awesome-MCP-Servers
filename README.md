@@ -337,6 +337,7 @@ Marketing and analytics tools.
 - Fathom Analytics — https://github.com/mackenly/mcp-fathom-analytics
 - Facebook Ads — https://github.com/gomarble-ai/facebook-ads-mcp-server
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
+- MarketScope (Remote Streamable HTTP MCP server for 475k+ digital products across 52 marketplaces, 31.6k SaaS pricing pages, 5.3M App Store apps, 2.57M Google Play apps, and 310k Chrome extensions) — https://github.com/WooodHead/marketscope-mcp
 
 ---
 
