@@ -558,6 +558,7 @@ MCP servers for device and IoT integration.
 Books, libraries, and creative tools.
 
 - MCP Open Library — https://github.com/8enSmith/mcp-open-library
+- MechLink — https://github.com/Kishoreravi2007/mechlink-mcp
 - Pollinations — https://github.com/pollinations/model-context-protocol
 
 ---
