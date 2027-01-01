@@ -542,7 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
-- RemMap — https://github.com/remmapai/remmap — MIT-licensed local security scanner and stdio MCP server for AI agents, MCP configs, and agent skills. v0.15.2 includes 880 built-in rules and 25 MCP tools.
+- RemMap — https://github.com/remmapai/remmap — MIT-licensed local security scanner and stdio MCP server for AI agents, MCP configs, and agent skills. RemMap is an AI-for-AI security and optimization scanner available as a CLI, an MCP server, and a CI check.
 
 ---
 
