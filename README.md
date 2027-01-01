@@ -442,6 +442,8 @@ Papers, datasets, and domain data.
 - Probe.dev — https://mcp.probe.dev
 - OpenNutrition — https://github.com/deadletterq/mcp-opennutrition
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
+- Dual Water Tank MCP (battery aging analysis) — https://github.com/ZidingWang/LIB-dual-water-tank-aging-identification-mcp
+- EIS ECM DRT MCP (impedance spectroscopy) — https://github.com/ZidingWang/EIS-Analysis-mcp
 
 ---
 
