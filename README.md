@@ -487,6 +487,7 @@ Developer-focused MCP servers and tools.
 - many others in Community Servers and Official Servers
 
 ---
+- WCAGDoc Studio — https://github.com/wcagdoc/wcagdoc-mcp — Deterministic PDF/UA-1 (ISO 14289-1), WCAG 2.2 AA HTML5, and 240-DPI pixel contrast PDF accessibility auditing and remediation remote MCP server (https://wcagdoc.com/mcp).
 
 ## Category: Data Visualization (📊)
 
