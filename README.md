@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- iShine B2B Catalog MCP (remote MCP server for iShine, an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices; exposes product specs, MOQ, order terms, return policy and per-model certification scope to B2B buyers) — https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
 
 ---
 
