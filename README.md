@@ -152,6 +152,7 @@ Official integrations are maintained by companies building production-ready MCP 
 - 4everland/4everland-hosting-mcp — https://github.com/4everland/4everland-hosting-mcp
 - Adfin — https://github.com/Adfin-Engineering/mcp-server-adfin
 - Agent Mindshare — https://agentmindshare.com
+- AlphaDrama — https://www.getalphadrama.com/auth.md (Remote MCP server for 0-credit ad-compliance checks, 9:16 commerce videos & AI short dramas, up to 2K)
 - AgentQL — https://github.com/tinyfish-io/agentql-mcp
 - AgentRPC — https://github.com/agentrpc/agentrpc
 - Aiven — https://github.com/Aiven-Open/mcp-aiven
