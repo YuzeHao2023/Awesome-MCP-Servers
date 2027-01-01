@@ -376,6 +376,7 @@ Automation platforms and workflow tools.
 - Taskade (⭐) — https://github.com/taskade/mcp
 - Zapier — https://zapier.com/mcp
 - Pipedream — https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol
+- Fine Structure - https://github.com/finestructure-ai/claude-plugin - Setup guide and Claude Code plugin for the hosted Fine Structure MCP server, which creates and runs AI agent teams and builds web apps. 192 MCP tools. Account required.
 - Tool aggregators like Rube, Rube/Composio and MCPJungle are listed in Aggregators.
 
 ---
