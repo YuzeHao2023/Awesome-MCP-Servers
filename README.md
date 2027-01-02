@@ -460,10 +460,10 @@ AI model & ML service integrations.
 - Chronulus AI — https://github.com/ChronulusAI/chronulus-mcp
 - Creatify — https://github.com/TSavo/creatify-mcp
 - ZenML (⭐) — https://github.com/zenml-io/mcp-zenml
+- YWave Global Studio — https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp
 
 ---
 
-- [YWave Global Studio MCP](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp) - Zero-dependency stdio & hosted 16-tool Streamable HTTP MCP (`https://studio.imzyw.com/api/mcp`) for 40+ AI video/image/audio models, Infinite Canvas workflows (`https://studio.imzyw.com/canvas`), and CapCut/FCPXML timeline export.
 ## Category: Development Tools (💻)
 
 Developer-focused MCP servers and tools.
