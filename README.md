@@ -301,6 +301,7 @@ Web fetching, scraping, and search.
 - Exa Search (⭐) — https://github.com/exa-labs/exa-mcp-server
 - NYTimes — https://github.com/angheljf/nyt
 - Google News — https://github.com/ChanMeng666/server-google-news
+- SchemaForge — Structured B2B data MCP server for Shopify catalogs, Greenhouse/Lever/Ashby jobs, OpenAlex papers, npm, and Hacker News (`uvx schemaforge-mcp`) — https://github.com/mr-attcs/schemaforge-mcp-servers
 - Scrapeless — https://github.com/scrapeless-ai/scrapeless-mcp-server
 - Search1API — https://github.com/fatwang2/search1api-mcp
 - RivalSearchMCP — https://github.com/damionrashford/RivalSearchMCP
