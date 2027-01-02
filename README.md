@@ -569,6 +569,7 @@ Commerce and marketplace integrations.
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy (⭐) — https://github.com/shopsavvy/shopsavvy-mcp-server
+- GiftBack (⭐) — https://github.com/JohnLemonNFT/giftback-open-data (Hosted Streamable HTTP MCP: `https://joingiftback.com/api/mcp`, no auth; 14 tools & 6 prompts for free no-account baby/wedding registries, wishlists, Secret Santa & White Elephant; 0% GiftBack fee — payment apps may charge their own card fees)
 
 ---
 
