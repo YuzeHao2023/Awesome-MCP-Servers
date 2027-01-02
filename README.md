@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- [DevWebUI](https://github.com/LunarWerxs/DevWebUI) — https://github.com/LunarWerxs/DevWebUI — Local-first GUI dashboard and 45-tool stdio MCP server for managing local dev servers (live CPU/RAM/logs, deduplicated persistent error logs, port-conflict rescue, and HMR-aware single-origin proxy). License: PolyForm Noncommercial 1.0.0 (source-available; free for personal/noncommercial use).
 - many others in Community Servers and Official Servers
 
 ---
