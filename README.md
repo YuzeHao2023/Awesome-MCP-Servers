@@ -312,6 +312,7 @@ Web fetching, scraping, and search.
 - Apify Actors & RAG Web Browser — https://github.com/apify/actors-mcp-server and https://github.com/apify/mcp-server-rag-web-browser
 - Coupang MCP — https://github.com/uju777/coupang-mcp - Korean e-commerce search with Rocket Delivery filtering
 - Naver Search MCP — https://github.com/uju777/mcp-server-naver-search - Naver Shopping, Cafe, News search for Korean users
+- Apify MCP Actors Suite — https://github.com/CcFuture-lhy/apify-mcp-actors - Unified 8-tool Python MCP server for B2B website lead enrichment, agentic web readiness (A2A/MCP/llms.txt) audits, and live ClinicalTrials.gov + openFDA biopharma intelligence
 - Scrapeless and many web-scraping-focused MCP servers are listed in Community Servers.
 
 ---
