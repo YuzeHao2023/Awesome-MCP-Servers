@@ -339,6 +339,7 @@ Marketing and analytics tools.
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
 
 ---
+- [WigTryAI](https://github.com/qq41761439/wigtryai-affiliate-skill) - Remote MCP server for WigTryAI, a browser-based virtual wig and hairstyle try-on tool. Streamable HTTP at https://wigtryai.com/api/mcp with OAuth 2.1 + PKCE; public read-only tools: get_program_terms, list_campaigns, search_styles.
 
 ## Category: Note Taking (📝)
 
