@@ -536,6 +536,7 @@ Shell、操作系统与任务自动化相关。
 - Mercado Libre — https://mcp.mercadolibre.com/
 - Gunsnation — https://github.com/DynamicDeals/mcp-server-gunsnation
 - ShopSavvy（⭐） — https://github.com/shopsavvy/shopsavvy-mcp-server
+- GiftBack（⭐） — https://github.com/JohnLemonNFT/giftback-open-data（免登录托管 Streamable HTTP MCP：`https://joingiftback.com/api/mcp`，14 个工具与 6 个引导提示，支持免费母婴/婚礼礼品清单、愿望单、秘密圣诞老人与白象交换；GiftBack 平台 0% 手续费，支付应用可能收取各自的信用卡费用）
 
 ---
 
