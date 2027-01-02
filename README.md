@@ -542,6 +542,7 @@ Security-focused servers and scanning tools.
 - Vulert — https://vulert.com
 - Thales / CDSP servers — various MCP integrations for secrets & keys
 - Agent OS — https://github.com/imran-siddique/agent-os — Kernel-level governance MCP server for AI agents — enforces deterministic policies (tool filtering, budget caps, rate limits, audit logging) instead of prompt-based guardrails. Part of microsoft/agent-lightning (14k★). Run via `npx agentos-mcp-server`.
+- VeriPwn MCP — https://github.com/veripwn/veripwn-mcp — MCP server and CLI for submitting authorized vulnerability proofs for isolated sandbox or client-side zkTLS verification. Install with `npx -y veripwn-mcp`; requires `VERIPWN_API_KEY`.
 
 ---
 
